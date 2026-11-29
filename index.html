@@ -2678,6 +2678,49 @@ function tdView() {
     ${tdParlays()}`;
 }
 
+function recProjView() {
+  const d = state.recProj;
+  if (!d || !d.players || !d.players.length) {
+    return `<div class="empty"><h2>No reception projections</h2>
+      <p>Rebuilt weekly. Needs five games of current-season form.</p></div>`;
+  }
+  const q = state.q.toLowerCase();
+  const rows = d.players.filter(p => !q
+    || p.player.toLowerCase().includes(q)
+    || (p.team || "").toLowerCase().includes(q)
+    || (p.opponent || "").toLowerCase().includes(q));
+  const hn = d.honesty || {};
+  return `
+    <dl class="totals">
+      <div class="t"><dt>Week</dt><dd>${d.week}
+        <small>${d.players.length} players</small></dd></div>
+      <div class="t"><dt>Model error</dt><dd>${hn.model_mae ?? hn.mae ?? "—"}
+        <small>vs ${hn.baseline_mae ?? "—"} season avg</small></dd></div>
+      <div class="t"><dt>The books</dt><dd>${hn.market_mae ?? "—"}</dd></div>
+    </dl>
+    <p class="caption" style="max-width:62ch">The weakest model here, and
+      shown as such: it beats a season average by about 0.03 receptions and
+      loses to the market by 0.07. Six separate approaches failed to do
+      better. Read these as "roughly this many", not as a number to bet
+      into.</p>
+    <p class="cal-key">Reception <b>odds are no longer captured</b> — that
+      budget moved to college basketball, where the model is strong enough
+      for closing line value to mean something. The projections carry on
+      because they cost nothing.</p>
+    ${dataTable("recproj", [
+      { key: "player", label: "Player", render: p =>
+        `${p.player}<span class="sub">${p.team} vs ${p.opponent}</span>` },
+      { key: "pos", label: "Pos" },
+      { key: "proj", label: "Receptions", lead: true,
+        render: p => p.proj.toFixed(1) },
+      { key: "season_avg", label: "Season avg",
+        render: p => (p.season_avg == null ? "—" : p.season_avg.toFixed(1)) },
+      { key: "targets_recent", label: "Targets",
+        render: p => (p.targets_recent == null ? "—" : p.targets_recent.toFixed(1)) },
+    ], rows, { defaultKey: "proj", rowId: p => p.player + p.team,
+               limit: 200, empty: `Nothing matches "${state.q}".` })}`;
+}
+
 function qbView() {
   const d = state.qb;
   if (!d || !d.players || !d.players.length) {
@@ -3210,6 +3253,10 @@ function nflView() {
     available price instead of the worst is worth per $100 on that side; it
     says where shopping pays, not which way to bet. There is no reception
     model, because the one I tested lost to a season average.</p>
+    ${(d.weeks && d.weeks.length)
+      ? `<p class="cal-key">These are the lines captured while odds were
+         being bought, up to week ${Math.max(...d.weeks)}. Capture has
+         stopped; the projections tab carries on.</p>` : ""}
     ${picker}
     ${html || `<div class="empty"><p>${state.q
       ? `Nothing matches "${state.q}".`
@@ -3309,6 +3356,10 @@ function results() {
       <span class="bf">Line</span><span></span></div>`;
 
   return `
+    ${(d.weeks && d.weeks.length)
+      ? `<p class="cal-key">These are the lines captured while odds were
+         being bought, up to week ${Math.max(...d.weeks)}. Capture has
+         stopped; the projections tab carries on.</p>` : ""}
     ${picker}
     <p class="caption" style="max-width:58ch">${state.day
       ? `${shown.length} start${shown.length === 1 ? "" : "s"} on this day.`
@@ -4502,6 +4553,8 @@ function render() {
         <button data-nfltab="graded" aria-pressed="${state.nflTab === "graded"}">lines graded${
           nScored ? ` (${nScored})` : ""}</button>
         <span aria-hidden="true">·</span>
+        <button data-nfltab="proj" aria-pressed="${state.nflTab === "proj"}">projections${
+          state.recProj && state.recProj.players ? ` (${state.recProj.players.length})` : ""}</button>
         <button data-nfltab="qb" aria-pressed="${state.nflTab === "qb"}">quarterbacks${
           state.qb && state.qb.players ? ` (${state.qb.players.length})` : ""}</button>
         <button data-nfltab="projgrade" aria-pressed="${state.nflTab === "projgrade"}">model graded${
@@ -4511,7 +4564,8 @@ function render() {
     document.getElementById("body").innerHTML =
       state.nflTab === "graded" ? nflGraded()
         : state.nflTab === "projgrade" ? recGradeView()
-        : state.nflTab === "qb" ? qbView() : nflView();
+        : state.nflTab === "qb" ? qbView()
+        : state.nflTab === "proj" ? recProjView() : nflView();
     document.querySelectorAll(".nfl-views button").forEach(b =>
       b.onclick = () => { state.nflTab = b.dataset.nfltab; render(); });
     const ws = document.getElementById("wsel");
