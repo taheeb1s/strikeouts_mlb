@@ -1,5 +1,5 @@
 {
- "graded": 666,
+ "graded": 680,
  "weeks": [
   5,
   6,
@@ -8,45 +8,46 @@
   9,
   10,
   11,
-  12
+  12,
+  13
  ],
- "base_rate": 0.2222,
- "brier": 0.15,
- "brier_base": 0.1728,
- "brier_two": 0.0414,
- "brier_two_base": 0.0444,
- "brier_first": 0.0523,
- "brier_first_base": 0.0538,
+ "base_rate": 0.2221,
+ "brier": 0.1499,
+ "brier_base": 0.1727,
+ "brier_two": 0.0432,
+ "brier_two_base": 0.0462,
+ "brier_first": 0.0525,
+ "brier_first_base": 0.0541,
  "bands": [
   {
    "band": "under 10%",
-   "n": 155,
+   "n": 158,
    "said": 0.058,
-   "happened": 0.052
+   "happened": 0.051
   },
   {
    "band": "10-20%",
-   "n": 181,
+   "n": 183,
    "said": 0.146,
-   "happened": 0.144
+   "happened": 0.142
   },
   {
    "band": "20-30%",
-   "n": 152,
-   "said": 0.25,
-   "happened": 0.27
+   "n": 153,
+   "said": 0.249,
+   "happened": 0.268
   },
   {
    "band": "30-45%",
-   "n": 135,
+   "n": 142,
    "said": 0.368,
-   "happened": 0.348
+   "happened": 0.352
   },
   {
    "band": "over 45%",
-   "n": 43,
-   "said": 0.537,
-   "happened": 0.605
+   "n": 44,
+   "said": 0.535,
+   "happened": 0.591
   }
  ],
  "first_top10": [
@@ -89,9 +90,112 @@
    "week": 12,
    "hit": 1,
    "of": 10
+  },
+  {
+   "week": 13,
+   "hit": 1,
+   "of": 10
   }
  ],
  "recent": [
+  {
+   "week": 13,
+   "player": "Emanuel Wilson",
+   "p_any": 0.467,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "CeeDee Lamb",
+   "p_any": 0.446,
+   "tds": 1,
+   "first": true
+  },
+  {
+   "week": 13,
+   "player": "Javonte Williams",
+   "p_any": 0.429,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "George Pickens",
+   "p_any": 0.386,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "Jaxon Smith-Njigba",
+   "p_any": 0.342,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "AJ Barner",
+   "p_any": 0.34,
+   "tds": 2,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "Zach Charbonnet",
+   "p_any": 0.33,
+   "tds": 2,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "Ryan Flournoy",
+   "p_any": 0.317,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "Cooper Kupp",
+   "p_any": 0.233,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "Rashid Shaheed",
+   "p_any": 0.124,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "Brevyn Spann-Ford",
+   "p_any": 0.101,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "Hunter Luepke",
+   "p_any": 0.085,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "Luke Schoonmaker",
+   "p_any": 0.065,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 13,
+   "player": "Brady Russell",
+   "p_any": 0.021,
+   "tds": 0,
+   "first": false
+  },
   {
    "week": 12,
    "player": "Bucky Irving",
@@ -1393,105 +1497,7 @@
    "p_any": 0.205,
    "tds": 1,
    "first": false
-  },
-  {
-   "week": 7,
-   "player": "T.J. Hockenson",
-   "p_any": 0.199,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "Chris Godwin Jr.",
-   "p_any": 0.197,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "Michael Mayer",
-   "p_any": 0.197,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "Carnell Tate",
-   "p_any": 0.197,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "Xavier Worthy",
-   "p_any": 0.196,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "Kevin Coleman Jr.",
-   "p_any": 0.195,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "Tommy Tremble",
-   "p_any": 0.189,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "John Metchie III",
-   "p_any": 0.187,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "Konata Mumpfield",
-   "p_any": 0.187,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "Jordan Addison",
-   "p_any": 0.186,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "Cade Otton",
-   "p_any": 0.184,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "Laquon Treadwell",
-   "p_any": 0.179,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 7,
-   "player": "Tyrone Tracy Jr.",
-   "p_any": 0.179,
-   "tds": 1,
-   "first": true
-  },
-  {
-   "week": 7,
-   "player": "Kenny Gainwell",
-   "p_any": 0.172,
-   "tds": 0,
-   "first": false
   }
  ],
- "generated_at": "2026-12-07T23:47:21+00:00"
+ "generated_at": "2026-12-08T22:45:10+00:00"
 }

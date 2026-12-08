@@ -1,21 +1,46 @@
 {
- "graded": 2,
+ "graded": 4,
  "weeks": [
-  12
+  12,
+  13
  ],
  "markets": {
   "completions": {
-   "mae": 6.4,
-   "bias": -6.4,
-   "actual_mean": 26.5
+   "mae": 7.025,
+   "bias": 0.625,
+   "actual_mean": 19.75
   },
   "passing_yards": {
-   "mae": 98.6,
-   "bias": -98.6,
-   "actual_mean": 313.5
+   "mae": 93.05,
+   "bias": -5.55,
+   "actual_mean": 239.25
   }
  },
  "recent": [
+  {
+   "week": 13,
+   "player": "Dak Prescott",
+   "completions": [
+    23.5,
+    16.0
+   ],
+   "passing_yards": [
+    277.3,
+    193.0
+   ]
+  },
+  {
+   "week": 13,
+   "player": "Sam Darnold",
+   "completions": [
+    17.8,
+    10.0
+   ],
+   "passing_yards": [
+    227.7,
+    137.0
+   ]
+  },
   {
    "week": 12,
    "player": "Bryce Young",
@@ -41,5 +66,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-07T23:47:27+00:00"
+ "generated_at": "2026-12-08T22:45:15+00:00"
 }

@@ -1,5 +1,5 @@
 {
- "graded": 239,
+ "graded": 248,
  "weeks": [
   6,
   7,
@@ -7,45 +7,118 @@
   9,
   10,
   11,
-  12
+  12,
+  13
  ],
- "model_mae": 1.615,
- "naive_mae": 1.636,
- "gap": 0.021,
- "se": 0.4,
+ "model_mae": 1.621,
+ "naive_mae": 1.637,
+ "gap": 0.016,
+ "se": 0.3,
  "market_mae": 1.43,
- "floor_hit": 0.7071,
- "floor_hit_naive": 0.6318,
- "at_least_2": 0.7824,
+ "floor_hit": 0.7016,
+ "floor_hit_naive": 0.625,
+ "at_least_2": 0.7823,
  "bet": {
-  "n": 236,
-  "raw": 0.5212,
-  "floored": 0.5466,
-  "floored_under_share": 0.8644,
-  "always_under": 0.5381,
+  "n": 245,
+  "raw": 0.5102,
+  "floored": 0.5469,
+  "floored_under_share": 0.8694,
+  "always_under": 0.5388,
   "break_even": 0.524
  },
  "by_pos": [
   {
    "pos": "WR",
-   "n": 135,
-   "model": 1.556,
-   "naive": 1.452
+   "n": 141,
+   "model": 1.582,
+   "naive": 1.482
   },
   {
    "pos": "TE",
-   "n": 60,
-   "model": 1.9,
-   "naive": 1.983
+   "n": 62,
+   "model": 1.871,
+   "naive": 1.952
   },
   {
    "pos": "RB",
-   "n": 44,
-   "model": 1.409,
-   "naive": 1.727
+   "n": 45,
+   "model": 1.4,
+   "naive": 1.689
   }
  ],
  "recent": [
+  {
+   "week": 13,
+   "player": "AJ Barner",
+   "pos": "TE",
+   "proj": 3.0,
+   "actual": 1,
+   "err": 2.0
+  },
+  {
+   "week": 13,
+   "player": "Brevyn Spann-Ford",
+   "pos": "TE",
+   "proj": 1.5,
+   "actual": 2,
+   "err": -0.5
+  },
+  {
+   "week": 13,
+   "player": "CeeDee Lamb",
+   "pos": "WR",
+   "proj": 6.0,
+   "actual": 5,
+   "err": 1.0
+  },
+  {
+   "week": 13,
+   "player": "Cooper Kupp",
+   "pos": "WR",
+   "proj": 2.5,
+   "actual": 1,
+   "err": 1.5
+  },
+  {
+   "week": 13,
+   "player": "George Pickens",
+   "pos": "WR",
+   "proj": 6.3,
+   "actual": 3,
+   "err": 3.3
+  },
+  {
+   "week": 13,
+   "player": "Javonte Williams",
+   "pos": "RB",
+   "proj": 2.2,
+   "actual": 3,
+   "err": -0.8
+  },
+  {
+   "week": 13,
+   "player": "Jaxon Smith-Njigba",
+   "pos": "WR",
+   "proj": 6.2,
+   "actual": 2,
+   "err": 4.2
+  },
+  {
+   "week": 13,
+   "player": "Rashid Shaheed",
+   "pos": "WR",
+   "proj": 1.5,
+   "actual": 2,
+   "err": -0.5
+  },
+  {
+   "week": 13,
+   "player": "Ryan Flournoy",
+   "pos": "WR",
+   "proj": 2.1,
+   "actual": 4,
+   "err": -1.9
+  },
   {
    "week": 12,
    "player": "Bucky Irving",
@@ -1573,79 +1646,7 @@
    "proj": 4.5,
    "actual": 6,
    "err": -1.5
-  },
-  {
-   "week": 6,
-   "player": "Harold Fannin Jr.",
-   "pos": "TE",
-   "proj": 3.4,
-   "actual": 1,
-   "err": 2.4
-  },
-  {
-   "week": 6,
-   "player": "Hunter Henry",
-   "pos": "TE",
-   "proj": 2.8,
-   "actual": 4,
-   "err": -1.2
-  },
-  {
-   "week": 6,
-   "player": "Isaiah Likely",
-   "pos": "TE",
-   "proj": 5.8,
-   "actual": 6,
-   "err": -0.2
-  },
-  {
-   "week": 6,
-   "player": "Jahan Dotson",
-   "pos": "WR",
-   "proj": 1.0,
-   "actual": 3,
-   "err": -2.0
-  },
-  {
-   "week": 6,
-   "player": "Jake Ferguson",
-   "pos": "TE",
-   "proj": 3.2,
-   "actual": 2,
-   "err": 1.2
-  },
-  {
-   "week": 6,
-   "player": "Jakobi Meyers",
-   "pos": "WR",
-   "proj": 2.8,
-   "actual": 5,
-   "err": -2.2
-  },
-  {
-   "week": 6,
-   "player": "Javonte Williams",
-   "pos": "RB",
-   "proj": 2.5,
-   "actual": 2,
-   "err": 0.5
-  },
-  {
-   "week": 6,
-   "player": "Jaxon Smith-Njigba",
-   "pos": "WR",
-   "proj": 6.6,
-   "actual": 12,
-   "err": -5.4
-  },
-  {
-   "week": 6,
-   "player": "Jaylen Waddle",
-   "pos": "WR",
-   "proj": 3.3,
-   "actual": 4,
-   "err": -0.7
   }
  ],
- "generated_at": "2026-12-07T23:47:03+00:00"
+ "generated_at": "2026-12-08T22:44:56+00:00"
 }
