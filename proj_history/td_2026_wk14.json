@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:54:24+00:00",
+ "generated_at": "2026-12-11T20:34:06+00:00",
  "season": 2026,
  "week": 14,
  "trained_on": [
@@ -321,20 +321,6 @@
    "i5pg": 0.38,
    "rzpg": 1.5,
    "td_rate": 0.75
-  },
-  {
-   "player": "Rhamondre Stevenson",
-   "player_id": "00-0036875",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "RB",
-   "p_any": 0.436,
-   "p_two": 0.0329,
-   "p_first": 0.1107,
-   "i5pg": 0.58,
-   "rzpg": 2.25,
-   "td_rate": 0.667
   },
   {
    "player": "Zach Charbonnet",
@@ -715,20 +701,6 @@
    "td_rate": 0.5
   },
   {
-   "player": "Aaron Jones",
-   "player_id": "00-0033293",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "RB",
-   "p_any": 0.335,
-   "p_two": 0.0699,
-   "p_first": 0.0789,
-   "i5pg": 0.5,
-   "rzpg": 2.25,
-   "td_rate": 0.5
-  },
-  {
    "player": "Nico Collins",
    "player_id": "00-0036554",
    "team": "HOU",
@@ -797,20 +769,6 @@
    "i5pg": 0.38,
    "rzpg": 2.0,
    "td_rate": 0.375
-  },
-  {
-   "player": "Justin Jefferson",
-   "player_id": "00-0036322",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.3248,
-   "p_two": 0.0646,
-   "p_first": 0.0759,
-   "i5pg": 0.55,
-   "rzpg": 1.27,
-   "td_rate": 0.455
   },
   {
    "player": "Deebo Samuel Sr.",
@@ -951,20 +909,6 @@
    "i5pg": 0.36,
    "rzpg": 1.09,
    "td_rate": 0.364
-  },
-  {
-   "player": "Jordan Mason",
-   "player_id": "00-0037525",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "RB",
-   "p_any": 0.2978,
-   "p_two": 0.0665,
-   "p_first": 0.0684,
-   "i5pg": 0.38,
-   "rzpg": 1.75,
-   "td_rate": 0.375
   },
   {
    "player": "Tyquan Thornton",
@@ -1499,20 +1443,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "T.J. Hockenson",
-   "player_id": "00-0035229",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "TE",
-   "p_any": 0.2432,
-   "p_two": 0.0267,
-   "p_first": 0.0539,
-   "i5pg": 0.27,
-   "rzpg": 1.09,
-   "td_rate": 0.364
-  },
-  {
    "player": "KC Concepcion",
    "player_id": "00-0041547",
    "team": "CLE",
@@ -1779,20 +1709,6 @@
    "td_rate": 0.25
   },
   {
-   "player": "DeMario Douglas",
-   "player_id": "00-0038621",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.2211,
-   "p_two": 0.0251,
-   "p_first": 0.0483,
-   "i5pg": 0.0,
-   "rzpg": 0.33,
-   "td_rate": 0.333
-  },
-  {
    "player": "Sione Vaki",
    "player_id": "00-0039364",
    "team": "DET",
@@ -1975,20 +1891,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Jordan Addison",
-   "player_id": "00-0038994",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.2023,
-   "p_two": 0.015,
-   "p_first": 0.0437,
-   "i5pg": 0.12,
-   "rzpg": 0.38,
-   "td_rate": 0.125
-  },
-  {
    "player": "Kimani Vidal",
    "player_id": "00-0039391",
    "team": "LAC",
@@ -2015,48 +1917,6 @@
    "i5pg": 0.11,
    "rzpg": 1.33,
    "td_rate": 0.111
-  },
-  {
-   "player": "Mack Hollins",
-   "player_id": "00-0033555",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.1955,
-   "p_two": 0.017,
-   "p_first": 0.0421,
-   "i5pg": 0.12,
-   "rzpg": 1.0,
-   "td_rate": 0.25
-  },
-  {
-   "player": "A.J. Brown",
-   "player_id": "00-0035676",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.1935,
-   "p_two": 0.0294,
-   "p_first": 0.0416,
-   "i5pg": 0.0,
-   "rzpg": 0.75,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Eli Raridon",
-   "player_id": "00-0041395",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "TE",
-   "p_any": 0.1934,
-   "p_two": 0.0231,
-   "p_first": 0.0416,
-   "i5pg": 0.27,
-   "rzpg": 0.64,
-   "td_rate": 0.273
   },
   {
    "player": "Tanner Hudson",
@@ -2115,20 +1975,6 @@
    "td_rate": 0.167
   },
   {
-   "player": "TreVeyon Henderson",
-   "player_id": "00-0040734",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "RB",
-   "p_any": 0.19,
-   "p_two": 0.023,
-   "p_first": 0.0408,
-   "i5pg": 0.0,
-   "rzpg": 0.5,
-   "td_rate": 0.167
-  },
-  {
    "player": "Xavier Worthy",
    "player_id": "00-0039894",
    "team": "KC",
@@ -2155,20 +2001,6 @@
    "i5pg": 0.27,
    "rzpg": 0.73,
    "td_rate": 0.091
-  },
-  {
-   "player": "Tai Felton",
-   "player_id": "00-0040154",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.1884,
-   "p_two": 0.0151,
-   "p_first": 0.0404,
-   "i5pg": 0.0,
-   "rzpg": 0.38,
-   "td_rate": 0.0
   },
   {
    "player": "Darius Cooper",
@@ -2297,20 +2129,6 @@
    "td_rate": 0.2
   },
   {
-   "player": "Hunter Henry",
-   "player_id": "00-0033090",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "TE",
-   "p_any": 0.1731,
-   "p_two": 0.0189,
-   "p_first": 0.0368,
-   "i5pg": 0.0,
-   "rzpg": 0.58,
-   "td_rate": 0.25
-  },
-  {
    "player": "Ja'Kobi Lane",
    "player_id": "00-0040870",
    "team": "BAL",
@@ -2393,20 +2211,6 @@
    "i5pg": 0.14,
    "rzpg": 0.29,
    "td_rate": 0.0
-  },
-  {
-   "player": "Romeo Doubs",
-   "player_id": "00-0037816",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.1652,
-   "p_two": 0.0196,
-   "p_first": 0.0349,
-   "i5pg": 0.14,
-   "rzpg": 0.86,
-   "td_rate": 0.429
   },
   {
    "player": "Malik Washington",
@@ -2561,20 +2365,6 @@
    "i5pg": 0.0,
    "rzpg": 0.22,
    "td_rate": 0.0
-  },
-  {
-   "player": "Efton Chism III",
-   "player_id": "00-0040563",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.155,
-   "p_two": 0.0189,
-   "p_first": 0.0326,
-   "i5pg": 0.11,
-   "rzpg": 0.56,
-   "td_rate": 0.222
   },
   {
    "player": "Evan Engram",
@@ -2857,20 +2647,6 @@
    "td_rate": 0.25
   },
   {
-   "player": "Gavin Bartholomew",
-   "player_id": "00-0040215",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "TE",
-   "p_any": 0.1283,
-   "p_two": 0.0195,
-   "p_first": 0.0265,
-   "i5pg": 0.0,
-   "rzpg": 0.67,
-   "td_rate": 0.167
-  },
-  {
    "player": "Chris Brooks",
    "player_id": "00-0038685",
    "team": "GB",
@@ -3023,20 +2799,6 @@
    "i5pg": 0.18,
    "rzpg": 0.45,
    "td_rate": 0.182
-  },
-  {
-   "player": "Corey Kiner",
-   "player_id": "00-0040556",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "RB",
-   "p_any": 0.1218,
-   "p_two": 0.0276,
-   "p_first": 0.0251,
-   "i5pg": 0.08,
-   "rzpg": 0.75,
-   "td_rate": 0.083
   },
   {
    "player": "Keaton Mitchell",
@@ -3317,20 +3079,6 @@
    "i5pg": 0.0,
    "rzpg": 0.75,
    "td_rate": 0.0
-  },
-  {
-   "player": "Kyle Williams",
-   "player_id": "00-0040131",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.108,
-   "p_two": 0.0106,
-   "p_first": 0.0221,
-   "i5pg": 0.0,
-   "rzpg": 0.08,
-   "td_rate": 0.167
   },
   {
    "player": "Zachariah Branch",
@@ -3627,20 +3375,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Myles Price",
-   "player_id": "00-0040506",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.0923,
-   "p_two": 0.0103,
-   "p_first": 0.0187,
-   "i5pg": 0.09,
-   "rzpg": 0.27,
-   "td_rate": 0.091
-  },
-  {
    "player": "Tylan Wallace",
    "player_id": "00-0036630",
    "team": "CLE",
@@ -3753,20 +3487,6 @@
    "td_rate": 0.167
   },
   {
-   "player": "Cody White",
-   "player_id": "00-0035891",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.0884,
-   "p_two": 0.0183,
-   "p_first": 0.0179,
-   "i5pg": 0.3,
-   "rzpg": 0.7,
-   "td_rate": 0.3
-  },
-  {
    "player": "Anthony Gould",
    "player_id": "00-0039816",
    "team": "IND",
@@ -3779,34 +3499,6 @@
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
-  },
-  {
-   "player": "Jauan Jennings",
-   "player_id": "00-0036259",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.0881,
-   "p_two": 0.0103,
-   "p_first": 0.0178,
-   "i5pg": 0.0,
-   "rzpg": 0.25,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Lan Larison",
-   "player_id": "00-0040568",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "RB",
-   "p_any": 0.0876,
-   "p_two": 0.0129,
-   "p_first": 0.0177,
-   "i5pg": 0.0,
-   "rzpg": 0.17,
-   "td_rate": 0.167
   },
   {
    "player": "Jaleel McLaughlin",
@@ -4453,20 +4145,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Ben Yurosek",
-   "player_id": "00-0040509",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "TE",
-   "p_any": 0.0603,
-   "p_two": 0.0101,
-   "p_first": 0.012,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
    "player": "Tanner Koziol",
    "player_id": "00-0041084",
    "team": "JAX",
@@ -4520,20 +4198,6 @@
    "p_first": 0.0106,
    "i5pg": 0.0,
    "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Max Bredeson",
-   "player_id": "00-0041081",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "RB",
-   "p_any": 0.0563,
-   "p_two": 0.0101,
-   "p_first": 0.0112,
-   "i5pg": 0.0,
-   "rzpg": 0.25,
    "td_rate": 0.0
   },
   {
@@ -4621,20 +4285,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Jeshaun Jones",
-   "player_id": "00-0039710",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "WR",
-   "p_any": 0.0517,
-   "p_two": 0.0101,
-   "p_first": 0.0103,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
    "player": "Payne Durham",
    "player_id": "00-0039050",
    "team": "TB",
@@ -4660,20 +4310,6 @@
    "p_first": 0.0085,
    "i5pg": 0.0,
    "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
-   "player": "DeeJay Dallas",
-   "player_id": "00-0036425",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "RB",
-   "p_any": 0.0506,
-   "p_two": 0.0101,
-   "p_first": 0.01,
-   "i5pg": 0.0,
-   "rzpg": 0.08,
    "td_rate": 0.0
   },
   {
@@ -4714,20 +4350,6 @@
    "p_any": 0.0494,
    "p_two": 0.0101,
    "p_first": 0.0086,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Demond Claiborne",
-   "player_id": "00-0041104",
-   "team": "MIN",
-   "opponent": "NE",
-   "game": "MIN@NE",
-   "pos": "RB",
-   "p_any": 0.0489,
-   "p_two": 0.0107,
-   "p_first": 0.0097,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
@@ -5134,20 +4756,6 @@
    "p_any": 0.0237,
    "p_two": 0.0101,
    "p_first": 0.0041,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Cameron Latu",
-   "player_id": "00-0038564",
-   "team": "NE",
-   "opponent": "MIN",
-   "game": "MIN@NE",
-   "pos": "TE",
-   "p_any": 0.0236,
-   "p_two": 0.0101,
-   "p_first": 0.0046,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
