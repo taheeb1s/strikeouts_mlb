@@ -1,5 +1,5 @@
 {
- "graded": 5433,
+ "graded": 5452,
  "dates": [
   "2026-10-31",
   "2026-11-01",
@@ -37,36 +37,493 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "markets": {
   "points": {
-   "mae": 4.627,
-   "bias": -0.678,
+   "mae": 4.626,
+   "bias": -0.671,
    "actual_mean": 10.9
   },
   "rebounds": {
    "mae": 1.862,
-   "bias": -0.304,
+   "bias": -0.306,
    "actual_mean": 4.18
   },
   "assists": {
    "mae": 1.334,
-   "bias": -0.248,
+   "bias": -0.247,
    "actual_mean": 2.55
   },
   "threes": {
    "mae": 0.877,
-   "bias": -0.213,
+   "bias": -0.212,
    "actual_mean": 1.3
   },
   "pra": {
-   "mae": 6.018,
-   "bias": -0.754,
+   "mae": 6.014,
+   "bias": -0.748,
    "actual_mean": 17.62
   }
  },
  "recent": [
+  {
+   "date": "2026-12-11",
+   "player": "Victor Wembanyama",
+   "points": [
+    31.4,
+    30.0
+   ],
+   "rebounds": [
+    11.8,
+    14.0
+   ],
+   "assists": [
+    3.1,
+    1.0
+   ],
+   "threes": [
+    2.0,
+    2.0
+   ],
+   "pra": [
+    43.6,
+    45.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Jayson Tatum",
+   "points": [
+    24.4,
+    14.0
+   ],
+   "rebounds": [
+    7.8,
+    18.0
+   ],
+   "assists": [
+    6.0,
+    7.0
+   ],
+   "threes": [
+    3.0,
+    0.0
+   ],
+   "pra": [
+    37.7,
+    39.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Stephon Castle",
+   "points": [
+    18.5,
+    15.0
+   ],
+   "rebounds": [
+    5.5,
+    5.0
+   ],
+   "assists": [
+    6.9,
+    5.0
+   ],
+   "threes": [
+    2.0,
+    3.0
+   ],
+   "pra": [
+    31.5,
+    25.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Dylan Harper",
+   "points": [
+    15.8,
+    11.0
+   ],
+   "rebounds": [
+    3.7,
+    4.0
+   ],
+   "assists": [
+    3.3,
+    7.0
+   ],
+   "threes": [
+    1.0,
+    0.0
+   ],
+   "pra": [
+    26.1,
+    22.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Paul George",
+   "points": [
+    15.9,
+    22.0
+   ],
+   "rebounds": [
+    4.7,
+    6.0
+   ],
+   "assists": [
+    3.1,
+    5.0
+   ],
+   "threes": [
+    3.0,
+    4.0
+   ],
+   "pra": [
+    26.0,
+    33.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "De'Aaron Fox",
+   "points": [
+    13.0,
+    3.0
+   ],
+   "rebounds": [
+    4.0,
+    5.0
+   ],
+   "assists": [
+    6.1,
+    5.0
+   ],
+   "threes": [
+    1.0,
+    1.0
+   ],
+   "pra": [
+    23.9,
+    13.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Derrick White",
+   "points": [
+    12.4,
+    19.0
+   ],
+   "rebounds": [
+    3.0,
+    4.0
+   ],
+   "assists": [
+    4.9,
+    2.0
+   ],
+   "threes": [
+    2.0,
+    4.0
+   ],
+   "pra": [
+    21.5,
+    25.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Payton Pritchard",
+   "points": [
+    13.6,
+    7.0
+   ],
+   "rebounds": [
+    3.0,
+    1.0
+   ],
+   "assists": [
+    4.3,
+    2.0
+   ],
+   "threes": [
+    2.0,
+    1.0
+   ],
+   "pra": [
+    20.5,
+    10.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Devin Vassell",
+   "points": [
+    11.9,
+    13.0
+   ],
+   "rebounds": [
+    3.1,
+    6.0
+   ],
+   "assists": [
+    2.9,
+    3.0
+   ],
+   "threes": [
+    2.0,
+    3.0
+   ],
+   "pra": [
+    20.0,
+    22.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Neemias Queta",
+   "points": [
+    9.0,
+    7.0
+   ],
+   "rebounds": [
+    6.6,
+    5.0
+   ],
+   "assists": [
+    1.2,
+    3.0
+   ],
+   "threes": [
+    0.0,
+    1.0
+   ],
+   "pra": [
+    17.1,
+    15.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Julian Champagnie",
+   "points": [
+    10.0,
+    5.0
+   ],
+   "rebounds": [
+    4.8,
+    5.0
+   ],
+   "assists": [
+    1.4,
+    3.0
+   ],
+   "threes": [
+    2.6,
+    1.0
+   ],
+   "pra": [
+    16.6,
+    13.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Mitchell Robinson",
+   "points": [
+    4.4,
+    6.0
+   ],
+   "rebounds": [
+    6.9,
+    6.0
+   ],
+   "assists": [
+    1.0,
+    0.0
+   ],
+   "threes": [
+    0.0,
+    0.0
+   ],
+   "pra": [
+    11.3,
+    12.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Baylor Scheierman",
+   "points": [
+    4.8,
+    14.0
+   ],
+   "rebounds": [
+    2.8,
+    10.0
+   ],
+   "assists": [
+    1.0,
+    2.0
+   ],
+   "threes": [
+    1.0,
+    4.0
+   ],
+   "pra": [
+    9.0,
+    26.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Carter Bryant",
+   "points": [
+    5.0,
+    7.0
+   ],
+   "rebounds": [
+    3.0,
+    3.0
+   ],
+   "assists": [
+    1.0,
+    0.0
+   ],
+   "threes": [
+    1.0,
+    1.0
+   ],
+   "pra": [
+    8.4,
+    10.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Sam Hauser",
+   "points": [
+    4.8,
+    2.0
+   ],
+   "rebounds": [
+    2.2,
+    3.0
+   ],
+   "assists": [
+    1.0,
+    0.0
+   ],
+   "threes": [
+    1.8,
+    0.0
+   ],
+   "pra": [
+    7.3,
+    5.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Tarris Reed Jr.",
+   "points": [
+    1.4,
+    0.0
+   ],
+   "rebounds": [
+    3.5,
+    2.0
+   ],
+   "assists": [
+    0.0,
+    0.0
+   ],
+   "threes": [
+    0.0,
+    0.0
+   ],
+   "pra": [
+    7.1,
+    2.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Jordan Walsh",
+   "points": [
+    3.3,
+    3.0
+   ],
+   "rebounds": [
+    2.8,
+    0.0
+   ],
+   "assists": [
+    0.0,
+    1.0
+   ],
+   "threes": [
+    0.0,
+    1.0
+   ],
+   "pra": [
+    6.3,
+    4.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Jordan McLaughlin",
+   "points": [
+    2.3,
+    0.0
+   ],
+   "rebounds": [
+    1.1,
+    1.0
+   ],
+   "assists": [
+    1.0,
+    0.0
+   ],
+   "threes": [
+    0.0,
+    0.0
+   ],
+   "pra": [
+    5.2,
+    1.0
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "player": "Harrison Barnes",
+   "points": [
+    2.9,
+    0.0
+   ],
+   "rebounds": [
+    1.0,
+    2.0
+   ],
+   "assists": [
+    0.0,
+    0.0
+   ],
+   "threes": [
+    0.0,
+    0.0
+   ],
+   "pra": [
+    4.5,
+    2.0
+   ]
+  },
   {
    "date": "2026-12-10",
    "player": "Nikola Jokic",
@@ -1852,7 +2309,7 @@
    ],
    "rebounds": [
     2.2,
-    3.0
+    4.0
    ],
    "assists": [
     6.4,
@@ -1864,7 +2321,7 @@
    ],
    "pra": [
     22.6,
-    11.0
+    12.0
    ]
   },
   {
@@ -6810,463 +7267,7 @@
     24.9,
     24.0
    ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Nickeil Alexander-Walker",
-   "points": [
-    19.2,
-    20.0
-   ],
-   "rebounds": [
-    3.1,
-    6.0
-   ],
-   "assists": [
-    2.6,
-    4.0
-   ],
-   "threes": [
-    3.0,
-    1.0
-   ],
-   "pra": [
-    24.6,
-    30.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Cam Spencer",
-   "points": [
-    12.8,
-    15.0
-   ],
-   "rebounds": [
-    3.0,
-    6.0
-   ],
-   "assists": [
-    5.5,
-    6.0
-   ],
-   "threes": [
-    2.0,
-    1.0
-   ],
-   "pra": [
-    23.0,
-    27.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Dyson Daniels",
-   "points": [
-    9.9,
-    11.0
-   ],
-   "rebounds": [
-    8.1,
-    10.0
-   ],
-   "assists": [
-    5.9,
-    4.0
-   ],
-   "threes": [
-    0.0,
-    0.0
-   ],
-   "pra": [
-    23.0,
-    25.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Onyeka Okongwu",
-   "points": [
-    12.4,
-    19.0
-   ],
-   "rebounds": [
-    7.5,
-    14.0
-   ],
-   "assists": [
-    2.1,
-    8.0
-   ],
-   "threes": [
-    1.7,
-    5.0
-   ],
-   "pra": [
-    21.7,
-    41.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Derrick White",
-   "points": [
-    12.4,
-    16.0
-   ],
-   "rebounds": [
-    3.1,
-    1.0
-   ],
-   "assists": [
-    4.5,
-    5.0
-   ],
-   "threes": [
-    2.0,
-    2.0
-   ],
-   "pra": [
-    20.8,
-    22.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Payton Pritchard",
-   "points": [
-    12.4,
-    20.0
-   ],
-   "rebounds": [
-    3.0,
-    2.0
-   ],
-   "assists": [
-    4.3,
-    5.0
-   ],
-   "threes": [
-    2.0,
-    2.0
-   ],
-   "pra": [
-    20.8,
-    27.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Devin Vassell",
-   "points": [
-    13.1,
-    16.0
-   ],
-   "rebounds": [
-    3.3,
-    3.0
-   ],
-   "assists": [
-    3.0,
-    5.0
-   ],
-   "threes": [
-    2.0,
-    3.0
-   ],
-   "pra": [
-    20.7,
-    24.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Julian Champagnie",
-   "points": [
-    11.1,
-    6.0
-   ],
-   "rebounds": [
-    4.9,
-    7.0
-   ],
-   "assists": [
-    1.5,
-    2.0
-   ],
-   "threes": [
-    2.7,
-    2.0
-   ],
-   "pra": [
-    19.0,
-    15.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Neemias Queta",
-   "points": [
-    8.8,
-    8.0
-   ],
-   "rebounds": [
-    7.1,
-    6.0
-   ],
-   "assists": [
-    1.8,
-    3.0
-   ],
-   "threes": [
-    0.0,
-    1.0
-   ],
-   "pra": [
-    18.5,
-    17.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Aaron Wiggins",
-   "points": [
-    12.2,
-    16.0
-   ],
-   "rebounds": [
-    3.3,
-    0.0
-   ],
-   "assists": [
-    2.0,
-    2.0
-   ],
-   "threes": [
-    2.0,
-    4.0
-   ],
-   "pra": [
-    17.3,
-    18.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Keldon Johnson",
-   "points": [
-    9.5,
-    6.0
-   ],
-   "rebounds": [
-    4.6,
-    2.0
-   ],
-   "assists": [
-    1.4,
-    1.0
-   ],
-   "threes": [
-    0.0,
-    0.0
-   ],
-   "pra": [
-    15.2,
-    9.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Kingston Flemings",
-   "points": [
-    6.7,
-    5.0
-   ],
-   "rebounds": [
-    3.1,
-    0.0
-   ],
-   "assists": [
-    4.6,
-    3.0
-   ],
-   "threes": [
-    0.0,
-    1.0
-   ],
-   "pra": [
-    14.2,
-    8.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Zach Edey",
-   "points": [
-    6.5,
-    5.0
-   ],
-   "rebounds": [
-    6.4,
-    11.0
-   ],
-   "assists": [
-    0.9,
-    1.0
-   ],
-   "threes": [
-    0.0,
-    0.0
-   ],
-   "pra": [
-    13.8,
-    17.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Jaylen Wells",
-   "points": [
-    8.9,
-    7.0
-   ],
-   "rebounds": [
-    3.0,
-    4.0
-   ],
-   "assists": [
-    1.0,
-    1.0
-   ],
-   "threes": [
-    1.9,
-    1.0
-   ],
-   "pra": [
-    13.7,
-    12.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Taylor Hendricks",
-   "points": [
-    8.2,
-    10.0
-   ],
-   "rebounds": [
-    3.6,
-    7.0
-   ],
-   "assists": [
-    1.0,
-    2.0
-   ],
-   "threes": [
-    1.0,
-    0.0
-   ],
-   "pra": [
-    13.0,
-    19.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Isaiah Stewart",
-   "points": [
-    8.1,
-    8.0
-   ],
-   "rebounds": [
-    3.8,
-    6.0
-   ],
-   "assists": [
-    1.0,
-    0.0
-   ],
-   "threes": [
-    0.9,
-    0.0
-   ],
-   "pra": [
-    12.8,
-    14.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Mitchell Robinson",
-   "points": [
-    4.5,
-    7.0
-   ],
-   "rebounds": [
-    6.1,
-    15.0
-   ],
-   "assists": [
-    1.0,
-    0.0
-   ],
-   "threes": [
-    0.0,
-    0.0
-   ],
-   "pra": [
-    11.7,
-    22.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Kris Murray",
-   "points": [
-    5.3,
-    5.0
-   ],
-   "rebounds": [
-    3.6,
-    1.0
-   ],
-   "assists": [
-    1.7,
-    1.0
-   ],
-   "threes": [
-    0.0,
-    1.0
-   ],
-   "pra": [
-    11.1,
-    7.0
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "player": "Corey Kispert",
-   "points": [
-    7.6,
-    11.0
-   ],
-   "rebounds": [
-    1.8,
-    8.0
-   ],
-   "assists": [
-    1.0,
-    0.0
-   ],
-   "threes": [
-    1.8,
-    1.0
-   ],
-   "pra": [
-    10.9,
-    19.0
-   ]
   }
  ],
- "generated_at": "2026-12-11T20:35:38+00:00"
+ "generated_at": "2026-12-12T23:45:45+00:00"
 }
