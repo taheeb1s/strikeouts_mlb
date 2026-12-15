@@ -1,5 +1,5 @@
 {
- "graded": 248,
+ "graded": 262,
  "weeks": [
   6,
   7,
@@ -8,45 +8,158 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
- "model_mae": 1.621,
- "naive_mae": 1.637,
- "gap": 0.016,
- "se": 0.3,
+ "model_mae": 1.611,
+ "naive_mae": 1.63,
+ "gap": 0.019,
+ "se": 0.4,
  "market_mae": 1.43,
- "floor_hit": 0.7016,
- "floor_hit_naive": 0.625,
- "at_least_2": 0.7823,
+ "floor_hit": 0.7023,
+ "floor_hit_naive": 0.626,
+ "at_least_2": 0.7672,
  "bet": {
-  "n": 245,
-  "raw": 0.5102,
-  "floored": 0.5469,
-  "floored_under_share": 0.8694,
-  "always_under": 0.5388,
+  "n": 259,
+  "raw": 0.5174,
+  "floored": 0.5483,
+  "floored_under_share": 0.8764,
+  "always_under": 0.5405,
   "break_even": 0.524
  },
  "by_pos": [
   {
    "pos": "WR",
-   "n": 141,
-   "model": 1.582,
-   "naive": 1.482
+   "n": 148,
+   "model": 1.574,
+   "naive": 1.493
   },
   {
    "pos": "TE",
-   "n": 62,
-   "model": 1.871,
-   "naive": 1.952
+   "n": 66,
+   "model": 1.833,
+   "naive": 1.924
   },
   {
    "pos": "RB",
-   "n": 45,
-   "model": 1.4,
-   "naive": 1.689
+   "n": 48,
+   "model": 1.417,
+   "naive": 1.646
   }
  ],
  "recent": [
+  {
+   "week": 14,
+   "player": "Bhayshul Tuten",
+   "pos": "RB",
+   "proj": 2.6,
+   "actual": 0,
+   "err": 2.6
+  },
+  {
+   "week": 14,
+   "player": "Brenton Strange",
+   "pos": "TE",
+   "proj": 2.8,
+   "actual": 0,
+   "err": 2.8
+  },
+  {
+   "week": 14,
+   "player": "Brian Thomas Jr.",
+   "pos": "WR",
+   "proj": 1.1,
+   "actual": 1,
+   "err": 0.1
+  },
+  {
+   "week": 14,
+   "player": "DK Metcalf",
+   "pos": "WR",
+   "proj": 3.3,
+   "actual": 3,
+   "err": 0.3
+  },
+  {
+   "week": 14,
+   "player": "Darnell Washington",
+   "pos": "TE",
+   "proj": 2.0,
+   "actual": 1,
+   "err": 1.0
+  },
+  {
+   "week": 14,
+   "player": "Germie Bernard",
+   "pos": "WR",
+   "proj": 2.9,
+   "actual": 3,
+   "err": -0.1
+  },
+  {
+   "week": 14,
+   "player": "Jakobi Meyers",
+   "pos": "WR",
+   "proj": 4.0,
+   "actual": 9,
+   "err": -5.0
+  },
+  {
+   "week": 14,
+   "player": "Jaylen Warren",
+   "pos": "RB",
+   "proj": 2.5,
+   "actual": 3,
+   "err": -0.5
+  },
+  {
+   "week": 14,
+   "player": "Josh Cameron",
+   "pos": "WR",
+   "proj": 2.3,
+   "actual": 5,
+   "err": -2.7
+  },
+  {
+   "week": 14,
+   "player": "Michael Pittman",
+   "pos": "WR",
+   "proj": 2.1,
+   "actual": 1,
+   "err": 1.1
+  },
+  {
+   "week": 14,
+   "player": "Nate Boerkircher",
+   "pos": "TE",
+   "proj": 1.2,
+   "actual": 1,
+   "err": 0.2
+  },
+  {
+   "week": 14,
+   "player": "Pat Freiermuth",
+   "pos": "TE",
+   "proj": 2.8,
+   "actual": 4,
+   "err": -1.2
+  },
+  {
+   "week": 14,
+   "player": "Rico Dowdle",
+   "pos": "RB",
+   "proj": 1.9,
+   "actual": 3,
+   "err": -1.1
+  },
+  {
+   "week": 14,
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "proj": 1.8,
+   "actual": 1,
+   "err": 0.8
+  },
   {
    "week": 13,
    "player": "AJ Barner",
@@ -1534,119 +1647,7 @@
    "proj": 4.7,
    "actual": 4,
    "err": 0.7
-  },
-  {
-   "week": 6,
-   "player": "Darnell Mooney",
-   "pos": "WR",
-   "proj": 1.6,
-   "actual": 0,
-   "err": 1.6
-  },
-  {
-   "week": 6,
-   "player": "Darnell Washington",
-   "pos": "TE",
-   "proj": 2.4,
-   "actual": 4,
-   "err": -1.6
-  },
-  {
-   "week": 6,
-   "player": "Davante Adams",
-   "pos": "WR",
-   "proj": 4.2,
-   "actual": 3,
-   "err": 1.2
-  },
-  {
-   "week": 6,
-   "player": "DeMario Douglas",
-   "pos": "WR",
-   "proj": 2.7,
-   "actual": 7,
-   "err": -4.3
-  },
-  {
-   "week": 6,
-   "player": "Denzel Boston",
-   "pos": "WR",
-   "proj": 3.2,
-   "actual": 1,
-   "err": 2.2
-  },
-  {
-   "week": 6,
-   "player": "Devaughn Vele",
-   "pos": "WR",
-   "proj": 4.2,
-   "actual": 3,
-   "err": 1.2
-  },
-  {
-   "week": 6,
-   "player": "Dontayvion Wicks",
-   "pos": "WR",
-   "proj": 3.5,
-   "actual": 2,
-   "err": 1.5
-  },
-  {
-   "week": 6,
-   "player": "Drake London",
-   "pos": "WR",
-   "proj": 4.8,
-   "actual": 4,
-   "err": 0.8
-  },
-  {
-   "week": 6,
-   "player": "Dyami Brown",
-   "pos": "WR",
-   "proj": 1.5,
-   "actual": 1,
-   "err": 0.5
-  },
-  {
-   "week": 6,
-   "player": "Emeka Egbuka",
-   "pos": "WR",
-   "proj": 3.2,
-   "actual": 7,
-   "err": -3.8
-  },
-  {
-   "week": 6,
-   "player": "Evan Engram",
-   "pos": "TE",
-   "proj": 2.3,
-   "actual": 2,
-   "err": 0.3
-  },
-  {
-   "week": 6,
-   "player": "Garrett Wilson",
-   "pos": "WR",
-   "proj": 6.5,
-   "actual": 4,
-   "err": 2.5
-  },
-  {
-   "week": 6,
-   "player": "George Kittle",
-   "pos": "TE",
-   "proj": 3.9,
-   "actual": 5,
-   "err": -1.1
-  },
-  {
-   "week": 6,
-   "player": "George Pickens",
-   "pos": "WR",
-   "proj": 4.5,
-   "actual": 6,
-   "err": -1.5
   }
  ],
- "generated_at": "2026-12-14T21:48:24+00:00"
+ "generated_at": "2026-12-15T22:35:31+00:00"
 }

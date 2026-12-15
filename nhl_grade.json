@@ -1,5 +1,5 @@
 {
- "graded": 9919,
+ "graded": 10098,
  "dates": [
   "2026-10-31",
   "2026-11-01",
@@ -40,15 +40,1090 @@
   "2026-12-09",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
- "mae": 1.003,
- "naive_mae": 1.023,
+ "mae": 1.002,
+ "naive_mae": 1.022,
  "gap": 0.02,
- "se": 7.6,
- "bias": -0.156,
- "actual_mean": 1.54,
+ "se": 7.7,
+ "bias": -0.152,
+ "actual_mean": 1.53,
  "recent": [
+  {
+   "date": "2026-12-14",
+   "player": "M. Celebrini",
+   "proj": 3.36,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "L. Draisaitl",
+   "proj": 3.14,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Quinn",
+   "proj": 2.73,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Tkachuk",
+   "proj": 2.72,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Thompson",
+   "proj": 2.69,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "D. Larkin",
+   "proj": 2.64,
+   "actual": 4
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. McDavid",
+   "proj": 2.6,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Makar",
+   "proj": 2.59,
+   "actual": 5
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Reinhart",
+   "proj": 2.45,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "N. Kadri",
+   "proj": 2.4,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "D. Guenther",
+   "proj": 2.34,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Caufield",
+   "proj": 2.34,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "Z. Benson",
+   "proj": 2.33,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Lehkonen",
+   "proj": 2.3,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Necas",
+   "proj": 2.29,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "N. Suzuki",
+   "proj": 2.27,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "E. Bouchard",
+   "proj": 2.2,
+   "actual": 5
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Keller",
+   "proj": 2.19,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Foerster",
+   "proj": 2.18,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Slafkovsk\u00fd",
+   "proj": 2.14,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Nelson",
+   "proj": 2.09,
+   "actual": 4
+  },
+  {
+   "date": "2026-12-14",
+   "player": "R. Dahlin",
+   "proj": 2.09,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Hughes",
+   "proj": 2.08,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Bennett",
+   "proj": 2.06,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "W. Smith",
+   "proj": 2.05,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "N. Schmaltz",
+   "proj": 2.02,
+   "actual": 4
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Konecny",
+   "proj": 2.02,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Lundell",
+   "proj": 1.96,
+   "actual": 5
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Verhaeghe",
+   "proj": 1.94,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "L. Hutson",
+   "proj": 1.91,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Pinto",
+   "proj": 1.87,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Wennberg",
+   "proj": 1.87,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Doan",
+   "proj": 1.83,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. St\u00fctzle",
+   "proj": 1.83,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Marchand",
+   "proj": 1.81,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Boeser",
+   "proj": 1.8,
+   "actual": 4
+  },
+  {
+   "date": "2026-12-14",
+   "player": "I. Stenberg",
+   "proj": 1.79,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "V. Trocheck",
+   "proj": 1.78,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "O. Tippett",
+   "proj": 1.77,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Jones",
+   "proj": 1.77,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Marchment",
+   "proj": 1.77,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "V. Podkolzin",
+   "proj": 1.76,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "D. Batherson",
+   "proj": 1.76,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "L. Ohgren",
+   "proj": 1.76,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "D. Toews",
+   "proj": 1.76,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "L. Cooley",
+   "proj": 1.75,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "K. Sherwood",
+   "proj": 1.73,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "R. Nugent-Hopkins",
+   "proj": 1.71,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "N. Dobson",
+   "proj": 1.7,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Kulich",
+   "proj": 1.7,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Hayton",
+   "proj": 1.69,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Schwartz",
+   "proj": 1.69,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Lee",
+   "proj": 1.68,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Misa",
+   "proj": 1.67,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "F. Hronek",
+   "proj": 1.66,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "D. Cozens",
+   "proj": 1.65,
+   "actual": 4
+  },
+  {
+   "date": "2026-12-14",
+   "player": "R. Greig",
+   "proj": 1.64,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Malinski",
+   "proj": 1.64,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Sanderson",
+   "proj": 1.63,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Rossi",
+   "proj": 1.62,
+   "actual": 5
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Lekkerim\u00e4ki",
+   "proj": 1.61,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "L. Crouse",
+   "proj": 1.59,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Michkov",
+   "proj": 1.58,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Dach",
+   "proj": 1.56,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "L. Karlsson",
+   "proj": 1.55,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Anderson",
+   "proj": 1.55,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "K. Yamamoto",
+   "proj": 1.54,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "D. O'Connor",
+   "proj": 1.52,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Zegras",
+   "proj": 1.51,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Texier",
+   "proj": 1.51,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "F. Zetterlund",
+   "proj": 1.5,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "G. Landeskog",
+   "proj": 1.46,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Barkov",
+   "proj": 1.45,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Bunting",
+   "proj": 1.44,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "Z. Bolduc",
+   "proj": 1.44,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "K. Kapanen",
+   "proj": 1.41,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Giroux",
+   "proj": 1.4,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "G. Forsling",
+   "proj": 1.39,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "E. Pettersson",
+   "proj": 1.37,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Kesselring",
+   "proj": 1.36,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "P. Kelly",
+   "proj": 1.36,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Ekholm",
+   "proj": 1.33,
+   "actual": 4
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Dvorak",
+   "proj": 1.33,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Matheson",
+   "proj": 1.32,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Amadio",
+   "proj": 1.32,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "L. Cagnoni",
+   "proj": 1.31,
+   "actual": 4
+  },
+  {
+   "date": "2026-12-14",
+   "player": "D. Simashev",
+   "proj": 1.29,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Weegar",
+   "proj": 1.29,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "N. Roy",
+   "proj": 1.27,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Newhook",
+   "proj": 1.25,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Sanheim",
+   "proj": 1.25,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Graf",
+   "proj": 1.24,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Couturier",
+   "proj": 1.23,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Knuble",
+   "proj": 1.22,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Zucker",
+   "proj": 1.22,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Lund",
+   "proj": 1.2,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "P. Danault",
+   "proj": 1.2,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "Y. Borikov",
+   "proj": 1.19,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "E. Luostarinen",
+   "proj": 1.19,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "D. Barkey",
+   "proj": 1.14,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "D. Nurse",
+   "proj": 1.13,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Chabot",
+   "proj": 1.13,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "L. O'Connor",
+   "proj": 1.1,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "N. Cates",
+   "proj": 1.1,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Trouba",
+   "proj": 1.1,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Halliday",
+   "proj": 1.09,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "O. Zellweger",
+   "proj": 1.06,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Ekblad",
+   "proj": 1.06,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "R. Ristolainen",
+   "proj": 1.05,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "K. Stenlund",
+   "proj": 1.03,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Mueller",
+   "proj": 1.03,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Drysdale",
+   "proj": 1.02,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "O. Kapanen",
+   "proj": 1.02,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Evans",
+   "proj": 1.02,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "O. Power",
+   "proj": 1.02,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Dickinson",
+   "proj": 1.0,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "F. Svechkov",
+   "proj": 0.99,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Schneider",
+   "proj": 0.98,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Gaudette",
+   "proj": 0.97,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Joseph",
+   "proj": 0.96,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "Z. Jones",
+   "proj": 0.96,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Norris",
+   "proj": 0.96,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "N. Cousins",
+   "proj": 0.95,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Dickinson",
+   "proj": 0.95,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "K. Helenius",
+   "proj": 0.94,
+   "actual": 3
+  },
+  {
+   "date": "2026-12-14",
+   "player": "L. Eller",
+   "proj": 0.93,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Gallagher",
+   "proj": 0.93,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "O. Beck",
+   "proj": 0.93,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Murphy",
+   "proj": 0.92,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "K. Kudryavtsev",
+   "proj": 0.92,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Vilmanis",
+   "proj": 0.91,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Burakovsky",
+   "proj": 0.91,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Formenton",
+   "proj": 0.91,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. York",
+   "proj": 0.9,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "R. Shea",
+   "proj": 0.9,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "P. Cotter",
+   "proj": 0.89,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Kleven",
+   "proj": 0.89,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. McBain",
+   "proj": 0.88,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Kulak",
+   "proj": 0.88,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Burns",
+   "proj": 0.88,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "N. Acciari",
+   "proj": 0.85,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Marino",
+   "proj": 0.85,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "D. Orlov",
+   "proj": 0.84,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "P. Krebs",
+   "proj": 0.83,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Peeke",
+   "proj": 0.83,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "N. Mikkola",
+   "proj": 0.81,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Spence",
+   "proj": 0.8,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "Z. Ostapchuk",
+   "proj": 0.79,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "N. Schmidt",
+   "proj": 0.79,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Goodrow",
+   "proj": 0.78,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Malenstyn",
+   "proj": 0.78,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Carrick",
+   "proj": 0.76,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Xhekaj",
+   "proj": 0.76,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "U. Balinskis",
+   "proj": 0.74,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Wouters",
+   "proj": 0.74,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Carrier",
+   "proj": 0.74,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Willander",
+   "proj": 0.73,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "E. Pettersson",
+   "proj": 0.71,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "O. Bonk",
+   "proj": 0.7,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Frederic",
+   "proj": 0.7,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Quillan",
+   "proj": 0.69,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "J. Oleksiak",
+   "proj": 0.68,
+   "actual": 2
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Zub",
+   "proj": 0.68,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "C. Timmins",
+   "proj": 0.68,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Reilly",
+   "proj": 0.65,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Kozak",
+   "proj": 0.65,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "T. Emberson",
+   "proj": 0.65,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "L. Schenn",
+   "proj": 0.64,
+   "actual": 4
+  },
+  {
+   "date": "2026-12-14",
+   "player": "O. Michaels",
+   "proj": 0.63,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Benoit",
+   "proj": 0.62,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "M. Jones",
+   "proj": 0.62,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "B. Imama",
+   "proj": 0.61,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "N. Matinpalo",
+   "proj": 0.61,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "G. Hathaway",
+   "proj": 0.61,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "A. Engstrom",
+   "proj": 0.61,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "S. Mukhamadullin",
+   "proj": 0.6,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "H. Hodgson",
+   "proj": 0.6,
+   "actual": 1
+  },
+  {
+   "date": "2026-12-14",
+   "player": "L. Crevier",
+   "proj": 0.58,
+   "actual": 0
+  },
+  {
+   "date": "2026-12-14",
+   "player": "D. Kulikov",
+   "proj": 0.52,
+   "actual": 0
+  },
   {
    "date": "2026-12-13",
    "player": "C. Gauthier",
@@ -474,1081 +1549,7 @@
    "player": "J. Slavin",
    "proj": 1.2,
    "actual": 2
-  },
-  {
-   "date": "2026-12-13",
-   "player": "C. Sillinger",
-   "proj": 1.2,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "J. Staal",
-   "proj": 1.2,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-13",
-   "player": "R. Thomas",
-   "proj": 1.17,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "M. Khusnutdinov",
-   "proj": 1.17,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-13",
-   "player": "J. Barron",
-   "proj": 1.16,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-13",
-   "player": "Y. Gourde",
-   "proj": 1.16,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "C. McAvoy",
-   "proj": 1.16,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "A. Nikishin",
-   "proj": 1.14,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "R. McLeod",
-   "proj": 1.13,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "S. Kuraly",
-   "proj": 1.13,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "J. Chatfield",
-   "proj": 1.12,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "C. D'Astous",
-   "proj": 1.12,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-13",
-   "player": "V. Gavrikov",
-   "proj": 1.11,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "J. Chmelar",
-   "proj": 1.11,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-13",
-   "player": "C. Garland",
-   "proj": 1.09,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "T. Jeannot",
-   "proj": 1.08,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-13",
-   "player": "T. Blueger",
-   "proj": 1.08,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "M. Poitras",
-   "proj": 1.08,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "D. Mateychuk",
-   "proj": 1.07,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "A. Kaskimaki",
-   "proj": 1.07,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-13",
-   "player": "M. Sasson",
-   "proj": 1.06,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "L. Mailloux",
-   "proj": 1.03,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "A. Fox",
-   "proj": 1.03,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-13",
-   "player": "N. Laba",
-   "proj": 1.03,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "A. Toropchenko",
-   "proj": 1.02,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "S. Colangelo",
-   "proj": 1.02,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "T. Luneau",
-   "proj": 1.01,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-13",
-   "player": "J. Williams",
-   "proj": 1.0,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-13",
-   "player": "J. Viel",
-   "proj": 0.97,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "M. Pyyhtia",
-   "proj": 0.97,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "B. Duhaime",
-   "proj": 0.97,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-13",
-   "player": "C. Sissons",
-   "proj": 0.97,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "N. Nesterenko",
-   "proj": 0.94,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "M. Rielly",
-   "proj": 0.94,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "M. Lohrei",
-   "proj": 0.93,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "P. Mintyukov",
-   "proj": 0.9,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "M. Kastelic",
-   "proj": 0.9,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-13",
-   "player": "V. Hedman",
-   "proj": 0.89,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-13",
-   "player": "J. McCabe",
-   "proj": 0.87,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "D. Severson",
-   "proj": 0.87,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "M. Pettersson",
-   "proj": 0.86,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "E. Cernak",
-   "proj": 0.86,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-13",
-   "player": "J. LaCombe",
-   "proj": 0.85,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "C. Fowler",
-   "proj": 0.83,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "D. Joshua",
-   "proj": 0.82,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "L. Del Bel Belluz",
-   "proj": 0.81,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "C. Clifton",
-   "proj": 0.81,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "J. Aspirot",
-   "proj": 0.8,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "S. Durzi",
-   "proj": 0.77,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "D. Fabbro",
-   "proj": 0.77,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "S. Sabourin",
-   "proj": 0.77,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-13",
-   "player": "N. Deslauriers",
-   "proj": 0.76,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "F. Brunet",
-   "proj": 0.76,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "W. Borgen",
-   "proj": 0.75,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "T. Stecher",
-   "proj": 0.75,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "J. Moser",
-   "proj": 0.72,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "D. Helleson",
-   "proj": 0.72,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "B. Carlo",
-   "proj": 0.71,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "R. Johnston",
-   "proj": 0.71,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "R. McDonagh",
-   "proj": 0.69,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-13",
-   "player": "T. Raddysh",
-   "proj": 0.67,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "D. Mermis",
-   "proj": 0.66,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "I. Lundestrom",
-   "proj": 0.64,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "M. Rempe",
-   "proj": 0.63,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-13",
-   "player": "E. Gudbranson",
-   "proj": 0.56,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-13",
-   "player": "M. Robertson",
-   "proj": 0.51,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "C. Gauthier",
-   "proj": 3.38,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "K. Connor",
-   "proj": 3.37,
-   "actual": 5
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Hughes",
-   "proj": 3.25,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "L. Draisaitl",
-   "proj": 3.2,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "T. Meier",
-   "proj": 3.05,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Boldy",
-   "proj": 3.0,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "Z. Werenski",
-   "proj": 2.87,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "R. Josi",
-   "proj": 2.77,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "B. Tkachuk",
-   "proj": 2.76,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-12",
-   "player": "A. DeBrincat",
-   "proj": 2.74,
-   "actual": 7
-  },
-  {
-   "date": "2026-12-12",
-   "player": "D. Larkin",
-   "proj": 2.7,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-12",
-   "player": "C. Makar",
-   "proj": 2.7,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Robertson",
-   "proj": 2.66,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-12",
-   "player": "C. McDavid",
-   "proj": 2.66,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "T. Thompson",
-   "proj": 2.65,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "A. Laferriere",
-   "proj": 2.64,
-   "actual": 7
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Guentzel",
-   "proj": 2.64,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Quinn",
-   "proj": 2.61,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "A. Gritsyuk",
-   "proj": 2.57,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "A. Panarin",
-   "proj": 2.57,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Eichel",
-   "proj": 2.56,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "A. Matthews",
-   "proj": 2.56,
-   "actual": 7
-  },
-  {
-   "date": "2026-12-12",
-   "player": "F. Forsberg",
-   "proj": 2.55,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "W. Johnston",
-   "proj": 2.53,
-   "actual": 7
-  },
-  {
-   "date": "2026-12-12",
-   "player": "A. Kempe",
-   "proj": 2.52,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Eriksson Ek",
-   "proj": 2.47,
-   "actual": 6
-  },
-  {
-   "date": "2026-12-12",
-   "player": "S. Reinhart",
-   "proj": 2.45,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "C. Caufield",
-   "proj": 2.43,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "Z. Benson",
-   "proj": 2.43,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "L. Evangelista",
-   "proj": 2.42,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "D. Raddysh",
-   "proj": 2.4,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "N. Suzuki",
-   "proj": 2.4,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "N. Kadri",
-   "proj": 2.39,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Necas",
-   "proj": 2.39,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "V. Arvidsson",
-   "proj": 2.38,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Marchessault",
-   "proj": 2.37,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "D. Hamilton",
-   "proj": 2.36,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "L. Hughes",
-   "proj": 2.34,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-12",
-   "player": "A. Tuch",
-   "proj": 2.33,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "D. Guenther",
-   "proj": 2.29,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Slafkovsk\u00fd",
-   "proj": 2.27,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "A. Lehkonen",
-   "proj": 2.26,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "A. Fantilli",
-   "proj": 2.25,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "Q. Hughes",
-   "proj": 2.25,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "C. Keller",
-   "proj": 2.24,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "B. Sennecke",
-   "proj": 2.24,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "S. Bennett",
-   "proj": 2.23,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "N. Hischier",
-   "proj": 2.23,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "K. Marchenko",
-   "proj": 2.23,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "R. Rakell",
-   "proj": 2.2,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Tkachuk",
-   "proj": 2.19,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "L. Raymond",
-   "proj": 2.17,
-   "actual": 6
-  },
-  {
-   "date": "2026-12-12",
-   "player": "S. Stamkos",
-   "proj": 2.16,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Roslovic",
-   "proj": 2.16,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "C. Perfetti",
-   "proj": 2.15,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Carlson",
-   "proj": 2.13,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "B. Faber",
-   "proj": 2.13,
-   "actual": 6
-  },
-  {
-   "date": "2026-12-12",
-   "player": "B. Kindel",
-   "proj": 2.13,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "C. Hutson",
-   "proj": 2.13,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "D. Holloway",
-   "proj": 2.12,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "B. Nelson",
-   "proj": 2.12,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "E. Bouchard",
-   "proj": 2.1,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-12",
-   "player": "R. Leonard",
-   "proj": 2.07,
-   "actual": 5
-  },
-  {
-   "date": "2026-12-12",
-   "player": "E. Malkin",
-   "proj": 2.07,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "W. Nylander",
-   "proj": 2.07,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Marner",
-   "proj": 2.05,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "C. Coyle",
-   "proj": 2.05,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "V. Olofsson",
-   "proj": 2.05,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Snuggerud",
-   "proj": 2.04,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "C. Brown",
-   "proj": 2.03,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "T. Hughes",
-   "proj": 2.03,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "B. Marchand",
-   "proj": 2.02,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "B. Point",
-   "proj": 2.02,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Rantanen",
-   "proj": 2.01,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "T. Hertl",
-   "proj": 2.0,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "N. Schmaltz",
-   "proj": 1.99,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "L. Hutson",
-   "proj": 1.99,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "C. Verhaeghe",
-   "proj": 1.98,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "A. Lundell",
-   "proj": 1.97,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. McTavish",
-   "proj": 1.97,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "W. Karlsson",
-   "proj": 1.96,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "T. Connelly",
-   "proj": 1.93,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "B. Jenner",
-   "proj": 1.9,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Barron",
-   "proj": 1.88,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "K. Johnson",
-   "proj": 1.87,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "S. Pinto",
-   "proj": 1.84,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "D. Batherson",
-   "proj": 1.84,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "V. Podkolzin",
-   "proj": 1.83,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Tavares",
-   "proj": 1.83,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "L. Cooley",
-   "proj": 1.82,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "R. Dahlin",
-   "proj": 1.82,
-   "actual": 5
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Scheifele",
-   "proj": 1.82,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "V. Trocheck",
-   "proj": 1.82,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Seider",
-   "proj": 1.82,
-   "actual": 6
-  },
-  {
-   "date": "2026-12-12",
-   "player": "L. Ohgren",
-   "proj": 1.79,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Kasper",
-   "proj": 1.79,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Peterka",
-   "proj": 1.79,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "D. Toews",
-   "proj": 1.78,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Beniers",
-   "proj": 1.78,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "P. Zacha",
-   "proj": 1.77,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Stone",
-   "proj": 1.77,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Doan",
-   "proj": 1.77,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Bourque",
-   "proj": 1.77,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "A. Frondell",
-   "proj": 1.77,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Geekie",
-   "proj": 1.76,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-12",
-   "player": "S. Crosby",
-   "proj": 1.76,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Knies",
-   "proj": 1.76,
-   "actual": 5
-  },
-  {
-   "date": "2026-12-12",
-   "player": "K. Fiala",
-   "proj": 1.76,
-   "actual": 4
-  },
-  {
-   "date": "2026-12-12",
-   "player": "T. St\u00fctzle",
-   "proj": 1.76,
-   "actual": 3
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Eberle",
-   "proj": 1.76,
-   "actual": 0
-  },
-  {
-   "date": "2026-12-12",
-   "player": "B. Boeser",
-   "proj": 1.76,
-   "actual": 1
-  },
-  {
-   "date": "2026-12-12",
-   "player": "M. Granlund",
-   "proj": 1.76,
-   "actual": 2
-  },
-  {
-   "date": "2026-12-12",
-   "player": "J. Kulich",
-   "proj": 1.75,
-   "actual": 3
   }
  ],
- "generated_at": "2026-12-14T21:50:47+00:00"
+ "generated_at": "2026-12-15T22:38:50+00:00"
 }
