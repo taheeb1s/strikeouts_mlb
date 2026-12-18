@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:44:48+00:00",
+ "generated_at": "2026-12-18T16:33:23+00:00",
  "season": 2026,
  "week": 15,
  "trained_on": [
@@ -83,20 +83,6 @@
    "i5pg": 1.15,
    "rzpg": 4.92,
    "td_rate": 0.923
-  },
-  {
-   "player": "Christian McCaffrey",
-   "player_id": "00-0033280",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "RB",
-   "p_any": 0.5732,
-   "p_two": 0.1685,
-   "p_first": 0.1588,
-   "i5pg": 1.46,
-   "rzpg": 4.08,
-   "td_rate": 1.231
   },
   {
    "player": "Josh Jacobs",
@@ -265,20 +251,6 @@
    "i5pg": 1.22,
    "rzpg": 2.56,
    "td_rate": 0.889
-  },
-  {
-   "player": "Omarion Hampton",
-   "player_id": "00-0040666",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "RB",
-   "p_any": 0.4625,
-   "p_two": 0.0854,
-   "p_first": 0.1158,
-   "i5pg": 0.77,
-   "rzpg": 2.77,
-   "td_rate": 0.462
   },
   {
    "player": "Derrick Henry",
@@ -687,20 +659,6 @@
    "td_rate": 0.364
   },
   {
-   "player": "Deebo Samuel Sr.",
-   "player_id": "00-0035719",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.3666,
-   "p_two": 0.0627,
-   "p_first": 0.0852,
-   "i5pg": 0.22,
-   "rzpg": 1.22,
-   "td_rate": 0.556
-  },
-  {
    "player": "Justin Jefferson",
    "player_id": "00-0036322",
    "team": "MIN",
@@ -769,20 +727,6 @@
    "i5pg": 0.5,
    "rzpg": 1.17,
    "td_rate": 0.5
-  },
-  {
-   "player": "George Kittle",
-   "player_id": "00-0033288",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "TE",
-   "p_any": 0.3449,
-   "p_two": 0.062,
-   "p_first": 0.0789,
-   "i5pg": 0.31,
-   "rzpg": 1.46,
-   "td_rate": 0.769
   },
   {
    "player": "Travis Kelce",
@@ -1275,20 +1219,6 @@
    "td_rate": 0.364
   },
   {
-   "player": "Mike Evans",
-   "player_id": "00-0031408",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.2992,
-   "p_two": 0.0329,
-   "p_first": 0.0663,
-   "i5pg": 0.5,
-   "rzpg": 1.2,
-   "td_rate": 0.4
-  },
-  {
    "player": "Tyler Higbee",
    "player_id": "00-0033110",
    "team": "LA",
@@ -1681,20 +1611,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Ladd McConkey",
-   "player_id": "00-0039915",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.2544,
-   "p_two": 0.0445,
-   "p_first": 0.0548,
-   "i5pg": 0.0,
-   "rzpg": 0.7,
-   "td_rate": 0.4
-  },
-  {
    "player": "Xavier Hutchinson",
    "player_id": "00-0038618",
    "team": "HOU",
@@ -1975,20 +1891,6 @@
    "td_rate": 0.091
   },
   {
-   "player": "Keenan Allen",
-   "player_id": "00-0030279",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.2198,
-   "p_two": 0.0258,
-   "p_first": 0.0463,
-   "i5pg": 0.15,
-   "rzpg": 0.46,
-   "td_rate": 0.154
-  },
-  {
    "player": "Gunnar Helm",
    "player_id": "00-0040584",
    "team": "TEN",
@@ -2157,20 +2059,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Kaelon Black",
-   "player_id": "00-0041052",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "RB",
-   "p_any": 0.2004,
-   "p_two": 0.0339,
-   "p_first": 0.0417,
-   "i5pg": 0.31,
-   "rzpg": 1.08,
-   "td_rate": 0.231
-  },
-  {
    "player": "Noah Fant",
    "player_id": "00-0035644",
    "team": "NO",
@@ -2281,20 +2169,6 @@
    "i5pg": 0.23,
    "rzpg": 0.62,
    "td_rate": 0.231
-  },
-  {
-   "player": "Oronde Gadsden II",
-   "player_id": "00-0040189",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "TE",
-   "p_any": 0.1925,
-   "p_two": 0.0192,
-   "p_first": 0.0399,
-   "i5pg": 0.08,
-   "rzpg": 0.75,
-   "td_rate": 0.167
   },
   {
    "player": "Antonio Williams",
@@ -2479,20 +2353,6 @@
    "td_rate": 0.3
   },
   {
-   "player": "Tre Harris",
-   "player_id": "00-0040727",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.1811,
-   "p_two": 0.0184,
-   "p_first": 0.0373,
-   "i5pg": 0.0,
-   "rzpg": 0.45,
-   "td_rate": 0.0
-  },
-  {
    "player": "Kevin Coleman Jr.",
    "player_id": "00-0041529",
    "team": "MIA",
@@ -2675,20 +2535,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Demarcus Robinson",
-   "player_id": "00-0032775",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.164,
-   "p_two": 0.0201,
-   "p_first": 0.0334,
-   "i5pg": 0.25,
-   "rzpg": 0.75,
-   "td_rate": 0.25
-  },
-  {
    "player": "Brian Thomas Jr.",
    "player_id": "00-0039893",
    "team": "JAX",
@@ -2745,20 +2591,6 @@
    "td_rate": 0.167
   },
   {
-   "player": "David Njoku",
-   "player_id": "00-0033885",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "TE",
-   "p_any": 0.1607,
-   "p_two": 0.0184,
-   "p_first": 0.0327,
-   "i5pg": 0.17,
-   "rzpg": 1.0,
-   "td_rate": 0.0
-  },
-  {
    "player": "Jahan Dotson",
    "player_id": "00-0037741",
    "team": "ATL",
@@ -2771,20 +2603,6 @@
    "i5pg": 0.09,
    "rzpg": 0.73,
    "td_rate": 0.182
-  },
-  {
-   "player": "Kimani Vidal",
-   "player_id": "00-0039391",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "RB",
-   "p_any": 0.1601,
-   "p_two": 0.0438,
-   "p_first": 0.0325,
-   "i5pg": 0.0,
-   "rzpg": 0.5,
-   "td_rate": 0.2
   },
   {
    "player": "Davis Allen",
@@ -3375,20 +3193,6 @@
    "td_rate": 0.2
   },
   {
-   "player": "Brandin Cooks",
-   "player_id": "00-0031236",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.1196,
-   "p_two": 0.0141,
-   "p_first": 0.0238,
-   "i5pg": 0.0,
-   "rzpg": 0.4,
-   "td_rate": 0.2
-  },
-  {
    "player": "Bo Melton",
    "player_id": "00-0037091",
    "team": "GB",
@@ -3445,20 +3249,6 @@
    "td_rate": 0.091
   },
   {
-   "player": "Quentin Johnston",
-   "player_id": "00-0038544",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.1165,
-   "p_two": 0.016,
-   "p_first": 0.0231,
-   "i5pg": 0.0,
-   "rzpg": 0.08,
-   "td_rate": 0.167
-  },
-  {
    "player": "Josh Palmer",
    "player_id": "00-0036988",
    "team": "BUF",
@@ -3513,20 +3303,6 @@
    "i5pg": 0.25,
    "rzpg": 0.25,
    "td_rate": 0.25
-  },
-  {
-   "player": "Keaton Mitchell",
-   "player_id": "00-0038454",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "RB",
-   "p_any": 0.1146,
-   "p_two": 0.0235,
-   "p_first": 0.0227,
-   "i5pg": 0.17,
-   "rzpg": 0.75,
-   "td_rate": 0.083
   },
   {
    "player": "Velus Jones Jr.",
@@ -3695,20 +3471,6 @@
    "i5pg": 0.25,
    "rzpg": 0.5,
    "td_rate": 0.375
-  },
-  {
-   "player": "Jordan Watkins",
-   "player_id": "00-0040172",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.1083,
-   "p_two": 0.0146,
-   "p_first": 0.0214,
-   "i5pg": 0.0,
-   "rzpg": 0.25,
-   "td_rate": 0.125
   },
   {
    "player": "Kyle Williams",
@@ -4369,20 +4131,6 @@
    "td_rate": 0.077
   },
   {
-   "player": "Luke Farrell",
-   "player_id": "00-0036887",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "TE",
-   "p_any": 0.0796,
-   "p_two": 0.0101,
-   "p_first": 0.0155,
-   "i5pg": 0.09,
-   "rzpg": 0.27,
-   "td_rate": 0.091
-  },
-  {
    "player": "Tyler Conklin",
    "player_id": "00-0034270",
    "team": "DET",
@@ -4423,20 +4171,6 @@
    "i5pg": 0.0,
    "rzpg": 0.5,
    "td_rate": 0.25
-  },
-  {
-   "player": "Charlie Kolar",
-   "player_id": "00-0038046",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "TE",
-   "p_any": 0.0775,
-   "p_two": 0.0142,
-   "p_first": 0.015,
-   "i5pg": 0.0,
-   "rzpg": 0.18,
-   "td_rate": 0.0
   },
   {
    "player": "Lew Nichols III",
@@ -4943,20 +4677,6 @@
    "td_rate": 0.1
   },
   {
-   "player": "KeAndre Lambert-Smith",
-   "player_id": "00-0040184",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.0592,
-   "p_two": 0.015,
-   "p_first": 0.0114,
-   "i5pg": 0.0,
-   "rzpg": 0.33,
-   "td_rate": 0.0
-  },
-  {
    "player": "Payne Durham",
    "player_id": "00-0039050",
    "team": "TB",
@@ -5067,20 +4787,6 @@
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
-  },
-  {
-   "player": "Derius Davis",
-   "player_id": "00-0038573",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.0551,
-   "p_two": 0.0101,
-   "p_first": 0.0106,
-   "i5pg": 0.0,
-   "rzpg": 0.08,
-   "td_rate": 0.083
   },
   {
    "player": "Tylan Wallace",
@@ -5279,20 +4985,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "KhaDarel Hodge",
-   "player_id": "00-0034854",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.0448,
-   "p_two": 0.0101,
-   "p_first": 0.0085,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
    "player": "David Moore",
    "player_id": "00-0033589",
    "team": "CAR",
@@ -5375,20 +5067,6 @@
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
-  },
-  {
-   "player": "Hayden Rucci",
-   "player_id": "00-0039489",
-   "team": "LAC",
-   "opponent": "SF",
-   "game": "SF@LAC",
-   "pos": "TE",
-   "p_any": 0.0392,
-   "p_two": 0.0133,
-   "p_first": 0.0075,
-   "i5pg": 0.0,
-   "rzpg": 0.25,
-   "td_rate": 0.25
   },
   {
    "player": "Coleman Owen",
@@ -5615,20 +5293,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Jacob Cowing",
-   "player_id": "00-0039365",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "WR",
-   "p_any": 0.0242,
-   "p_two": 0.0101,
-   "p_first": 0.0046,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
    "player": "Jake Briningstool",
    "player_id": "00-0040081",
    "team": "KC",
@@ -5636,20 +5300,6 @@
    "game": "NE@KC",
    "pos": "TE",
    "p_any": 0.0234,
-   "p_two": 0.0101,
-   "p_first": 0.0043,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Jordan James",
-   "player_id": "00-0040177",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "RB",
-   "p_any": 0.0227,
    "p_two": 0.0101,
    "p_first": 0.0043,
    "i5pg": 0.0,
@@ -5750,20 +5400,6 @@
    "p_any": 0.0186,
    "p_two": 0.0101,
    "p_first": 0.0035,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Brayden Willis",
-   "player_id": "00-0038643",
-   "team": "SF",
-   "opponent": "LAC",
-   "game": "SF@LAC",
-   "pos": "TE",
-   "p_any": 0.0181,
-   "p_two": 0.0101,
-   "p_first": 0.0034,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
