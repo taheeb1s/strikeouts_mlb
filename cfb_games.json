@@ -1,88 +1,88 @@
 {
- "generated_at": "2026-12-19T15:15:38+00:00",
+ "generated_at": "2026-12-20T13:55:13+00:00",
  "backtest": {
-  "games": 7581,
+  "games": 7584,
   "accuracy": 0.7053,
   "home_baseline": 0.5832,
-  "margin_mae": 13.48,
+  "margin_mae": 13.47,
   "seasons": "2017-2026"
  },
  "ratings": {
-  "Georgia": 2021.0,
-  "Utah": 1938.8,
-  "Notre Dame": 1929.4,
-  "Wake Forest": 1891.7,
-  "Indiana": 1886.9,
-  "Miami": 1868.6,
-  "Texas Tech": 1866.3,
-  "Texas": 1861.7,
-  "Tennessee": 1858.3,
-  "Iowa": 1852.0,
-  "BYU": 1832.0,
-  "USC": 1819.8,
-  "Alabama": 1799.2,
-  "Ohio State": 1792.1,
-  "Oregon": 1787.9,
-  "Arizona": 1779.1,
-  "Oklahoma": 1768.7,
-  "Boise State": 1761.8,
-  "Washington": 1756.0,
+  "Georgia": 2022.4,
+  "Utah": 1938.4,
+  "Notre Dame": 1930.6,
+  "Wake Forest": 1892.9,
+  "Indiana": 1887.2,
+  "Miami": 1875.7,
+  "Texas": 1868.7,
+  "Texas Tech": 1859.6,
+  "Tennessee": 1856.0,
+  "Iowa": 1855.4,
+  "BYU": 1831.9,
+  "USC": 1820.0,
+  "Alabama": 1798.6,
+  "Ohio State": 1793.3,
+  "Oregon": 1788.2,
+  "Arizona": 1777.8,
+  "Oklahoma": 1769.5,
+  "Washington": 1756.7,
+  "Boise State": 1753.5,
   "Georgia Southern": 1737.3,
-  "Ole Miss": 1735.0,
+  "Ole Miss": 1736.1,
   "New Mexico": 1728.1,
-  "LSU": 1726.6,
-  "Louisville": 1719.6,
+  "LSU": 1726.5,
+  "Louisville": 1719.7,
   "Auburn": 1706.5,
-  "UTSA": 1705.0,
-  "Missouri": 1682.9,
-  "Houston": 1668.7,
-  "Wisconsin": 1658.0,
-  "Toledo": 1657.1,
-  "UCLA": 1656.7,
-  "Florida": 1656.4,
+  "UTSA": 1705.6,
+  "Missouri": 1684.2,
+  "Houston": 1668.2,
+  "Wisconsin": 1658.8,
+  "Florida": 1657.0,
+  "UCLA": 1656.9,
+  "Toledo": 1656.8,
   "James Madison": 1654.1,
-  "Clemson": 1648.7,
-  "Liberty": 1647.9,
-  "Penn State": 1638.8,
+  "Clemson": 1649.8,
+  "Liberty": 1647.8,
+  "Penn State": 1639.0,
   "Florida Atlantic": 1629.3,
-  "Virginia": 1628.0,
-  "Duke": 1627.3,
+  "Duke": 1628.2,
+  "Virginia": 1628.1,
   "North Dakota State": 1620.4
  },
  "results": {
-  "graded": 781,
-  "won": 554,
-  "lost": 227,
-  "win_pct": 0.7093,
-  "home_baseline": 0.5992,
-  "margin_mae": 13.0,
+  "graded": 784,
+  "won": 556,
+  "lost": 228,
+  "win_pct": 0.7092,
+  "home_baseline": 0.5995,
+  "margin_mae": 12.97,
   "bands": [
    {
     "band": "50-60%",
     "n": 180,
-    "won": 100,
+    "won": 99,
     "said": 0.55,
-    "happened": 0.556
+    "happened": 0.55
    },
    {
     "band": "60-70%",
-    "n": 180,
-    "won": 119,
-    "said": 0.651,
-    "happened": 0.661
+    "n": 184,
+    "won": 123,
+    "said": 0.652,
+    "happened": 0.668
    },
    {
     "band": "70-80%",
-    "n": 205,
-    "won": 152,
-    "said": 0.743,
-    "happened": 0.741
+    "n": 204,
+    "won": 151,
+    "said": 0.744,
+    "happened": 0.74
    },
    {
     "band": "80-90%",
     "n": 163,
     "won": 135,
-    "said": 0.848,
+    "said": 0.847,
     "happened": 0.828
    },
    {
@@ -109,7 +109,7 @@
     "away": "North Texas",
     "home": "UTSA",
     "pick": "UTSA",
-    "conf": 0.689,
+    "conf": 0.69,
     "pred_margin": 6.3,
     "margin": 1,
     "won": true
@@ -129,8 +129,8 @@
     "away": "Texas",
     "home": "Georgia",
     "pick": "Georgia",
-    "conf": 0.706,
-    "pred_margin": 6.9,
+    "conf": 0.697,
+    "pred_margin": 6.6,
     "margin": 17,
     "won": true
    },
@@ -159,10 +159,20 @@
     "away": "Wake Forest",
     "home": "Miami",
     "pick": "Miami",
-    "conf": 0.63,
-    "pred_margin": 4.2,
+    "conf": 0.64,
+    "pred_margin": 4.5,
     "margin": -3,
     "won": false
+   },
+   {
+    "week": 14,
+    "away": "San Diego State",
+    "home": "Boise State",
+    "pick": "Boise State",
+    "conf": 0.86,
+    "pred_margin": 14.4,
+    "margin": 11,
+    "won": true
    },
    {
     "week": 14,
@@ -176,6 +186,16 @@
    },
    {
     "week": 14,
+    "away": "Texas Tech",
+    "home": "Utah",
+    "pick": "Utah",
+    "conf": 0.656,
+    "pred_margin": 5.1,
+    "margin": 1,
+    "won": true
+   },
+   {
+    "week": 14,
     "away": "Jacksonville State",
     "home": "Liberty",
     "pick": "Liberty",
@@ -185,94 +205,24 @@
     "won": false
    },
    {
-    "week": 14,
-    "away": "San Diego State",
-    "home": "Boise State",
-    "pick": "Boise State",
-    "conf": 0.866,
-    "pred_margin": 14.7,
-    "margin": 11,
-    "won": true
-   },
-   {
-    "week": 14,
-    "away": "Texas Tech",
-    "home": "Utah",
-    "pick": "Utah",
-    "conf": 0.648,
-    "pred_margin": 4.8,
-    "margin": 1,
+    "week": 13,
+    "away": "Kansas State",
+    "home": "Iowa State",
+    "pick": "Iowa State",
+    "conf": 0.711,
+    "pred_margin": 7.1,
+    "margin": 18,
     "won": true
    },
    {
     "week": 13,
-    "away": "UTEP",
-    "home": "Northern Illinois",
-    "pick": "Northern Illinois",
-    "conf": 0.533,
-    "pred_margin": 1.0,
-    "margin": 7,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Coastal Carolina",
-    "home": "James Madison",
-    "pick": "James Madison",
-    "conf": 0.857,
-    "pred_margin": 14.2,
-    "margin": 56,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "South Carolina",
-    "home": "Clemson",
-    "pick": "Clemson",
-    "conf": 0.603,
-    "pred_margin": 3.3,
-    "margin": 4,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Virginia",
-    "home": "Virginia Tech",
-    "pick": "Virginia",
-    "conf": 0.556,
-    "pred_margin": -1.8,
-    "margin": -24,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Troy",
-    "home": "Arkansas State",
-    "pick": "Arkansas State",
-    "conf": 0.634,
-    "pred_margin": 4.3,
-    "margin": 14,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "LSU",
-    "home": "Arkansas",
-    "pick": "LSU",
-    "conf": 0.623,
-    "pred_margin": -4.0,
-    "margin": -15,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Louisiana",
-    "home": "Georgia State",
-    "pick": "Louisiana",
-    "conf": 0.677,
-    "pred_margin": -5.8,
-    "margin": -2,
-    "won": true
+    "away": "USC",
+    "home": "UCLA",
+    "pick": "UCLA",
+    "conf": 0.578,
+    "pred_margin": 2.5,
+    "margin": -35,
+    "won": false
    },
    {
     "week": 13,
@@ -306,22 +256,22 @@
    },
    {
     "week": 13,
-    "away": "UCF",
-    "home": "Colorado",
-    "pick": "UCF",
-    "conf": 0.576,
-    "pred_margin": -2.4,
-    "margin": 19,
-    "won": false
+    "away": "South Carolina",
+    "home": "Clemson",
+    "pick": "Clemson",
+    "conf": 0.605,
+    "pred_margin": 3.4,
+    "margin": 4,
+    "won": true
    },
    {
     "week": 13,
-    "away": "Kansas State",
-    "home": "Iowa State",
-    "pick": "Iowa State",
-    "conf": 0.71,
-    "pred_margin": 7.1,
-    "margin": 18,
+    "away": "Louisiana Tech",
+    "home": "Georgia Southern",
+    "pick": "Georgia Southern",
+    "conf": 0.572,
+    "pred_margin": 2.3,
+    "margin": 38,
     "won": true
    },
    {
@@ -329,9 +279,89 @@
     "away": "Army",
     "home": "Rice",
     "pick": "Army",
-    "conf": 0.722,
+    "conf": 0.721,
     "pred_margin": -7.5,
     "margin": -18,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Coastal Carolina",
+    "home": "James Madison",
+    "pick": "James Madison",
+    "conf": 0.857,
+    "pred_margin": 14.2,
+    "margin": 56,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Louisiana",
+    "home": "Georgia State",
+    "pick": "Louisiana",
+    "conf": 0.677,
+    "pred_margin": -5.8,
+    "margin": -2,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Kennesaw State",
+    "home": "Western Kentucky",
+    "pick": "Kennesaw State",
+    "conf": 0.549,
+    "pred_margin": -1.5,
+    "margin": -4,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Marshall",
+    "home": "UL Monroe",
+    "pick": "Marshall",
+    "conf": 0.744,
+    "pred_margin": -8.4,
+    "margin": -10,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Southern Miss",
+    "home": "Old Dominion",
+    "pick": "Old Dominion",
+    "conf": 0.689,
+    "pred_margin": 6.3,
+    "margin": -17,
+    "won": false
+   },
+   {
+    "week": 13,
+    "away": "UCF",
+    "home": "Colorado",
+    "pick": "UCF",
+    "conf": 0.577,
+    "pred_margin": -2.4,
+    "margin": 19,
+    "won": false
+   },
+   {
+    "week": 13,
+    "away": "Louisville",
+    "home": "Kentucky",
+    "pick": "Louisville",
+    "conf": 0.675,
+    "pred_margin": -5.8,
+    "margin": 3,
+    "won": false
+   },
+   {
+    "week": 13,
+    "away": "Boston College",
+    "home": "Miami",
+    "pick": "Miami",
+    "conf": 0.938,
+    "pred_margin": 21.4,
+    "margin": 34,
     "won": true
    },
    {
@@ -350,7 +380,7 @@
     "home": "Syracuse",
     "pick": "Notre Dame",
     "conf": 0.937,
-    "pred_margin": -21.3,
+    "pred_margin": -21.4,
     "margin": -35,
     "won": true
    },
@@ -359,69 +389,9 @@
     "away": "Michigan",
     "home": "Ohio State",
     "pick": "Ohio State",
-    "conf": 0.776,
-    "pred_margin": 9.8,
+    "conf": 0.777,
+    "pred_margin": 9.9,
     "margin": 45,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "UConn",
-    "home": "Wyoming",
-    "pick": "UConn",
-    "conf": 0.535,
-    "pred_margin": -1.1,
-    "margin": -7,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Navy",
-    "home": "Charlotte",
-    "pick": "Navy",
-    "conf": 0.827,
-    "pred_margin": -12.3,
-    "margin": -2,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Central Michigan",
-    "home": "Ball State",
-    "pick": "Central Michigan",
-    "conf": 0.706,
-    "pred_margin": -6.9,
-    "margin": -7,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Nebraska",
-    "home": "Iowa",
-    "pick": "Iowa",
-    "conf": 0.806,
-    "pred_margin": 11.3,
-    "margin": 24,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Toledo",
-    "home": "Ohio",
-    "pick": "Toledo",
-    "conf": 0.542,
-    "pred_margin": -1.3,
-    "margin": -3,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Buffalo",
-    "home": "Akron",
-    "pick": "Buffalo",
-    "conf": 0.857,
-    "pred_margin": -14.1,
-    "margin": -8,
     "won": true
    },
    {
@@ -429,7 +399,7 @@
     "away": "Tulsa",
     "home": "UTSA",
     "pick": "UTSA",
-    "conf": 0.691,
+    "conf": 0.692,
     "pred_margin": 6.4,
     "margin": 6,
     "won": true
@@ -439,50 +409,30 @@
     "away": "Mississippi State",
     "home": "Ole Miss",
     "pick": "Ole Miss",
-    "conf": 0.858,
+    "conf": 0.859,
     "pred_margin": 14.2,
     "margin": 24,
     "won": true
    },
    {
     "week": 13,
-    "away": "West Virginia",
-    "home": "Utah",
-    "pick": "Utah",
-    "conf": 0.96,
-    "pred_margin": 25.0,
-    "margin": 24,
+    "away": "TCU",
+    "home": "Texas Tech",
+    "pick": "Texas Tech",
+    "conf": 0.862,
+    "pred_margin": 14.5,
+    "margin": 21,
     "won": true
    },
    {
     "week": 13,
-    "away": "Florida",
-    "home": "Florida State",
-    "pick": "Florida",
-    "conf": 0.611,
-    "pred_margin": -3.6,
-    "margin": -16,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Nevada",
-    "home": "UNLV",
-    "pick": "UNLV",
-    "conf": 0.782,
-    "pred_margin": 10.1,
-    "margin": 20,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Kansas",
-    "home": "Oklahoma State",
-    "pick": "Oklahoma State",
-    "conf": 0.704,
-    "pred_margin": 6.8,
-    "margin": 2,
-    "won": true
+    "away": "Miami (OH)",
+    "home": "Western Michigan",
+    "pick": "Western Michigan",
+    "conf": 0.652,
+    "pred_margin": 5.0,
+    "margin": -4,
+    "won": false
    },
    {
     "week": 13,
@@ -496,12 +446,82 @@
    },
    {
     "week": 13,
-    "away": "Texas",
-    "home": "Texas A&M",
-    "pick": "Texas",
-    "conf": 0.844,
-    "pred_margin": -13.4,
-    "margin": -10,
+    "away": "Nebraska",
+    "home": "Iowa",
+    "pick": "Iowa",
+    "conf": 0.809,
+    "pred_margin": 11.4,
+    "margin": 24,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Toledo",
+    "home": "Ohio",
+    "pick": "Toledo",
+    "conf": 0.541,
+    "pred_margin": -1.3,
+    "margin": -3,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Boise State",
+    "home": "Colorado State",
+    "pick": "Boise State",
+    "conf": 0.93,
+    "pred_margin": -20.4,
+    "margin": -21,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Michigan State",
+    "home": "Rutgers",
+    "pick": "Michigan State",
+    "conf": 0.536,
+    "pred_margin": -1.1,
+    "margin": -4,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "North Dakota State",
+    "home": "San Jos\u00e9 State",
+    "pick": "North Dakota State",
+    "conf": 0.812,
+    "pred_margin": -11.6,
+    "margin": -7,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Virginia",
+    "home": "Virginia Tech",
+    "pick": "Virginia",
+    "conf": 0.556,
+    "pred_margin": -1.8,
+    "margin": -24,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Duke",
+    "home": "Wake Forest",
+    "pick": "Wake Forest",
+    "conf": 0.798,
+    "pred_margin": 10.9,
+    "margin": 24,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Troy",
+    "home": "Arkansas State",
+    "pick": "Arkansas State",
+    "conf": 0.634,
+    "pred_margin": 4.3,
+    "margin": 14,
     "won": true
    },
    {
@@ -519,40 +539,30 @@
     "away": "Cincinnati",
     "home": "BYU",
     "pick": "BYU",
-    "conf": 0.864,
+    "conf": 0.865,
     "pred_margin": 14.6,
     "margin": 32,
     "won": true
    },
    {
     "week": 13,
-    "away": "Duke",
-    "home": "Wake Forest",
-    "pick": "Wake Forest",
-    "conf": 0.799,
-    "pred_margin": 10.9,
-    "margin": 24,
+    "away": "Tulane",
+    "home": "South Florida",
+    "pick": "South Florida",
+    "conf": 0.558,
+    "pred_margin": 1.9,
+    "margin": 10,
     "won": true
    },
    {
     "week": 13,
-    "away": "SMU",
-    "home": "Stanford",
-    "pick": "SMU",
-    "conf": 0.503,
-    "pred_margin": -0.1,
-    "margin": 1,
-    "won": false
-   },
-   {
-    "week": 13,
-    "away": "Oklahoma",
-    "home": "Missouri",
-    "pick": "Missouri",
-    "conf": 0.524,
-    "pred_margin": 0.8,
-    "margin": -3,
-    "won": false
+    "away": "UTEP",
+    "home": "Northern Illinois",
+    "pick": "Northern Illinois",
+    "conf": 0.533,
+    "pred_margin": 1.0,
+    "margin": 7,
+    "won": true
    },
    {
     "week": 13,
@@ -560,7 +570,7 @@
     "home": "Bowling Green",
     "pick": "Bowling Green",
     "conf": 0.637,
-    "pred_margin": 4.5,
+    "pred_margin": 4.4,
     "margin": -3,
     "won": false
    },
@@ -579,19 +589,19 @@
     "away": "UAB",
     "home": "North Texas",
     "pick": "North Texas",
-    "conf": 0.705,
+    "conf": 0.706,
     "pred_margin": 6.9,
     "margin": 15,
     "won": true
    },
    {
     "week": 13,
-    "away": "USC",
-    "home": "UCLA",
-    "pick": "UCLA",
-    "conf": 0.578,
-    "pred_margin": 2.5,
-    "margin": -35,
+    "away": "SMU",
+    "home": "Stanford",
+    "pick": "SMU",
+    "conf": 0.503,
+    "pred_margin": -0.1,
+    "margin": 1,
     "won": false
    },
    {
@@ -606,62 +616,12 @@
    },
    {
     "week": 13,
-    "away": "Tulane",
-    "home": "South Florida",
-    "pick": "South Florida",
-    "conf": 0.559,
-    "pred_margin": 1.9,
-    "margin": 10,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Louisiana Tech",
-    "home": "Georgia Southern",
-    "pick": "Georgia Southern",
-    "conf": 0.572,
-    "pred_margin": 2.3,
-    "margin": 38,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Louisville",
-    "home": "Kentucky",
-    "pick": "Louisville",
-    "conf": 0.675,
-    "pred_margin": -5.8,
-    "margin": 3,
-    "won": false
-   },
-   {
-    "week": 13,
-    "away": "Minnesota",
-    "home": "Wisconsin",
-    "pick": "Wisconsin",
-    "conf": 0.71,
-    "pred_margin": 7.1,
-    "margin": 23,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Michigan State",
-    "home": "Rutgers",
-    "pick": "Michigan State",
-    "conf": 0.536,
+    "away": "UConn",
+    "home": "Wyoming",
+    "pick": "UConn",
+    "conf": 0.535,
     "pred_margin": -1.1,
-    "margin": -4,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Boise State",
-    "home": "Colorado State",
-    "pick": "Boise State",
-    "conf": 0.933,
-    "pred_margin": -20.8,
-    "margin": -21,
+    "margin": -7,
     "won": true
    },
    {
@@ -676,13 +636,23 @@
    },
    {
     "week": 13,
-    "away": "North Dakota State",
-    "home": "San Jos\u00e9 State",
-    "pick": "North Dakota State",
-    "conf": 0.812,
-    "pred_margin": -11.6,
-    "margin": -7,
+    "away": "Texas",
+    "home": "Texas A&M",
+    "pick": "Texas",
+    "conf": 0.851,
+    "pred_margin": -13.8,
+    "margin": -10,
     "won": true
+   },
+   {
+    "week": 13,
+    "away": "Oklahoma",
+    "home": "Missouri",
+    "pick": "Missouri",
+    "conf": 0.525,
+    "pred_margin": 0.8,
+    "margin": -3,
+    "won": false
    },
    {
     "week": 13,
@@ -690,18 +660,18 @@
     "home": "Memphis",
     "pick": "Memphis",
     "conf": 0.941,
-    "pred_margin": 21.9,
+    "pred_margin": 21.8,
     "margin": -4,
     "won": false
    },
    {
     "week": 13,
-    "away": "Illinois",
-    "home": "Northwestern",
-    "pick": "Northwestern",
-    "conf": 0.517,
-    "pred_margin": 0.5,
-    "margin": 14,
+    "away": "Florida",
+    "home": "Florida State",
+    "pick": "Florida",
+    "conf": 0.611,
+    "pred_margin": -3.6,
+    "margin": -16,
     "won": true
    },
    {
@@ -716,12 +686,42 @@
    },
    {
     "week": 13,
-    "away": "Oregon State",
-    "home": "Fresno State",
-    "pick": "Fresno State",
-    "conf": 0.679,
-    "pred_margin": 5.9,
-    "margin": -28,
+    "away": "Central Michigan",
+    "home": "Ball State",
+    "pick": "Central Michigan",
+    "conf": 0.706,
+    "pred_margin": -6.9,
+    "margin": -7,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Navy",
+    "home": "Charlotte",
+    "pick": "Navy",
+    "conf": 0.827,
+    "pred_margin": -12.3,
+    "margin": -2,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Buffalo",
+    "home": "Akron",
+    "pick": "Buffalo",
+    "conf": 0.857,
+    "pred_margin": -14.1,
+    "margin": -8,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Texas State",
+    "home": "Utah State",
+    "pick": "Texas State",
+    "conf": 0.756,
+    "pred_margin": -8.9,
+    "margin": 6,
     "won": false
    },
    {
@@ -729,59 +729,19 @@
     "away": "Baylor",
     "home": "Houston",
     "pick": "Houston",
-    "conf": 0.623,
+    "conf": 0.624,
     "pred_margin": 4.0,
     "margin": 3,
     "won": true
    },
    {
     "week": 13,
-    "away": "Miami (OH)",
-    "home": "Western Michigan",
-    "pick": "Western Michigan",
-    "conf": 0.655,
-    "pred_margin": 5.0,
-    "margin": -4,
-    "won": false
-   },
-   {
-    "week": 13,
-    "away": "Florida Atlantic",
-    "home": "East Carolina",
-    "pick": "East Carolina",
-    "conf": 0.579,
-    "pred_margin": 2.5,
-    "margin": -26,
-    "won": false
-   },
-   {
-    "week": 13,
-    "away": "Kennesaw State",
-    "home": "Western Kentucky",
-    "pick": "Kennesaw State",
-    "conf": 0.549,
-    "pred_margin": -1.6,
-    "margin": -4,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "TCU",
-    "home": "Texas Tech",
-    "pick": "Texas Tech",
-    "conf": 0.867,
-    "pred_margin": 14.8,
-    "margin": 21,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "Boston College",
-    "home": "Miami",
-    "pick": "Miami",
-    "conf": 0.935,
-    "pred_margin": 21.0,
-    "margin": 34,
+    "away": "Nevada",
+    "home": "UNLV",
+    "pick": "UNLV",
+    "conf": 0.782,
+    "pred_margin": 10.1,
+    "margin": 20,
     "won": true
    },
    {
@@ -792,6 +752,36 @@
     "conf": 0.692,
     "pred_margin": 6.4,
     "margin": 3,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Illinois",
+    "home": "Northwestern",
+    "pick": "Northwestern",
+    "conf": 0.517,
+    "pred_margin": 0.5,
+    "margin": 14,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "West Virginia",
+    "home": "Utah",
+    "pick": "Utah",
+    "conf": 0.96,
+    "pred_margin": 25.0,
+    "margin": 24,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Minnesota",
+    "home": "Wisconsin",
+    "pick": "Wisconsin",
+    "conf": 0.71,
+    "pred_margin": 7.1,
+    "margin": 23,
     "won": true
    },
    {
@@ -826,10 +816,30 @@
    },
    {
     "week": 13,
+    "away": "Kansas",
+    "home": "Oklahoma State",
+    "pick": "Oklahoma State",
+    "conf": 0.702,
+    "pred_margin": 6.8,
+    "margin": 2,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "Auburn",
+    "home": "Alabama",
+    "pick": "Alabama",
+    "conf": 0.839,
+    "pred_margin": 13.0,
+    "margin": -7,
+    "won": false
+   },
+   {
+    "week": 13,
     "away": "San Diego State",
     "home": "Washington State",
     "pick": "San Diego State",
-    "conf": 0.624,
+    "conf": 0.623,
     "pred_margin": -4.0,
     "margin": 6,
     "won": false
@@ -839,8 +849,8 @@
     "away": "Tennessee",
     "home": "Vanderbilt",
     "pick": "Tennessee",
-    "conf": 0.843,
-    "pred_margin": -13.3,
+    "conf": 0.841,
+    "pred_margin": -13.1,
     "margin": -14,
     "won": true
    },
@@ -856,42 +866,32 @@
    },
    {
     "week": 13,
-    "away": "Auburn",
-    "home": "Alabama",
-    "pick": "Alabama",
-    "conf": 0.839,
-    "pred_margin": 13.1,
-    "margin": -7,
+    "away": "Oregon State",
+    "home": "Fresno State",
+    "pick": "Fresno State",
+    "conf": 0.678,
+    "pred_margin": 5.9,
+    "margin": -28,
     "won": false
    },
    {
     "week": 13,
-    "away": "Texas State",
-    "home": "Utah State",
-    "pick": "Texas State",
-    "conf": 0.756,
-    "pred_margin": -8.9,
-    "margin": 6,
+    "away": "Florida Atlantic",
+    "home": "East Carolina",
+    "pick": "East Carolina",
+    "conf": 0.579,
+    "pred_margin": 2.5,
+    "margin": -26,
     "won": false
    },
    {
     "week": 13,
-    "away": "Southern Miss",
-    "home": "Old Dominion",
-    "pick": "Old Dominion",
-    "conf": 0.689,
-    "pred_margin": 6.3,
-    "margin": -17,
-    "won": false
-   },
-   {
-    "week": 13,
-    "away": "Marshall",
-    "home": "UL Monroe",
-    "pick": "Marshall",
-    "conf": 0.744,
-    "pred_margin": -8.4,
-    "margin": -10,
+    "away": "LSU",
+    "home": "Arkansas",
+    "pick": "LSU",
+    "conf": 0.622,
+    "pred_margin": -3.9,
+    "margin": -15,
     "won": true
    }
   ]
@@ -900,66 +900,18 @@
   {
    "season": 2026,
    "week": 1,
-   "kickoff": "2026-12-19T17:00:00.000Z",
-   "home": "Tennessee",
-   "away": "Iowa",
-   "home_conf": "SEC",
-   "away_conf": "Big Ten",
-   "p_home": 0.5803,
-   "pred_margin": 2.56,
-   "score_home": 23.4,
-   "score_away": 20.8,
-   "pred_total": 44.2,
-   "pick": "Tennessee",
-   "confidence": 0.5803
-  },
-  {
-   "season": 2026,
-   "week": 1,
-   "kickoff": "2026-12-19T20:30:00.000Z",
-   "home": "Texas",
-   "away": "Boise State",
-   "home_conf": "SEC",
-   "away_conf": "Pac-12",
-   "p_home": 0.7033,
-   "pred_margin": 6.81,
-   "score_home": 30.2,
-   "score_away": 23.4,
-   "pred_total": 53.6,
-   "pick": "Texas",
-   "confidence": 0.7033
-  },
-  {
-   "season": 2026,
-   "week": 1,
-   "kickoff": "2026-12-20T00:30:00.000Z",
-   "home": "Miami",
-   "away": "Texas Tech",
-   "home_conf": "ACC",
-   "away_conf": "Big 12",
-   "p_home": 0.5747,
-   "pred_margin": 2.38,
-   "score_home": 32.4,
-   "score_away": 30.0,
-   "pred_total": 62.4,
-   "pick": "Miami",
-   "confidence": 0.5747
-  },
-  {
-   "season": 2026,
-   "week": 1,
    "kickoff": "2026-12-21T16:00:00.000Z",
    "home": "Middle Tennessee",
    "away": "App State",
    "home_conf": "Conference USA",
    "away_conf": "Sun Belt",
-   "p_home": 0.5579,
-   "pred_margin": 1.84,
+   "p_home": 0.5578,
+   "pred_margin": 1.83,
    "score_home": 28.5,
    "score_away": 26.6,
    "pred_total": 55.1,
    "pick": "Middle Tennessee",
-   "confidence": 0.5579
+   "confidence": 0.5578
   },
   {
    "season": 2026,
@@ -969,13 +921,13 @@
    "away": "Western Michigan",
    "home_conf": "Pac-12",
    "away_conf": "Mid-American",
-   "p_home": 0.6296,
-   "pred_margin": 4.19,
+   "p_home": 0.6312,
+   "pred_margin": 4.24,
    "score_home": 32.9,
-   "score_away": 28.7,
+   "score_away": 28.6,
    "pred_total": 61.5,
    "pick": "Texas State",
-   "confidence": 0.6296
+   "confidence": 0.6312
   },
   {
    "season": 2026,
@@ -985,13 +937,13 @@
    "away": "Delaware",
    "home_conf": "Mid-American",
    "away_conf": "Conference USA",
-   "p_home": 0.7342,
+   "p_home": 0.7341,
    "pred_margin": 8.02,
    "score_home": 32.4,
    "score_away": 24.4,
    "pred_total": 56.7,
    "pick": "Miami (OH)",
-   "confidence": 0.7342
+   "confidence": 0.7341
   },
   {
    "season": 2026,
@@ -1001,13 +953,13 @@
    "away": "Toledo",
    "home_conf": "Sun Belt",
    "away_conf": "Mid-American",
-   "p_home": 0.6791,
-   "pred_margin": 5.92,
+   "p_home": 0.6794,
+   "pred_margin": 5.93,
    "score_home": 27.8,
    "score_away": 21.8,
    "pred_total": 49.6,
    "pick": "Georgia Southern",
-   "confidence": 0.6791
+   "confidence": 0.6794
   },
   {
    "season": 2026,
@@ -1017,13 +969,13 @@
    "away": "Arizona State",
    "home_conf": "Big Ten",
    "away_conf": "Big 12",
-   "p_home": 0.7949,
-   "pred_margin": 10.7,
+   "p_home": 0.7964,
+   "pred_margin": 10.77,
    "score_home": 30.7,
    "score_away": 20.0,
    "pred_total": 50.7,
    "pick": "Washington",
-   "confidence": 0.7949
+   "confidence": 0.7964
   },
   {
    "season": 2026,
@@ -1049,13 +1001,13 @@
    "away": "UTSA",
    "home_conf": "Mountain West",
    "away_conf": "American Athletic",
-   "p_home": 0.3669,
-   "pred_margin": -4.31,
+   "p_home": 0.366,
+   "pred_margin": -4.34,
    "score_home": 25.9,
    "score_away": 30.3,
    "pred_total": 56.2,
    "pick": "UTSA",
-   "confidence": 0.6331
+   "confidence": 0.634
   },
   {
    "season": 2026,
@@ -1065,13 +1017,13 @@
    "away": "Stanford",
    "home_conf": "Pac-12",
    "away_conf": "ACC",
-   "p_home": 0.5454,
-   "pred_margin": 1.44,
+   "p_home": 0.5442,
+   "pred_margin": 1.4,
    "score_home": 31.7,
    "score_away": 30.3,
-   "pred_total": 62.0,
+   "pred_total": 61.9,
    "pick": "Oregon State",
-   "confidence": 0.5454
+   "confidence": 0.5442
   },
   {
    "season": 2026,
@@ -1081,13 +1033,13 @@
    "away": "Liberty",
    "home_conf": "Mountain West",
    "away_conf": "Conference USA",
-   "p_home": 0.6791,
+   "p_home": 0.6792,
    "pred_margin": 5.92,
    "score_home": 28.8,
    "score_away": 22.9,
    "pred_total": 51.6,
    "pick": "New Mexico",
-   "confidence": 0.6791
+   "confidence": 0.6792
   },
   {
    "season": 2026,
@@ -1097,13 +1049,13 @@
    "away": "Wyoming",
    "home_conf": "American Athletic",
    "away_conf": "Mountain West",
-   "p_home": 0.5646,
+   "p_home": 0.5645,
    "pred_margin": 2.05,
    "score_home": 23.2,
    "score_away": 21.1,
    "pred_total": 44.3,
    "pick": "Tulane",
-   "confidence": 0.5646
+   "confidence": 0.5645
   },
   {
    "season": 2026,
@@ -1113,13 +1065,13 @@
    "away": "San Diego State",
    "home_conf": "Mountain West",
    "away_conf": "Pac-12",
-   "p_home": 0.7491,
-   "pred_margin": 8.64,
+   "p_home": 0.7505,
+   "pred_margin": 8.7,
    "score_home": 30.8,
    "score_away": 22.1,
    "pred_total": 52.9,
    "pick": "UNLV",
-   "confidence": 0.7491
+   "confidence": 0.7505
   },
   {
    "season": 2026,
@@ -1129,13 +1081,13 @@
    "away": "Virginia",
    "home_conf": "Big Ten",
    "away_conf": "ACC",
-   "p_home": 0.5351,
-   "pred_margin": 1.11,
+   "p_home": 0.536,
+   "pred_margin": 1.14,
    "score_home": 24.7,
    "score_away": 23.6,
-   "pred_total": 48.2,
+   "pred_total": 48.3,
    "pick": "Northwestern",
-   "confidence": 0.5351
+   "confidence": 0.536
   },
   {
    "season": 2026,
@@ -1145,13 +1097,13 @@
    "away": "James Madison",
    "home_conf": "ACC",
    "away_conf": "Sun Belt",
-   "p_home": 0.2738,
-   "pred_margin": -7.7,
-   "score_home": 24.9,
-   "score_away": 32.6,
+   "p_home": 0.2743,
+   "pred_margin": -7.68,
+   "score_home": 24.8,
+   "score_away": 32.5,
    "pred_total": 57.4,
    "pick": "James Madison",
-   "confidence": 0.7262
+   "confidence": 0.7257
   },
   {
    "season": 2026,
@@ -1161,13 +1113,13 @@
    "away": "Illinois",
    "home_conf": "ACC",
    "away_conf": "Big Ten",
-   "p_home": 0.6244,
-   "pred_margin": 4.01,
+   "p_home": 0.6238,
+   "pred_margin": 3.99,
    "score_home": 26.4,
    "score_away": 22.4,
-   "pred_total": 48.8,
+   "pred_total": 48.7,
    "pick": "North Carolina",
-   "confidence": 0.6244
+   "confidence": 0.6238
   },
   {
    "season": 2026,
@@ -1177,13 +1129,13 @@
    "away": "Marshall",
    "home_conf": "Mid-American",
    "away_conf": "Sun Belt",
-   "p_home": 0.59,
-   "pred_margin": 2.87,
+   "p_home": 0.5901,
+   "pred_margin": 2.88,
    "score_home": 25.6,
    "score_away": 22.7,
    "pred_total": 48.3,
    "pick": "Central Michigan",
-   "confidence": 0.59
+   "confidence": 0.5901
   },
   {
    "season": 2026,
@@ -1193,13 +1145,13 @@
    "away": "Minnesota",
    "home_conf": "Big 12",
    "away_conf": "Big Ten",
-   "p_home": 0.547,
-   "pred_margin": 1.49,
+   "p_home": 0.5458,
+   "pred_margin": 1.45,
    "score_home": 26.9,
    "score_away": 25.4,
    "pred_total": 52.3,
    "pick": "UCF",
-   "confidence": 0.547
+   "confidence": 0.5458
   },
   {
    "season": 2026,
@@ -1209,13 +1161,13 @@
    "away": "Army",
    "home_conf": "ACC",
    "away_conf": "American Athletic",
-   "p_home": 0.4189,
-   "pred_margin": -2.58,
+   "p_home": 0.4197,
+   "pred_margin": -2.56,
    "score_home": 24.7,
    "score_away": 27.2,
    "pred_total": 51.9,
    "pick": "Army",
-   "confidence": 0.5811
+   "confidence": 0.5803
   },
   {
    "season": 2026,
@@ -1225,13 +1177,13 @@
    "away": "Duke",
    "home_conf": "Big 12",
    "away_conf": "ACC",
-   "p_home": 0.7616,
-   "pred_margin": 9.17,
-   "score_home": 31.9,
+   "p_home": 0.7594,
+   "pred_margin": 9.07,
+   "score_home": 31.8,
    "score_away": 22.7,
-   "pred_total": 54.6,
+   "pred_total": 54.5,
    "pick": "Arizona",
-   "confidence": 0.7616
+   "confidence": 0.7594
   },
   {
    "season": 2026,
@@ -1241,13 +1193,13 @@
    "away": "East Carolina",
    "home_conf": "SEC",
    "away_conf": "American Athletic",
-   "p_home": 0.6882,
-   "pred_margin": 6.25,
+   "p_home": 0.6884,
+   "pred_margin": 6.26,
    "score_home": 26.3,
    "score_away": 20.0,
    "pred_total": 46.3,
    "pick": "South Carolina",
-   "confidence": 0.6882
+   "confidence": 0.6884
   },
   {
    "season": 2026,
@@ -1257,13 +1209,13 @@
    "away": "Oklahoma State",
    "home_conf": "ACC",
    "away_conf": "Big 12",
-   "p_home": 0.615,
-   "pred_margin": 3.7,
-   "score_home": 30.2,
-   "score_away": 26.6,
-   "pred_total": 56.8,
+   "p_home": 0.6184,
+   "pred_margin": 3.81,
+   "score_home": 30.3,
+   "score_away": 26.5,
+   "pred_total": 56.7,
    "pick": "Clemson",
-   "confidence": 0.615
+   "confidence": 0.6184
   },
   {
    "season": 2026,
@@ -1273,13 +1225,13 @@
    "away": "Houston",
    "home_conf": "Big Ten",
    "away_conf": "Big 12",
-   "p_home": 0.7259,
-   "pred_margin": 7.69,
+   "p_home": 0.7268,
+   "pred_margin": 7.73,
    "score_home": 32.3,
-   "score_away": 24.6,
+   "score_away": 24.5,
    "pred_total": 56.8,
    "pick": "Oregon",
-   "confidence": 0.7259
+   "confidence": 0.7268
   },
   {
    "season": 2026,
@@ -1289,13 +1241,13 @@
    "away": "Louisville",
    "home_conf": "SEC",
    "away_conf": "ACC",
-   "p_home": 0.5529,
-   "pred_margin": 1.68,
+   "p_home": 0.5527,
+   "pred_margin": 1.67,
    "score_home": 28.4,
    "score_away": 26.7,
    "pred_total": 55.1,
    "pick": "Auburn",
-   "confidence": 0.5529
+   "confidence": 0.5527
   },
   {
    "season": 2026,
@@ -1305,13 +1257,29 @@
    "away": "Penn State",
    "home_conf": "SEC",
    "away_conf": "Big Ten",
-   "p_home": 0.5363,
-   "pred_margin": 1.15,
+   "p_home": 0.5359,
+   "pred_margin": 1.13,
    "score_home": 25.5,
    "score_away": 24.3,
    "pred_total": 49.8,
    "pick": "Kentucky",
-   "confidence": 0.5363
+   "confidence": 0.5359
+  },
+  {
+   "season": 2026,
+   "week": 1,
+   "kickoff": "2026-12-31T00:30:00.000Z",
+   "home": "Utah",
+   "away": "Miami",
+   "home_conf": "Big 12",
+   "away_conf": "ACC",
+   "p_home": 0.6567,
+   "pred_margin": 5.12,
+   "score_home": 33.7,
+   "score_away": 28.5,
+   "pred_total": 62.2,
+   "pick": "Utah",
+   "confidence": 0.6567
   },
   {
    "season": 2026,
@@ -1321,13 +1289,13 @@
    "away": "Florida",
    "home_conf": "Big Ten",
    "away_conf": "SEC",
-   "p_home": 0.511,
+   "p_home": 0.5109,
    "pred_margin": 0.35,
    "score_home": 24.4,
    "score_away": 24.1,
-   "pred_total": 48.5,
+   "pred_total": 48.4,
    "pick": "Nebraska",
-   "confidence": 0.511
+   "confidence": 0.5109
   },
   {
    "season": 2026,
@@ -1337,13 +1305,13 @@
    "away": "SMU",
    "home_conf": "Big Ten",
    "away_conf": "ACC",
-   "p_home": 0.625,
+   "p_home": 0.6248,
    "pred_margin": 4.03,
    "score_home": 28.3,
    "score_away": 24.3,
    "pred_total": 52.6,
    "pick": "UCLA",
-   "confidence": 0.625
+   "confidence": 0.6248
   },
   {
    "season": 2026,
@@ -1353,13 +1321,13 @@
    "away": "USC",
    "home_conf": "SEC",
    "away_conf": "Big Ten",
-   "p_home": 0.45,
-   "pred_margin": -1.58,
+   "p_home": 0.4514,
+   "pred_margin": -1.54,
    "score_home": 29.0,
-   "score_away": 30.6,
-   "pred_total": 59.6,
+   "score_away": 30.5,
+   "pred_total": 59.5,
    "pick": "USC",
-   "confidence": 0.55
+   "confidence": 0.5486
   },
   {
    "season": 2026,
@@ -1369,13 +1337,29 @@
    "away": "Baylor",
    "home_conf": "SEC",
    "away_conf": "Big 12",
-   "p_home": 0.6885,
-   "pred_margin": 6.26,
+   "p_home": 0.6911,
+   "pred_margin": 6.36,
    "score_home": 28.8,
    "score_away": 22.5,
    "pred_total": 51.3,
    "pick": "Missouri",
-   "confidence": 0.6885
+   "confidence": 0.6911
+  },
+  {
+   "season": 2026,
+   "week": 1,
+   "kickoff": "2027-01-01T17:00:00.000Z",
+   "home": "Notre Dame",
+   "away": "Iowa",
+   "home_conf": "FBS Independents",
+   "away_conf": "Big Ten",
+   "p_home": 0.6727,
+   "pred_margin": 5.69,
+   "score_home": 26.7,
+   "score_away": 21.0,
+   "pred_total": 47.7,
+   "pick": "Notre Dame",
+   "confidence": 0.6727
   },
   {
    "season": 2026,
@@ -1385,13 +1369,29 @@
    "away": "BYU",
    "home_conf": "SEC",
    "away_conf": "Big 12",
-   "p_home": 0.7983,
-   "pred_margin": 10.86,
-   "score_home": 30.9,
-   "score_away": 20.1,
+   "p_home": 0.7997,
+   "pred_margin": 10.93,
+   "score_home": 31.0,
+   "score_away": 20.0,
    "pred_total": 51.0,
    "pick": "Georgia",
-   "confidence": 0.7983
+   "confidence": 0.7997
+  },
+  {
+   "season": 2026,
+   "week": 1,
+   "kickoff": "2027-01-02T01:00:00.000Z",
+   "home": "Wake Forest",
+   "away": "Texas",
+   "home_conf": "ACC",
+   "away_conf": "SEC",
+   "p_home": 0.6051,
+   "pred_margin": 3.37,
+   "score_home": 27.9,
+   "score_away": 24.5,
+   "pred_total": 52.5,
+   "pick": "Wake Forest",
+   "confidence": 0.6051
   },
   {
    "season": 2026,
@@ -1417,13 +1417,13 @@
    "away": "Memphis",
    "home_conf": "Sun Belt",
    "away_conf": "American Athletic",
-   "p_home": 0.5564,
-   "pred_margin": 1.79,
+   "p_home": 0.5582,
+   "pred_margin": 1.85,
    "score_home": 32.5,
    "score_away": 30.7,
    "pred_total": 63.2,
    "pick": "Louisiana Tech",
-   "confidence": 0.5564
+   "confidence": 0.5582
   },
   {
    "season": 2026,

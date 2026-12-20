@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:16:26+00:00",
+ "generated_at": "2026-12-20T13:55:53+00:00",
  "season": 2026,
  "week": 15,
  "trained_on": [
@@ -14,34 +14,6 @@
   "note": "Measured on a clean 2025 test. Beats both a player's own touchdown rate and the league base rate, and the probabilities are calibrated. Not compared to any market - no touchdown odds are collected."
  },
  "players": [
-  {
-   "player": "D'Andre Swift",
-   "player_id": "00-0036275",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "RB",
-   "p_any": 0.5927,
-   "p_two": 0.1685,
-   "p_first": 0.1268,
-   "i5pg": 1.67,
-   "rzpg": 3.83,
-   "td_rate": 1.0
-  },
-  {
-   "player": "James Cook",
-   "player_id": "00-0037248",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "RB",
-   "p_any": 0.5919,
-   "p_two": 0.1022,
-   "p_first": 0.1265,
-   "i5pg": 1.31,
-   "rzpg": 4.54,
-   "td_rate": 1.077
-  },
   {
    "player": "Chuba Hubbard",
    "player_id": "00-0036555",
@@ -111,20 +83,6 @@
    "i5pg": 2.0,
    "rzpg": 6.17,
    "td_rate": 1.583
-  },
-  {
-   "player": "Kyle Monangai",
-   "player_id": "00-0040236",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "RB",
-   "p_any": 0.5579,
-   "p_two": 0.1182,
-   "p_first": 0.1152,
-   "i5pg": 1.38,
-   "rzpg": 3.0,
-   "td_rate": 0.75
   },
   {
    "player": "Puka Nacua",
@@ -267,20 +225,6 @@
    "td_rate": 1.0
   },
   {
-   "player": "Zach Charbonnet",
-   "player_id": "00-0039165",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "RB",
-   "p_any": 0.4588,
-   "p_two": 0.1392,
-   "p_first": 0.1132,
-   "i5pg": 1.0,
-   "rzpg": 4.5,
-   "td_rate": 0.5
-  },
-  {
    "player": "Davante Adams",
    "player_id": "00-0031381",
    "team": "LA",
@@ -407,20 +351,6 @@
    "td_rate": 0.615
   },
   {
-   "player": "Emanuel Wilson",
-   "player_id": "00-0038797",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "RB",
-   "p_any": 0.4226,
-   "p_two": 0.1392,
-   "p_first": 0.1012,
-   "i5pg": 0.78,
-   "rzpg": 2.22,
-   "td_rate": 0.444
-  },
-  {
    "player": "Tee Higgins",
    "player_id": "00-0036410",
    "team": "CIN",
@@ -505,20 +435,6 @@
    "td_rate": 0.444
   },
   {
-   "player": "Luther Burden III",
-   "player_id": "00-0040735",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "WR",
-   "p_any": 0.3881,
-   "p_two": 0.0496,
-   "p_first": 0.0693,
-   "i5pg": 0.23,
-   "rzpg": 1.23,
-   "td_rate": 0.385
-  },
-  {
    "player": "Trey McBride",
    "player_id": "00-0037744",
    "team": "ARI",
@@ -589,20 +505,6 @@
    "td_rate": 0.231
   },
   {
-   "player": "Rome Odunze",
-   "player_id": "00-0039919",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "WR",
-   "p_any": 0.3746,
-   "p_two": 0.0525,
-   "p_first": 0.0663,
-   "i5pg": 0.15,
-   "rzpg": 0.85,
-   "td_rate": 0.385
-  },
-  {
    "player": "Audric Estime",
    "player_id": "00-0039373",
    "team": "NO",
@@ -671,20 +573,6 @@
    "i5pg": 0.5,
    "rzpg": 1.17,
    "td_rate": 0.417
-  },
-  {
-   "player": "Jaxon Smith-Njigba",
-   "player_id": "00-0038543",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "WR",
-   "p_any": 0.3594,
-   "p_two": 0.0522,
-   "p_first": 0.0821,
-   "i5pg": 0.15,
-   "rzpg": 1.23,
-   "td_rate": 1.077
   },
   {
    "player": "Braelon Allen",
@@ -783,20 +671,6 @@
    "i5pg": 0.5,
    "rzpg": 2.3,
    "td_rate": 0.4
-  },
-  {
-   "player": "DJ Moore",
-   "player_id": "00-0034827",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "WR",
-   "p_any": 0.3395,
-   "p_two": 0.0503,
-   "p_first": 0.0586,
-   "i5pg": 0.18,
-   "rzpg": 1.18,
-   "td_rate": 0.455
   },
   {
    "player": "Tyler Allgeier",
@@ -981,20 +855,6 @@
    "td_rate": 0.375
   },
   {
-   "player": "Jadarian Price",
-   "player_id": "00-0041512",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "RB",
-   "p_any": 0.3178,
-   "p_two": 0.0525,
-   "p_first": 0.0705,
-   "i5pg": 0.14,
-   "rzpg": 1.29,
-   "td_rate": 0.143
-  },
-  {
    "player": "Jakobi Meyers",
    "player_id": "00-0034960",
    "team": "JAX",
@@ -1149,20 +1009,6 @@
    "td_rate": 0.167
   },
   {
-   "player": "Colston Loveland",
-   "player_id": "00-0040126",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "TE",
-   "p_any": 0.3021,
-   "p_two": 0.0201,
-   "p_first": 0.0508,
-   "i5pg": 0.18,
-   "rzpg": 1.09,
-   "td_rate": 0.273
-  },
-  {
    "player": "Tanner Hudson",
    "player_id": "00-0034613",
    "team": "CIN",
@@ -1247,34 +1093,6 @@
    "td_rate": 0.25
   },
   {
-   "player": "Dalton Kincaid",
-   "player_id": "00-0038933",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "TE",
-   "p_any": 0.2949,
-   "p_two": 0.0265,
-   "p_first": 0.0493,
-   "i5pg": 0.08,
-   "rzpg": 0.83,
-   "td_rate": 0.25
-  },
-  {
-   "player": "Saquon Barkley",
-   "player_id": "00-0034844",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "RB",
-   "p_any": 0.2935,
-   "p_two": 0.0303,
-   "p_first": 0.064,
-   "i5pg": 0.64,
-   "rzpg": 1.36,
-   "td_rate": 0.545
-  },
-  {
    "player": "Harold Fannin Jr.",
    "player_id": "00-0040663",
    "team": "CLE",
@@ -1301,34 +1119,6 @@
    "i5pg": 0.15,
    "rzpg": 1.23,
    "td_rate": 0.462
-  },
-  {
-   "player": "DeVonta Smith",
-   "player_id": "00-0036912",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "WR",
-   "p_any": 0.2852,
-   "p_two": 0.0354,
-   "p_first": 0.0619,
-   "i5pg": 0.0,
-   "rzpg": 0.62,
-   "td_rate": 0.625
-  },
-  {
-   "player": "Cooper Kupp",
-   "player_id": "00-0033908",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "WR",
-   "p_any": 0.2773,
-   "p_two": 0.0242,
-   "p_first": 0.0599,
-   "i5pg": 0.08,
-   "rzpg": 0.54,
-   "td_rate": 0.385
   },
   {
    "player": "Courtland Sutton",
@@ -1623,48 +1413,6 @@
    "i5pg": 0.23,
    "rzpg": 0.77,
    "td_rate": 0.308
-  },
-  {
-   "player": "AJ Barner",
-   "player_id": "00-0039793",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "TE",
-   "p_any": 0.2527,
-   "p_two": 0.0258,
-   "p_first": 0.0537,
-   "i5pg": 0.62,
-   "rzpg": 1.31,
-   "td_rate": 0.385
-  },
-  {
-   "player": "Khalil Shakir",
-   "player_id": "00-0037261",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "WR",
-   "p_any": 0.2526,
-   "p_two": 0.0464,
-   "p_first": 0.0411,
-   "i5pg": 0.15,
-   "rzpg": 0.92,
-   "td_rate": 0.231
-  },
-  {
-   "player": "Kalif Raymond",
-   "player_id": "00-0032464",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "WR",
-   "p_any": 0.2478,
-   "p_two": 0.0219,
-   "p_first": 0.0402,
-   "i5pg": 0.0,
-   "rzpg": 0.54,
-   "td_rate": 0.154
   },
   {
    "player": "Wan'Dale Robinson",
@@ -2015,20 +1763,6 @@
    "i5pg": 0.0,
    "rzpg": 0.67,
    "td_rate": 0.0
-  },
-  {
-   "player": "Keon Coleman",
-   "player_id": "00-0039901",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "WR",
-   "p_any": 0.2073,
-   "p_two": 0.0201,
-   "p_first": 0.0328,
-   "i5pg": 0.17,
-   "rzpg": 0.5,
-   "td_rate": 0.25
   },
   {
    "player": "Malachi Fields",
@@ -2409,20 +2143,6 @@
    "td_rate": 0.1
   },
   {
-   "player": "Dontayvion Wicks",
-   "player_id": "00-0038393",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "WR",
-   "p_any": 0.1735,
-   "p_two": 0.0242,
-   "p_first": 0.0351,
-   "i5pg": 0.17,
-   "rzpg": 0.67,
-   "td_rate": 0.167
-  },
-  {
    "player": "Malik Washington",
    "player_id": "00-0039880",
    "team": "MIA",
@@ -2449,20 +2169,6 @@
    "i5pg": 0.31,
    "rzpg": 0.77,
    "td_rate": 0.077
-  },
-  {
-   "player": "Darius Cooper",
-   "player_id": "00-0040024",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "WR",
-   "p_any": 0.1684,
-   "p_two": 0.0192,
-   "p_first": 0.034,
-   "i5pg": 0.15,
-   "rzpg": 0.31,
-   "td_rate": 0.385
   },
   {
    "player": "Hunter Henry",
@@ -2505,20 +2211,6 @@
    "i5pg": 0.0,
    "rzpg": 1.25,
    "td_rate": 0.25
-  },
-  {
-   "player": "Makai Lemon",
-   "player_id": "00-0040867",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "WR",
-   "p_any": 0.166,
-   "p_two": 0.017,
-   "p_first": 0.0335,
-   "i5pg": 0.08,
-   "rzpg": 0.31,
-   "td_rate": 0.154
   },
   {
    "player": "Bam Knight",
@@ -2647,20 +2339,6 @@
    "td_rate": 0.167
   },
   {
-   "player": "Ty Johnson",
-   "player_id": "00-0035537",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "RB",
-   "p_any": 0.1585,
-   "p_two": 0.0249,
-   "p_first": 0.0244,
-   "i5pg": 0.27,
-   "rzpg": 0.91,
-   "td_rate": 0.0
-  },
-  {
    "player": "Mason Taylor",
    "player_id": "00-0040736",
    "team": "NYJ",
@@ -2715,34 +2393,6 @@
    "i5pg": 0.08,
    "rzpg": 0.33,
    "td_rate": 0.167
-  },
-  {
-   "player": "Dallas Goedert",
-   "player_id": "00-0034351",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "TE",
-   "p_any": 0.1556,
-   "p_two": 0.0162,
-   "p_first": 0.0312,
-   "i5pg": 0.0,
-   "rzpg": 0.33,
-   "td_rate": 0.222
-  },
-  {
-   "player": "Roschon Johnson",
-   "player_id": "00-0039021",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "RB",
-   "p_any": 0.1553,
-   "p_two": 0.0258,
-   "p_first": 0.0238,
-   "i5pg": 0.62,
-   "rzpg": 1.62,
-   "td_rate": 0.125
   },
   {
    "player": "Andrei Iosivas",
@@ -2857,20 +2507,6 @@
    "td_rate": 0.143
   },
   {
-   "player": "Salvon Ahmed",
-   "player_id": "00-0036020",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "RB",
-   "p_any": 0.1409,
-   "p_two": 0.0236,
-   "p_first": 0.0214,
-   "i5pg": 0.0,
-   "rzpg": 0.5,
-   "td_rate": 0.0
-  },
-  {
    "player": "Zachariah Branch",
    "player_id": "00-0041044",
    "team": "ATL",
@@ -2883,20 +2519,6 @@
    "i5pg": 0.2,
    "rzpg": 0.4,
    "td_rate": 0.0
-  },
-  {
-   "player": "Tory Horton",
-   "player_id": "00-0040648",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "WR",
-   "p_any": 0.14,
-   "p_two": 0.0195,
-   "p_first": 0.0278,
-   "i5pg": 0.14,
-   "rzpg": 0.43,
-   "td_rate": 0.143
   },
   {
    "player": "Chris Brooks",
@@ -3081,34 +2703,6 @@
    "td_rate": 0.25
   },
   {
-   "player": "Cole Kmet",
-   "player_id": "00-0036290",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "TE",
-   "p_any": 0.1227,
-   "p_two": 0.0131,
-   "p_first": 0.0185,
-   "i5pg": 0.0,
-   "rzpg": 0.14,
-   "td_rate": 0.143
-  },
-  {
-   "player": "Dawson Knox",
-   "player_id": "00-0035689",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "TE",
-   "p_any": 0.1224,
-   "p_two": 0.0134,
-   "p_first": 0.0184,
-   "i5pg": 0.15,
-   "rzpg": 0.54,
-   "td_rate": 0.077
-  },
-  {
    "player": "Tyler Badie",
    "player_id": "00-0037085",
    "team": "DEN",
@@ -3121,20 +2715,6 @@
    "i5pg": 0.12,
    "rzpg": 0.38,
    "td_rate": 0.0
-  },
-  {
-   "player": "Rashid Shaheed",
-   "player_id": "00-0037545",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "WR",
-   "p_any": 0.1217,
-   "p_two": 0.0194,
-   "p_first": 0.0239,
-   "i5pg": 0.27,
-   "rzpg": 0.64,
-   "td_rate": 0.091
   },
   {
    "player": "Treylon Burks",
@@ -3177,20 +2757,6 @@
    "i5pg": 0.0,
    "rzpg": 0.12,
    "td_rate": 0.125
-  },
-  {
-   "player": "Tank Bigsby",
-   "player_id": "00-0038555",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "RB",
-   "p_any": 0.1203,
-   "p_two": 0.0251,
-   "p_first": 0.0236,
-   "i5pg": 0.4,
-   "rzpg": 1.2,
-   "td_rate": 0.2
   },
   {
    "player": "Bo Melton",
@@ -3249,34 +2815,6 @@
    "td_rate": 0.091
   },
   {
-   "player": "Josh Palmer",
-   "player_id": "00-0036988",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "WR",
-   "p_any": 0.1162,
-   "p_two": 0.018,
-   "p_first": 0.0174,
-   "i5pg": 0.2,
-   "rzpg": 0.2,
-   "td_rate": 0.4
-  },
-  {
-   "player": "Zach Ertz",
-   "player_id": "00-0030061",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "TE",
-   "p_any": 0.1158,
-   "p_two": 0.0192,
-   "p_first": 0.0227,
-   "i5pg": 0.4,
-   "rzpg": 0.6,
-   "td_rate": 0.0
-  },
-  {
    "player": "Matthew Hibner",
    "player_id": "00-0040879",
    "team": "BAL",
@@ -3305,20 +2843,6 @@
    "td_rate": 0.25
   },
   {
-   "player": "Velus Jones Jr.",
-   "player_id": "00-0037745",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "RB",
-   "p_any": 0.1142,
-   "p_two": 0.019,
-   "p_first": 0.0224,
-   "i5pg": 0.0,
-   "rzpg": 0.8,
-   "td_rate": 0.0
-  },
-  {
    "player": "Isaiah Williams",
    "player_id": "00-0039451",
    "team": "NYJ",
@@ -3345,20 +2869,6 @@
    "i5pg": 0.09,
    "rzpg": 0.27,
    "td_rate": 0.091
-  },
-  {
-   "player": "Will Shipley",
-   "player_id": "00-0039746",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "RB",
-   "p_any": 0.1133,
-   "p_two": 0.0229,
-   "p_first": 0.0222,
-   "i5pg": 0.22,
-   "rzpg": 1.33,
-   "td_rate": 0.111
   },
   {
    "player": "Jalen Tolbert",
@@ -3501,20 +3011,6 @@
    "td_rate": 0.2
   },
   {
-   "player": "George Holani",
-   "player_id": "00-0039299",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "RB",
-   "p_any": 0.1076,
-   "p_two": 0.0242,
-   "p_first": 0.021,
-   "i5pg": 0.56,
-   "rzpg": 1.22,
-   "td_rate": 0.111
-  },
-  {
    "player": "Noah Gray",
    "player_id": "00-0036637",
    "team": "KC",
@@ -3627,20 +3123,6 @@
    "td_rate": 0.091
   },
   {
-   "player": "Tyrell Shavers",
-   "player_id": "00-0038679",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "WR",
-   "p_any": 0.1034,
-   "p_two": 0.0133,
-   "p_first": 0.0154,
-   "i5pg": 0.0,
-   "rzpg": 0.25,
-   "td_rate": 0.25
-  },
-  {
    "player": "Jonnu Smith",
    "player_id": "00-0033858",
    "team": "GB",
@@ -3695,20 +3177,6 @@
    "i5pg": 0.38,
    "rzpg": 0.62,
    "td_rate": 0.25
-  },
-  {
-   "player": "AJ Dillon",
-   "player_id": "00-0036265",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "RB",
-   "p_any": 0.1017,
-   "p_two": 0.0149,
-   "p_first": 0.0198,
-   "i5pg": 0.0,
-   "rzpg": 0.2,
-   "td_rate": 0.0
   },
   {
    "player": "Ben Sinnott",
@@ -3809,20 +3277,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Stephen Carlson",
-   "player_id": "00-0035039",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "TE",
-   "p_any": 0.0953,
-   "p_two": 0.0103,
-   "p_first": 0.0141,
-   "i5pg": 0.0,
-   "rzpg": 0.25,
-   "td_rate": 0.0
-  },
-  {
    "player": "John Metchie III",
    "player_id": "00-0037614",
    "team": "CAR",
@@ -3849,20 +3303,6 @@
    "i5pg": 0.0,
    "rzpg": 0.33,
    "td_rate": 0.111
-  },
-  {
-   "player": "Sam Roush",
-   "player_id": "00-0041558",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "TE",
-   "p_any": 0.0939,
-   "p_two": 0.0129,
-   "p_first": 0.0139,
-   "i5pg": 0.0,
-   "rzpg": 0.1,
-   "td_rate": 0.0
   },
   {
    "player": "Oscar Delp",
@@ -4047,20 +3487,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Jackson Hawes",
-   "player_id": "00-0040194",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "TE",
-   "p_any": 0.0835,
-   "p_two": 0.0127,
-   "p_first": 0.0123,
-   "i5pg": 0.14,
-   "rzpg": 0.14,
-   "td_rate": 0.0
-  },
-  {
    "player": "Lan Larison",
    "player_id": "00-0040568",
    "team": "NE",
@@ -4141,20 +3567,6 @@
    "p_two": 0.0122,
    "p_first": 0.0144,
    "i5pg": 0.0,
-   "rzpg": 0.17,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Ray Davis",
-   "player_id": "00-0039875",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "RB",
-   "p_any": 0.0778,
-   "p_two": 0.0127,
-   "p_first": 0.0114,
-   "i5pg": 0.08,
    "rzpg": 0.17,
    "td_rate": 0.0
   },
@@ -4240,20 +3652,6 @@
    "p_first": 0.0124,
    "i5pg": 0.09,
    "rzpg": 0.09,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Elijah Moore",
-   "player_id": "00-0036980",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "WR",
-   "p_any": 0.0766,
-   "p_two": 0.0109,
-   "p_first": 0.0147,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
    "td_rate": 0.0
   },
   {
@@ -4467,20 +3865,6 @@
    "td_rate": 0.091
   },
   {
-   "player": "Marquise Brown",
-   "player_id": "00-0035662",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "WR",
-   "p_any": 0.0683,
-   "p_two": 0.0103,
-   "p_first": 0.013,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
    "player": "Khalil Herbert",
    "player_id": "00-0036906",
    "team": "ATL",
@@ -4493,20 +3877,6 @@
    "i5pg": 0.0,
    "rzpg": 0.33,
    "td_rate": 0.0
-  },
-  {
-   "player": "Zavion Thomas",
-   "player_id": "00-0041051",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "WR",
-   "p_any": 0.0655,
-   "p_two": 0.0127,
-   "p_first": 0.0096,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.091
   },
   {
    "player": "John Bates",
@@ -4663,20 +4033,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Eric Saubert",
-   "player_id": "00-0033576",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "TE",
-   "p_any": 0.0596,
-   "p_two": 0.0101,
-   "p_first": 0.0113,
-   "i5pg": 0.0,
-   "rzpg": 0.2,
-   "td_rate": 0.1
-  },
-  {
    "player": "Payne Durham",
    "player_id": "00-0039050",
    "team": "TB",
@@ -4702,20 +4058,6 @@
    "p_first": 0.0078,
    "i5pg": 0.0,
    "rzpg": 0.14,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Eli Stowers",
-   "player_id": "00-0041483",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "TE",
-   "p_any": 0.0573,
-   "p_two": 0.0101,
-   "p_first": 0.0109,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
    "td_rate": 0.0
   },
   {
@@ -4859,20 +4201,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Johnny Mundt",
-   "player_id": "00-0033246",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "TE",
-   "p_any": 0.0517,
-   "p_two": 0.0101,
-   "p_first": 0.0098,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
    "player": "Hunter Long",
    "player_id": "00-0037004",
    "team": "ARI",
@@ -4941,34 +4269,6 @@
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
-  },
-  {
-   "player": "Jahdae Walker",
-   "player_id": "00-0040277",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "WR",
-   "p_any": 0.0469,
-   "p_two": 0.0101,
-   "p_first": 0.0068,
-   "i5pg": 0.12,
-   "rzpg": 0.12,
-   "td_rate": 0.125
-  },
-  {
-   "player": "Keleki Latu",
-   "player_id": "00-0040363",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "TE",
-   "p_any": 0.0469,
-   "p_two": 0.0127,
-   "p_first": 0.0068,
-   "i5pg": 0.0,
-   "rzpg": 0.09,
-   "td_rate": 0.091
   },
   {
    "player": "Cade Stover",
@@ -5139,20 +4439,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Greg Dortch",
-   "player_id": "00-0035500",
-   "team": "BUF",
-   "opponent": "CHI",
-   "game": "CHI@BUF",
-   "pos": "WR",
-   "p_any": 0.0354,
-   "p_two": 0.0127,
-   "p_first": 0.0051,
-   "i5pg": 0.0,
-   "rzpg": 0.08,
-   "td_rate": 0.0
-  },
-  {
    "player": "Nikko Remigio",
    "player_id": "00-0038519",
    "team": "HOU",
@@ -5164,20 +4450,6 @@
    "p_first": 0.0055,
    "i5pg": 0.0,
    "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Britain Covey",
-   "player_id": "00-0037132",
-   "team": "PHI",
-   "opponent": "SEA",
-   "game": "SEA@PHI",
-   "pos": "WR",
-   "p_any": 0.0347,
-   "p_two": 0.0101,
-   "p_first": 0.0065,
-   "i5pg": 0.0,
-   "rzpg": 0.09,
    "td_rate": 0.0
   },
   {
@@ -5335,20 +4607,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Zavier Scott",
-   "player_id": "00-0038440",
-   "team": "CHI",
-   "opponent": "BUF",
-   "game": "CHI@BUF",
-   "pos": "RB",
-   "p_any": 0.0206,
-   "p_two": 0.0101,
-   "p_first": 0.0029,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
    "player": "Malik McClain",
    "player_id": "00-0041267",
    "team": "NYJ",
@@ -5382,20 +4640,6 @@
    "team": "WAS",
    "opponent": "ATL",
    "game": "ATL@WAS",
-   "pos": "WR",
-   "p_any": 0.0186,
-   "p_two": 0.0101,
-   "p_first": 0.0035,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Irvin Charles",
-   "player_id": "00-0037156",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
    "pos": "WR",
    "p_any": 0.0186,
    "p_two": 0.0101,
@@ -5498,20 +4742,6 @@
    "p_any": 0.0135,
    "p_two": 0.0101,
    "p_first": 0.0023,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
-   "player": "Brady Russell",
-   "player_id": "00-0038488",
-   "team": "SEA",
-   "opponent": "PHI",
-   "game": "SEA@PHI",
-   "pos": "RB",
-   "p_any": 0.0133,
-   "p_two": 0.0101,
-   "p_first": 0.0025,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
