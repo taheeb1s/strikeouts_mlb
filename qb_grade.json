@@ -1,23 +1,312 @@
 {
- "graded": 5,
+ "graded": 29,
  "weeks": [
   12,
   13,
-  14
+  14,
+  15
  ],
  "markets": {
   "completions": {
-   "mae": 6.46,
-   "bias": 1.34,
-   "actual_mean": 19.2
+   "mae": 5.4,
+   "bias": -0.193,
+   "actual_mean": 20.07
   },
   "passing_yards": {
-   "mae": 88.28,
-   "bias": 9.4,
-   "actual_mean": 226.4
+   "mae": 62.4,
+   "bias": -3.862,
+   "actual_mean": 227.31
   }
  },
  "recent": [
+  {
+   "week": 15,
+   "player": "Jared Goff",
+   "completions": [
+    24.0,
+    19.0
+   ],
+   "passing_yards": [
+    265.1,
+    167.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Joe Burrow",
+   "completions": [
+    23.2,
+    22.0
+   ],
+   "passing_yards": [
+    251.5,
+    257.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Kirk Cousins",
+   "completions": [
+    23.2,
+    35.0
+   ],
+   "passing_yards": [
+    248.8,
+    262.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Jordan Love",
+   "completions": [
+    21.8,
+    21.0
+   ],
+   "passing_yards": [
+    232.1,
+    215.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Jayden Daniels",
+   "completions": [
+    21.3,
+    15.0
+   ],
+   "passing_yards": [
+    231.0,
+    192.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Dak Prescott",
+   "completions": [
+    21.3,
+    15.0
+   ],
+   "passing_yards": [
+    256.3,
+    181.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Jacoby Brissett",
+   "completions": [
+    21.3,
+    23.0
+   ],
+   "passing_yards": [
+    214.4,
+    181.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Bo Nix",
+   "completions": [
+    21.2,
+    30.0
+   ],
+   "passing_yards": [
+    220.7,
+    326.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Bryce Young",
+   "completions": [
+    21.0,
+    23.0
+   ],
+   "passing_yards": [
+    233.5,
+    340.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Josh Allen",
+   "completions": [
+    20.7,
+    17.0
+   ],
+   "passing_yards": [
+    248.1,
+    296.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Caleb Williams",
+   "completions": [
+    20.5,
+    26.0
+   ],
+   "passing_yards": [
+    232.3,
+    391.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "C.J. Stroud",
+   "completions": [
+    20.5,
+    27.0
+   ],
+   "passing_yards": [
+    230.4,
+    235.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Cam Ward",
+   "completions": [
+    20.4,
+    25.0
+   ],
+   "passing_yards": [
+    207.6,
+    249.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Geno Smith",
+   "completions": [
+    19.3,
+    18.0
+   ],
+   "passing_yards": [
+    214.7,
+    261.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Baker Mayfield",
+   "completions": [
+    19.2,
+    17.0
+   ],
+   "passing_yards": [
+    201.7,
+    167.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Matthew Stafford",
+   "completions": [
+    18.9,
+    24.0
+   ],
+   "passing_yards": [
+    208.7,
+    180.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Tanner McKee",
+   "completions": [
+    18.5,
+    2.0
+   ],
+   "passing_yards": [
+    226.9,
+    19.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Brock Purdy",
+   "completions": [
+    18.4,
+    24.0
+   ],
+   "passing_yards": [
+    261.7,
+    327.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Justin Herbert",
+   "completions": [
+    17.9,
+    29.0
+   ],
+   "passing_yards": [
+    189.1,
+    291.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Joe Milton III",
+   "completions": [
+    17.6,
+    16.0
+   ],
+   "passing_yards": [
+    210.0,
+    235.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Fernando Mendoza",
+   "completions": [
+    17.0,
+    17.0
+   ],
+   "passing_yards": [
+    186.3,
+    224.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "J.J. McCarthy",
+   "completions": [
+    15.8,
+    11.0
+   ],
+   "passing_yards": [
+    161.1,
+    133.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Sam Darnold",
+   "completions": [
+    15.4,
+    21.0
+   ],
+   "passing_yards": [
+    216.7,
+    221.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Malik Willis",
+   "completions": [
+    15.3,
+    9.0
+   ],
+   "passing_yards": [
+    152.3,
+    110.0
+   ]
+  },
   {
    "week": 14,
    "player": "Trevor Lawrence",
@@ -79,5 +368,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-21T16:14:23+00:00"
+ "generated_at": "2026-12-21T19:36:55+00:00"
 }

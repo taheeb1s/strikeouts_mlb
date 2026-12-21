@@ -1,5 +1,5 @@
 {
- "graded": 262,
+ "graded": 1414,
  "weeks": [
   6,
   7,
@@ -9,45 +9,1598 @@
   11,
   12,
   13,
-  14
+  14,
+  15
  ],
- "model_mae": 1.611,
- "naive_mae": 1.63,
- "gap": 0.019,
- "se": 0.4,
+ "model_mae": 1.537,
+ "naive_mae": 1.559,
+ "gap": 0.022,
+ "se": 1.1,
  "market_mae": 1.43,
- "floor_hit": 0.7023,
- "floor_hit_naive": 0.626,
- "at_least_2": 0.7672,
+ "floor_hit": 0.7093,
+ "floor_hit_naive": 0.6386,
+ "at_least_2": 0.7079,
  "bet": {
-  "n": 259,
-  "raw": 0.5174,
-  "floored": 0.5483,
-  "floored_under_share": 0.8764,
-  "always_under": 0.5405,
+  "n": 1411,
+  "raw": 0.5379,
+  "floored": 0.5245,
+  "floored_under_share": 0.9745,
+  "always_under": 0.523,
   "break_even": 0.524
  },
  "by_pos": [
   {
    "pos": "WR",
-   "n": 148,
-   "model": 1.574,
-   "naive": 1.493
+   "n": 759,
+   "model": 1.622,
+   "naive": 1.577
   },
   {
    "pos": "TE",
-   "n": 66,
-   "model": 1.833,
-   "naive": 1.924
+   "n": 360,
+   "model": 1.494,
+   "naive": 1.572
   },
   {
    "pos": "RB",
-   "n": 48,
-   "model": 1.417,
-   "naive": 1.646
+   "n": 295,
+   "model": 1.369,
+   "naive": 1.495
   }
  ],
  "recent": [
+  {
+   "week": 15,
+   "player": "AJ Barner",
+   "pos": "TE",
+   "proj": 2.8,
+   "actual": 3,
+   "err": -0.2
+  },
+  {
+   "week": 15,
+   "player": "Aaron Jones",
+   "pos": "RB",
+   "proj": 2.0,
+   "actual": 4,
+   "err": -2.0
+  },
+  {
+   "week": 15,
+   "player": "Adam Trautman",
+   "pos": "TE",
+   "proj": 1.3,
+   "actual": 3,
+   "err": -1.7
+  },
+  {
+   "week": 15,
+   "player": "Adonai Mitchell",
+   "pos": "WR",
+   "proj": 3.1,
+   "actual": 2,
+   "err": 1.1
+  },
+  {
+   "week": 15,
+   "player": "Alvin Kamara",
+   "pos": "RB",
+   "proj": 1.8,
+   "actual": 1,
+   "err": 0.8
+  },
+  {
+   "week": 15,
+   "player": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "proj": 7.2,
+   "actual": 3,
+   "err": 4.2
+  },
+  {
+   "week": 15,
+   "player": "Anthony Gould",
+   "pos": "WR",
+   "proj": 1.8,
+   "actual": 2,
+   "err": -0.2
+  },
+  {
+   "week": 15,
+   "player": "Antonio Williams",
+   "pos": "WR",
+   "proj": 3.3,
+   "actual": 4,
+   "err": -0.7
+  },
+  {
+   "week": 15,
+   "player": "Ashton Dulin",
+   "pos": "WR",
+   "proj": 2.1,
+   "actual": 1,
+   "err": 1.1
+  },
+  {
+   "week": 15,
+   "player": "Ashton Jeanty",
+   "pos": "RB",
+   "proj": 4.2,
+   "actual": 4,
+   "err": 0.2
+  },
+  {
+   "week": 15,
+   "player": "Austin Ekeler",
+   "pos": "RB",
+   "proj": 2.0,
+   "actual": 0,
+   "err": 2.0
+  },
+  {
+   "week": 15,
+   "player": "Austin Hooper",
+   "pos": "TE",
+   "proj": 1.0,
+   "actual": 1,
+   "err": 0.0
+  },
+  {
+   "week": 15,
+   "player": "Bhayshul Tuten",
+   "pos": "RB",
+   "proj": 1.9,
+   "actual": 1,
+   "err": 0.9
+  },
+  {
+   "week": 15,
+   "player": "Bijan Robinson",
+   "pos": "RB",
+   "proj": 3.2,
+   "actual": 3,
+   "err": 0.2
+  },
+  {
+   "week": 15,
+   "player": "Blake Corum",
+   "pos": "RB",
+   "proj": 1.8,
+   "actual": 2,
+   "err": -0.2
+  },
+  {
+   "week": 15,
+   "player": "Bo Melton",
+   "pos": "WR",
+   "proj": 0.9,
+   "actual": 1,
+   "err": -0.1
+  },
+  {
+   "week": 15,
+   "player": "Braelon Allen",
+   "pos": "RB",
+   "proj": 1.7,
+   "actual": 3,
+   "err": -1.3
+  },
+  {
+   "week": 15,
+   "player": "Breece Hall",
+   "pos": "RB",
+   "proj": 2.3,
+   "actual": 1,
+   "err": 1.3
+  },
+  {
+   "week": 15,
+   "player": "Brenton Strange",
+   "pos": "TE",
+   "proj": 2.3,
+   "actual": 2,
+   "err": 0.3
+  },
+  {
+   "week": 15,
+   "player": "Brevyn Spann-Ford",
+   "pos": "TE",
+   "proj": 1.2,
+   "actual": 1,
+   "err": 0.2
+  },
+  {
+   "week": 15,
+   "player": "Brian Thomas Jr.",
+   "pos": "WR",
+   "proj": 0.8,
+   "actual": 0,
+   "err": 0.8
+  },
+  {
+   "week": 15,
+   "player": "Brock Bowers",
+   "pos": "TE",
+   "proj": 5.3,
+   "actual": 9,
+   "err": -3.7
+  },
+  {
+   "week": 15,
+   "player": "Brycen Tremayne",
+   "pos": "WR",
+   "proj": 0.7,
+   "actual": 1,
+   "err": -0.3
+  },
+  {
+   "week": 15,
+   "player": "Cade Otton",
+   "pos": "TE",
+   "proj": 3.3,
+   "actual": 2,
+   "err": 1.3
+  },
+  {
+   "week": 15,
+   "player": "Caleb Douglas",
+   "pos": "WR",
+   "proj": 3.2,
+   "actual": 1,
+   "err": 2.2
+  },
+  {
+   "week": 15,
+   "player": "Calvin Ridley",
+   "pos": "WR",
+   "proj": 1.4,
+   "actual": 1,
+   "err": 0.4
+  },
+  {
+   "week": 15,
+   "player": "Cam Skattebo",
+   "pos": "RB",
+   "proj": 1.7,
+   "actual": 1,
+   "err": 0.7
+  },
+  {
+   "week": 15,
+   "player": "Carnell Tate",
+   "pos": "WR",
+   "proj": 4.5,
+   "actual": 3,
+   "err": 1.5
+  },
+  {
+   "week": 15,
+   "player": "CeeDee Lamb",
+   "pos": "WR",
+   "proj": 5.3,
+   "actual": 2,
+   "err": 3.3
+  },
+  {
+   "week": 15,
+   "player": "Charlie Kolar",
+   "pos": "TE",
+   "proj": 1.2,
+   "actual": 5,
+   "err": -3.8
+  },
+  {
+   "week": 15,
+   "player": "Chase Brown",
+   "pos": "RB",
+   "proj": 3.5,
+   "actual": 2,
+   "err": 1.5
+  },
+  {
+   "week": 15,
+   "player": "Chig Okonkwo",
+   "pos": "TE",
+   "proj": 3.7,
+   "actual": 1,
+   "err": 2.7
+  },
+  {
+   "week": 15,
+   "player": "Chris Bell",
+   "pos": "WR",
+   "proj": 1.5,
+   "actual": 3,
+   "err": -1.5
+  },
+  {
+   "week": 15,
+   "player": "Chris Brooks",
+   "pos": "RB",
+   "proj": 1.7,
+   "actual": 3,
+   "err": -1.3
+  },
+  {
+   "week": 15,
+   "player": "Chris Godwin Jr.",
+   "pos": "WR",
+   "proj": 3.0,
+   "actual": 0,
+   "err": 3.0
+  },
+  {
+   "week": 15,
+   "player": "Chris Olave",
+   "pos": "WR",
+   "proj": 5.4,
+   "actual": 3,
+   "err": 2.4
+  },
+  {
+   "week": 15,
+   "player": "Christian McCaffrey",
+   "pos": "RB",
+   "proj": 4.2,
+   "actual": 7,
+   "err": -2.8
+  },
+  {
+   "week": 15,
+   "player": "Christian Watson",
+   "pos": "WR",
+   "proj": 3.9,
+   "actual": 6,
+   "err": -2.1
+  },
+  {
+   "week": 15,
+   "player": "Chuba Hubbard",
+   "pos": "RB",
+   "proj": 2.5,
+   "actual": 3,
+   "err": -0.5
+  },
+  {
+   "week": 15,
+   "player": "Cody White",
+   "pos": "WR",
+   "proj": 0.8,
+   "actual": 2,
+   "err": -1.2
+  },
+  {
+   "week": 15,
+   "player": "Colby Parkinson",
+   "pos": "TE",
+   "proj": 2.9,
+   "actual": 8,
+   "err": -5.1
+  },
+  {
+   "week": 15,
+   "player": "Cooper Kupp",
+   "pos": "WR",
+   "proj": 1.9,
+   "actual": 6,
+   "err": -4.1
+  },
+  {
+   "week": 15,
+   "player": "Courtland Sutton",
+   "pos": "WR",
+   "proj": 2.2,
+   "actual": 1,
+   "err": 1.2
+  },
+  {
+   "week": 15,
+   "player": "D'Andre Swift",
+   "pos": "RB",
+   "proj": 2.7,
+   "actual": 4,
+   "err": -1.3
+  },
+  {
+   "week": 15,
+   "player": "DJ Moore",
+   "pos": "WR",
+   "proj": 3.0,
+   "actual": 6,
+   "err": -3.0
+  },
+  {
+   "week": 15,
+   "player": "DK Metcalf",
+   "pos": "WR",
+   "proj": 3.3,
+   "actual": 6,
+   "err": -2.7
+  },
+  {
+   "week": 15,
+   "player": "Dalton Kincaid",
+   "pos": "TE",
+   "proj": 2.9,
+   "actual": 1,
+   "err": 1.9
+  },
+  {
+   "week": 15,
+   "player": "Dalton Schultz",
+   "pos": "TE",
+   "proj": 2.7,
+   "actual": 5,
+   "err": -2.3
+  },
+  {
+   "week": 15,
+   "player": "Daniel Bellinger",
+   "pos": "TE",
+   "proj": 1.6,
+   "actual": 1,
+   "err": 0.6
+  },
+  {
+   "week": 15,
+   "player": "Darnell Washington",
+   "pos": "TE",
+   "proj": 2.0,
+   "actual": 1,
+   "err": 1.0
+  },
+  {
+   "week": 15,
+   "player": "David Njoku",
+   "pos": "TE",
+   "proj": 2.8,
+   "actual": 4,
+   "err": -1.2
+  },
+  {
+   "week": 15,
+   "player": "Dawson Knox",
+   "pos": "TE",
+   "proj": 1.4,
+   "actual": 0,
+   "err": 1.4
+  },
+  {
+   "week": 15,
+   "player": "DeVonta Smith",
+   "pos": "WR",
+   "proj": 5.0,
+   "actual": 4,
+   "err": 1.0
+  },
+  {
+   "week": 15,
+   "player": "Deebo Samuel Sr.",
+   "pos": "WR",
+   "proj": 3.1,
+   "actual": 4,
+   "err": -0.9
+  },
+  {
+   "week": 15,
+   "player": "Deion Burks",
+   "pos": "WR",
+   "proj": 1.4,
+   "actual": 1,
+   "err": 0.4
+  },
+  {
+   "week": 15,
+   "player": "Denzel Boston",
+   "pos": "WR",
+   "proj": 2.5,
+   "actual": 1,
+   "err": 1.5
+  },
+  {
+   "week": 15,
+   "player": "Derrick Henry",
+   "pos": "RB",
+   "proj": 1.9,
+   "actual": 3,
+   "err": -1.1
+  },
+  {
+   "week": 15,
+   "player": "Devaughn Vele",
+   "pos": "WR",
+   "proj": 2.9,
+   "actual": 0,
+   "err": 2.9
+  },
+  {
+   "week": 15,
+   "player": "Devin Singletary",
+   "pos": "RB",
+   "proj": 1.1,
+   "actual": 0,
+   "err": 1.1
+  },
+  {
+   "week": 15,
+   "player": "Dohnte Meyers",
+   "pos": "WR",
+   "proj": 1.2,
+   "actual": 1,
+   "err": 0.2
+  },
+  {
+   "week": 15,
+   "player": "Drake London",
+   "pos": "WR",
+   "proj": 5.6,
+   "actual": 0,
+   "err": 5.6
+  },
+  {
+   "week": 15,
+   "player": "Drew Sample",
+   "pos": "TE",
+   "proj": 1.0,
+   "actual": 1,
+   "err": -0.0
+  },
+  {
+   "week": 15,
+   "player": "Dylan Sampson",
+   "pos": "RB",
+   "proj": 2.4,
+   "actual": 2,
+   "err": 0.4
+  },
+  {
+   "week": 15,
+   "player": "Elic Ayomanor",
+   "pos": "WR",
+   "proj": 1.3,
+   "actual": 6,
+   "err": -4.7
+  },
+  {
+   "week": 15,
+   "player": "Elijah Higgins",
+   "pos": "TE",
+   "proj": 1.2,
+   "actual": 1,
+   "err": 0.2
+  },
+  {
+   "week": 15,
+   "player": "Emeka Egbuka",
+   "pos": "WR",
+   "proj": 4.0,
+   "actual": 2,
+   "err": 2.0
+  },
+  {
+   "week": 15,
+   "player": "Evan Engram",
+   "pos": "TE",
+   "proj": 1.5,
+   "actual": 2,
+   "err": -0.5
+  },
+  {
+   "week": 15,
+   "player": "Garrett Wilson",
+   "pos": "WR",
+   "proj": 3.9,
+   "actual": 4,
+   "err": -0.1
+  },
+  {
+   "week": 15,
+   "player": "George Kittle",
+   "pos": "TE",
+   "proj": 4.1,
+   "actual": 4,
+   "err": 0.1
+  },
+  {
+   "week": 15,
+   "player": "George Pickens",
+   "pos": "WR",
+   "proj": 4.2,
+   "actual": 5,
+   "err": -0.8
+  },
+  {
+   "week": 15,
+   "player": "Germie Bernard",
+   "pos": "WR",
+   "proj": 3.1,
+   "actual": 6,
+   "err": -2.9
+  },
+  {
+   "week": 15,
+   "player": "Greg Dulcich",
+   "pos": "TE",
+   "proj": 3.2,
+   "actual": 3,
+   "err": 0.2
+  },
+  {
+   "week": 15,
+   "player": "Gunnar Helm",
+   "pos": "TE",
+   "proj": 2.7,
+   "actual": 4,
+   "err": -1.3
+  },
+  {
+   "week": 15,
+   "player": "Harold Fannin Jr.",
+   "pos": "TE",
+   "proj": 4.9,
+   "actual": 7,
+   "err": -2.1
+  },
+  {
+   "week": 15,
+   "player": "Isaac TeSlaa",
+   "pos": "WR",
+   "proj": 0.5,
+   "actual": 1,
+   "err": -0.5
+  },
+  {
+   "week": 15,
+   "player": "Isaiah Likely",
+   "pos": "TE",
+   "proj": 4.3,
+   "actual": 2,
+   "err": 2.3
+  },
+  {
+   "week": 15,
+   "player": "Isaiah Williams",
+   "pos": "WR",
+   "proj": 1.6,
+   "actual": 0,
+   "err": 1.6
+  },
+  {
+   "week": 15,
+   "player": "Ja'Kobi Lane",
+   "pos": "WR",
+   "proj": 2.1,
+   "actual": 4,
+   "err": -1.9
+  },
+  {
+   "week": 15,
+   "player": "Ja'Marr Chase",
+   "pos": "WR",
+   "proj": 6.2,
+   "actual": 9,
+   "err": -2.8
+  },
+  {
+   "week": 15,
+   "player": "Jack Endries",
+   "pos": "TE",
+   "proj": 1.8,
+   "actual": 0,
+   "err": 1.8
+  },
+  {
+   "week": 15,
+   "player": "Jacory Croskey-Merritt",
+   "pos": "RB",
+   "proj": 1.9,
+   "actual": 0,
+   "err": 1.9
+  },
+  {
+   "week": 15,
+   "player": "Jahan Dotson",
+   "pos": "WR",
+   "proj": 1.7,
+   "actual": 4,
+   "err": -2.3
+  },
+  {
+   "week": 15,
+   "player": "Jahmyr Gibbs",
+   "pos": "RB",
+   "proj": 3.8,
+   "actual": 3,
+   "err": 0.8
+  },
+  {
+   "week": 15,
+   "player": "Jakobi Meyers",
+   "pos": "WR",
+   "proj": 5.2,
+   "actual": 0,
+   "err": 5.2
+  },
+  {
+   "week": 15,
+   "player": "Jalen Coker",
+   "pos": "WR",
+   "proj": 3.1,
+   "actual": 3,
+   "err": 0.1
+  },
+  {
+   "week": 15,
+   "player": "Jalen Tolbert",
+   "pos": "WR",
+   "proj": 2.1,
+   "actual": 0,
+   "err": 2.1
+  },
+  {
+   "week": 15,
+   "player": "James Cook",
+   "pos": "RB",
+   "proj": 1.2,
+   "actual": 0,
+   "err": 1.2
+  },
+  {
+   "week": 15,
+   "player": "Jameson Williams",
+   "pos": "WR",
+   "proj": 3.0,
+   "actual": 6,
+   "err": -3.0
+  },
+  {
+   "week": 15,
+   "player": "Javonte Williams",
+   "pos": "RB",
+   "proj": 2.1,
+   "actual": 2,
+   "err": 0.1
+  },
+  {
+   "week": 15,
+   "player": "Jaxon Smith-Njigba",
+   "pos": "WR",
+   "proj": 6.2,
+   "actual": 5,
+   "err": 1.2
+  },
+  {
+   "week": 15,
+   "player": "Jaylen Waddle",
+   "pos": "WR",
+   "proj": 3.0,
+   "actual": 3,
+   "err": 0.0
+  },
+  {
+   "week": 15,
+   "player": "Jaylen Warren",
+   "pos": "RB",
+   "proj": 2.7,
+   "actual": 2,
+   "err": 0.7
+  },
+  {
+   "week": 15,
+   "player": "Jerry Jeudy",
+   "pos": "WR",
+   "proj": 2.3,
+   "actual": 1,
+   "err": 1.3
+  },
+  {
+   "week": 15,
+   "player": "John Metchie III",
+   "pos": "WR",
+   "proj": 1.2,
+   "actual": 3,
+   "err": -1.8
+  },
+  {
+   "week": 15,
+   "player": "Jonah Coleman",
+   "pos": "RB",
+   "proj": 2.1,
+   "actual": 4,
+   "err": -1.9
+  },
+  {
+   "week": 15,
+   "player": "Jonathan Taylor",
+   "pos": "RB",
+   "proj": 2.7,
+   "actual": 5,
+   "err": -2.3
+  },
+  {
+   "week": 15,
+   "player": "Jordan Addison",
+   "pos": "WR",
+   "proj": 3.2,
+   "actual": 7,
+   "err": -3.8
+  },
+  {
+   "week": 15,
+   "player": "Jordan Watkins",
+   "pos": "WR",
+   "proj": 1.4,
+   "actual": 0,
+   "err": 1.4
+  },
+  {
+   "week": 15,
+   "player": "Jordyn Tyson",
+   "pos": "WR",
+   "proj": 2.6,
+   "actual": 4,
+   "err": -1.4
+  },
+  {
+   "week": 15,
+   "player": "Josh Cameron",
+   "pos": "WR",
+   "proj": 2.5,
+   "actual": 2,
+   "err": 0.5
+  },
+  {
+   "week": 15,
+   "player": "Josh Cuevas",
+   "pos": "TE",
+   "proj": 2.0,
+   "actual": 0,
+   "err": 2.0
+  },
+  {
+   "week": 15,
+   "player": "Josh Jacobs",
+   "pos": "RB",
+   "proj": 2.5,
+   "actual": 1,
+   "err": 1.5
+  },
+  {
+   "week": 15,
+   "player": "Justice Hill",
+   "pos": "RB",
+   "proj": 2.8,
+   "actual": 6,
+   "err": -3.2
+  },
+  {
+   "week": 15,
+   "player": "Justin Jefferson",
+   "pos": "WR",
+   "proj": 5.8,
+   "actual": 8,
+   "err": -2.2
+  },
+  {
+   "week": 15,
+   "player": "Juwan Johnson",
+   "pos": "TE",
+   "proj": 2.6,
+   "actual": 6,
+   "err": -3.4
+  },
+  {
+   "week": 15,
+   "player": "KC Concepcion",
+   "pos": "WR",
+   "proj": 4.2,
+   "actual": 2,
+   "err": 2.2
+  },
+  {
+   "week": 15,
+   "player": "Kalif Raymond",
+   "pos": "WR",
+   "proj": 3.3,
+   "actual": 3,
+   "err": 0.3
+  },
+  {
+   "week": 15,
+   "player": "KeAndre Lambert-Smith",
+   "pos": "WR",
+   "proj": 0.8,
+   "actual": 1,
+   "err": -0.2
+  },
+  {
+   "week": 15,
+   "player": "Keaton Mitchell",
+   "pos": "RB",
+   "proj": 1.5,
+   "actual": 1,
+   "err": 0.5
+  },
+  {
+   "week": 15,
+   "player": "Keenan Allen",
+   "pos": "WR",
+   "proj": 4.3,
+   "actual": 2,
+   "err": 2.3
+  },
+  {
+   "week": 15,
+   "player": "Kenyon Sadiq",
+   "pos": "TE",
+   "proj": 1.9,
+   "actual": 4,
+   "err": -2.1
+  },
+  {
+   "week": 15,
+   "player": "Keon Coleman",
+   "pos": "WR",
+   "proj": 1.4,
+   "actual": 3,
+   "err": -1.6
+  },
+  {
+   "week": 15,
+   "player": "Kevin Coleman Jr.",
+   "pos": "WR",
+   "proj": 1.1,
+   "actual": 2,
+   "err": -0.9
+  },
+  {
+   "week": 15,
+   "player": "Khalil Shakir",
+   "pos": "WR",
+   "proj": 4.1,
+   "actual": 5,
+   "err": -0.9
+  },
+  {
+   "week": 15,
+   "player": "Konata Mumpfield",
+   "pos": "WR",
+   "proj": 2.5,
+   "actual": 6,
+   "err": -3.5
+  },
+  {
+   "week": 15,
+   "player": "Kyle Pitts",
+   "pos": "TE",
+   "proj": 2.9,
+   "actual": 6,
+   "err": -3.1
+  },
+  {
+   "week": 15,
+   "player": "Kyren Williams",
+   "pos": "RB",
+   "proj": 2.4,
+   "actual": 3,
+   "err": -0.6
+  },
+  {
+   "week": 15,
+   "player": "Ladd McConkey",
+   "pos": "WR",
+   "proj": 3.5,
+   "actual": 3,
+   "err": 0.5
+  },
+  {
+   "week": 15,
+   "player": "Laquon Treadwell",
+   "pos": "WR",
+   "proj": 2.1,
+   "actual": 1,
+   "err": 1.1
+  },
+  {
+   "week": 15,
+   "player": "Luther Burden III",
+   "pos": "WR",
+   "proj": 4.0,
+   "actual": 6,
+   "err": -2.0
+  },
+  {
+   "week": 15,
+   "player": "Makai Lemon",
+   "pos": "WR",
+   "proj": 3.0,
+   "actual": 4,
+   "err": -1.0
+  },
+  {
+   "week": 15,
+   "player": "Malachi Fields",
+   "pos": "WR",
+   "proj": 2.7,
+   "actual": 1,
+   "err": 1.7
+  },
+  {
+   "week": 15,
+   "player": "Malik Nabers",
+   "pos": "WR",
+   "proj": 4.6,
+   "actual": 6,
+   "err": -1.4
+  },
+  {
+   "week": 15,
+   "player": "Mark Andrews",
+   "pos": "TE",
+   "proj": 3.2,
+   "actual": 3,
+   "err": 0.2
+  },
+  {
+   "week": 15,
+   "player": "Marvin Harrison Jr.",
+   "pos": "WR",
+   "proj": 2.4,
+   "actual": 4,
+   "err": -1.6
+  },
+  {
+   "week": 15,
+   "player": "Marvin Mims Jr.",
+   "pos": "WR",
+   "proj": 0.7,
+   "actual": 0,
+   "err": 0.7
+  },
+  {
+   "week": 15,
+   "player": "Mason Taylor",
+   "pos": "TE",
+   "proj": 2.8,
+   "actual": 3,
+   "err": -0.2
+  },
+  {
+   "week": 15,
+   "player": "Matthew Golden",
+   "pos": "WR",
+   "proj": 4.3,
+   "actual": 4,
+   "err": 0.3
+  },
+  {
+   "week": 15,
+   "player": "Matthew Hibner",
+   "pos": "TE",
+   "proj": 1.9,
+   "actual": 1,
+   "err": 0.9
+  },
+  {
+   "week": 15,
+   "player": "Michael Mayer",
+   "pos": "TE",
+   "proj": 3.4,
+   "actual": 2,
+   "err": 1.4
+  },
+  {
+   "week": 15,
+   "player": "Michael Pittman",
+   "pos": "WR",
+   "proj": 1.7,
+   "actual": 1,
+   "err": 0.7
+  },
+  {
+   "week": 15,
+   "player": "Mike Evans",
+   "pos": "WR",
+   "proj": 3.1,
+   "actual": 5,
+   "err": -1.9
+  },
+  {
+   "week": 15,
+   "player": "Mike Gesicki",
+   "pos": "TE",
+   "proj": 2.0,
+   "actual": 0,
+   "err": 2.0
+  },
+  {
+   "week": 15,
+   "player": "Mitchell Evans",
+   "pos": "TE",
+   "proj": 2.2,
+   "actual": 3,
+   "err": -0.8
+  },
+  {
+   "week": 15,
+   "player": "Myles Price",
+   "pos": "WR",
+   "proj": 2.1,
+   "actual": 5,
+   "err": -2.9
+  },
+  {
+   "week": 15,
+   "player": "Nate Boerkircher",
+   "pos": "TE",
+   "proj": 1.4,
+   "actual": 0,
+   "err": 1.4
+  },
+  {
+   "week": 15,
+   "player": "Nico Collins",
+   "pos": "WR",
+   "proj": 4.1,
+   "actual": 5,
+   "err": -0.9
+  },
+  {
+   "week": 15,
+   "player": "Noah Fant",
+   "pos": "TE",
+   "proj": 1.9,
+   "actual": 2,
+   "err": -0.1
+  },
+  {
+   "week": 15,
+   "player": "Omar Cooper Jr.",
+   "pos": "WR",
+   "proj": 3.8,
+   "actual": 1,
+   "err": 2.8
+  },
+  {
+   "week": 15,
+   "player": "Omarion Hampton",
+   "pos": "RB",
+   "proj": 0.9,
+   "actual": 4,
+   "err": -3.1
+  },
+  {
+   "week": 15,
+   "player": "Oronde Gadsden II",
+   "pos": "TE",
+   "proj": 1.4,
+   "actual": 1,
+   "err": 0.4
+  },
+  {
+   "week": 15,
+   "player": "Parker Washington",
+   "pos": "WR",
+   "proj": 5.1,
+   "actual": 5,
+   "err": 0.1
+  },
+  {
+   "week": 15,
+   "player": "Pat Bryant",
+   "pos": "WR",
+   "proj": 3.2,
+   "actual": 7,
+   "err": -3.8
+  },
+  {
+   "week": 15,
+   "player": "Pat Freiermuth",
+   "pos": "TE",
+   "proj": 2.9,
+   "actual": 5,
+   "err": -2.1
+  },
+  {
+   "week": 15,
+   "player": "Quentin Johnston",
+   "pos": "WR",
+   "proj": 1.9,
+   "actual": 6,
+   "err": -4.1
+  },
+  {
+   "week": 15,
+   "player": "RJ Harvey",
+   "pos": "RB",
+   "proj": 4.4,
+   "actual": 6,
+   "err": -1.6
+  },
+  {
+   "week": 15,
+   "player": "Rachaad White",
+   "pos": "RB",
+   "proj": 1.5,
+   "actual": 2,
+   "err": -0.5
+  },
+  {
+   "week": 15,
+   "player": "Rashid Shaheed",
+   "pos": "WR",
+   "proj": 2.1,
+   "actual": 0,
+   "err": 2.1
+  },
+  {
+   "week": 15,
+   "player": "Rashod Bateman",
+   "pos": "WR",
+   "proj": 2.0,
+   "actual": 0,
+   "err": 2.0
+  },
+  {
+   "week": 15,
+   "player": "Rico Dowdle",
+   "pos": "RB",
+   "proj": 2.0,
+   "actual": 3,
+   "err": -1.0
+  },
+  {
+   "week": 15,
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "proj": 1.7,
+   "actual": 0,
+   "err": 1.7
+  },
+  {
+   "week": 15,
+   "player": "Rome Odunze",
+   "pos": "WR",
+   "proj": 3.2,
+   "actual": 5,
+   "err": -1.8
+  },
+  {
+   "week": 15,
+   "player": "Ryan Flournoy",
+   "pos": "WR",
+   "proj": 2.5,
+   "actual": 5,
+   "err": -2.5
+  },
+  {
+   "week": 15,
+   "player": "Sam LaPorta",
+   "pos": "TE",
+   "proj": 2.9,
+   "actual": 5,
+   "err": -2.1
+  },
+  {
+   "week": 15,
+   "player": "Sam Roush",
+   "pos": "TE",
+   "proj": 2.0,
+   "actual": 3,
+   "err": -1.0
+  },
+  {
+   "week": 15,
+   "player": "Samaje Perine",
+   "pos": "RB",
+   "proj": 0.7,
+   "actual": 2,
+   "err": -1.4
+  },
+  {
+   "week": 15,
+   "player": "Savion Williams",
+   "pos": "WR",
+   "proj": 1.5,
+   "actual": 5,
+   "err": -3.5
+  },
+  {
+   "week": 15,
+   "player": "Simi Fehoko",
+   "pos": "WR",
+   "proj": 1.5,
+   "actual": 2,
+   "err": -0.5
+  },
+  {
+   "week": 15,
+   "player": "Skyy Moore",
+   "pos": "WR",
+   "proj": 0.3,
+   "actual": 0,
+   "err": 0.3
+  },
+  {
+   "week": 15,
+   "player": "Stefon Diggs",
+   "pos": "WR",
+   "proj": 4.0,
+   "actual": 5,
+   "err": -1.0
+  },
+  {
+   "week": 15,
+   "player": "T.J. Hockenson",
+   "pos": "TE",
+   "proj": 4.3,
+   "actual": 6,
+   "err": -1.7
+  },
+  {
+   "week": 15,
+   "player": "Tai Felton",
+   "pos": "WR",
+   "proj": 1.6,
+   "actual": 1,
+   "err": 0.6
+  },
+  {
+   "week": 15,
+   "player": "Tank Dell",
+   "pos": "WR",
+   "proj": 2.5,
+   "actual": 5,
+   "err": -2.5
+  },
+  {
+   "week": 15,
+   "player": "Ted Hurst III",
+   "pos": "WR",
+   "proj": 2.6,
+   "actual": 3,
+   "err": -0.4
+  },
+  {
+   "week": 15,
+   "player": "Tee Higgins",
+   "pos": "WR",
+   "proj": 4.3,
+   "actual": 6,
+   "err": -1.7
+  },
+  {
+   "week": 15,
+   "player": "Tetairoa McMillan",
+   "pos": "WR",
+   "proj": 4.1,
+   "actual": 5,
+   "err": -0.9
+  },
+  {
+   "week": 15,
+   "player": "Tez Johnson",
+   "pos": "WR",
+   "proj": 1.1,
+   "actual": 2,
+   "err": -0.9
+  },
+  {
+   "week": 15,
+   "player": "Tommy Tremble",
+   "pos": "TE",
+   "proj": 2.9,
+   "actual": 6,
+   "err": -3.1
+  },
+  {
+   "week": 15,
+   "player": "Tony Pollard",
+   "pos": "RB",
+   "proj": 2.2,
+   "actual": 2,
+   "err": 0.2
+  },
+  {
+   "week": 15,
+   "player": "Tory Horton",
+   "pos": "WR",
+   "proj": 1.7,
+   "actual": 1,
+   "err": 0.7
+  },
+  {
+   "week": 15,
+   "player": "Travis Etienne",
+   "pos": "RB",
+   "proj": 2.1,
+   "actual": 3,
+   "err": -0.9
+  },
+  {
+   "week": 15,
+   "player": "Tre Tucker",
+   "pos": "WR",
+   "proj": 3.0,
+   "actual": 2,
+   "err": 1.0
+  },
+  {
+   "week": 15,
+   "player": "Trey McBride",
+   "pos": "TE",
+   "proj": 6.0,
+   "actual": 6,
+   "err": 0.0
+  },
+  {
+   "week": 15,
+   "player": "Treylon Burks",
+   "pos": "WR",
+   "proj": 1.6,
+   "actual": 3,
+   "err": -1.4
+  },
+  {
+   "week": 15,
+   "player": "Troy Franklin",
+   "pos": "WR",
+   "proj": 1.0,
+   "actual": 4,
+   "err": -3.0
+  },
+  {
+   "week": 15,
+   "player": "Tutu Atwell",
+   "pos": "WR",
+   "proj": 1.5,
+   "actual": 0,
+   "err": 1.5
+  },
+  {
+   "week": 15,
+   "player": "Ty Johnson",
+   "pos": "RB",
+   "proj": 2.7,
+   "actual": 2,
+   "err": 0.7
+  },
+  {
+   "week": 15,
+   "player": "Tyler Allgeier",
+   "pos": "RB",
+   "proj": 1.6,
+   "actual": 1,
+   "err": 0.6
+  },
+  {
+   "week": 15,
+   "player": "Tyler Higbee",
+   "pos": "TE",
+   "proj": 2.7,
+   "actual": 1,
+   "err": 1.7
+  },
+  {
+   "week": 15,
+   "player": "Tyler Warren",
+   "pos": "TE",
+   "proj": 4.1,
+   "actual": 8,
+   "err": -3.9
+  },
+  {
+   "week": 15,
+   "player": "Woody Marks",
+   "pos": "RB",
+   "proj": 2.3,
+   "actual": 3,
+   "err": -0.7
+  },
+  {
+   "week": 15,
+   "player": "Xavier Hutchinson",
+   "pos": "WR",
+   "proj": 2.8,
+   "actual": 4,
+   "err": -1.2
+  },
+  {
+   "week": 15,
+   "player": "Xavier Restrepo",
+   "pos": "WR",
+   "proj": 2.2,
+   "actual": 8,
+   "err": -5.8
+  },
+  {
+   "week": 15,
+   "player": "Zachariah Branch",
+   "pos": "WR",
+   "proj": 1.7,
+   "actual": 3,
+   "err": -1.3
+  },
+  {
+   "week": 15,
+   "player": "Zavion Thomas",
+   "pos": "WR",
+   "proj": 1.9,
+   "actual": 1,
+   "err": 0.9
+  },
+  {
+   "week": 15,
+   "player": "Zay Flowers",
+   "pos": "WR",
+   "proj": 5.0,
+   "actual": 6,
+   "err": -1.0
+  },
+  {
+   "week": 14,
+   "player": "AJ Barner",
+   "pos": "TE",
+   "proj": 2.9,
+   "actual": 1,
+   "err": 1.9
+  },
+  {
+   "week": 14,
+   "player": "Aaron Jones",
+   "pos": "RB",
+   "proj": 1.8,
+   "actual": 3,
+   "err": -1.2
+  },
+  {
+   "week": 14,
+   "player": "Adonai Mitchell",
+   "pos": "WR",
+   "proj": 2.9,
+   "actual": 1,
+   "err": 1.9
+  },
+  {
+   "week": 14,
+   "player": "Alvin Kamara",
+   "pos": "RB",
+   "proj": 2.3,
+   "actual": 1,
+   "err": 1.3
+  },
+  {
+   "week": 14,
+   "player": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "proj": 6.2,
+   "actual": 10,
+   "err": -3.8
+  },
+  {
+   "week": 14,
+   "player": "Ashton Dulin",
+   "pos": "WR",
+   "proj": 1.0,
+   "actual": 1,
+   "err": 0.0
+  },
+  {
+   "week": 14,
+   "player": "Ashton Jeanty",
+   "pos": "RB",
+   "proj": 4.3,
+   "actual": 4,
+   "err": 0.3
+  },
+  {
+   "week": 14,
+   "player": "Austin Ekeler",
+   "pos": "RB",
+   "proj": 1.9,
+   "actual": 1,
+   "err": 0.9
+  },
   {
    "week": 14,
    "player": "Bhayshul Tuten",
@@ -58,1596 +1611,44 @@
   },
   {
    "week": 14,
-   "player": "Brenton Strange",
-   "pos": "TE",
-   "proj": 2.8,
-   "actual": 0,
-   "err": 2.8
-  },
-  {
-   "week": 14,
-   "player": "Brian Thomas Jr.",
-   "pos": "WR",
-   "proj": 1.1,
-   "actual": 1,
-   "err": 0.1
-  },
-  {
-   "week": 14,
-   "player": "DK Metcalf",
-   "pos": "WR",
-   "proj": 3.3,
-   "actual": 3,
-   "err": 0.3
-  },
-  {
-   "week": 14,
-   "player": "Darnell Washington",
-   "pos": "TE",
-   "proj": 2.0,
-   "actual": 1,
-   "err": 1.0
-  },
-  {
-   "week": 14,
-   "player": "Germie Bernard",
-   "pos": "WR",
-   "proj": 2.9,
-   "actual": 3,
-   "err": -0.1
-  },
-  {
-   "week": 14,
-   "player": "Jakobi Meyers",
-   "pos": "WR",
-   "proj": 4.0,
-   "actual": 9,
-   "err": -5.0
-  },
-  {
-   "week": 14,
-   "player": "Jaylen Warren",
+   "player": "Bijan Robinson",
    "pos": "RB",
-   "proj": 2.5,
+   "proj": 3.0,
    "actual": 3,
-   "err": -0.5
+   "err": -0.0
   },
   {
    "week": 14,
-   "player": "Josh Cameron",
-   "pos": "WR",
-   "proj": 2.3,
-   "actual": 5,
-   "err": -2.7
-  },
-  {
-   "week": 14,
-   "player": "Michael Pittman",
-   "pos": "WR",
-   "proj": 2.1,
-   "actual": 1,
-   "err": 1.1
-  },
-  {
-   "week": 14,
-   "player": "Nate Boerkircher",
-   "pos": "TE",
-   "proj": 1.2,
-   "actual": 1,
-   "err": 0.2
-  },
-  {
-   "week": 14,
-   "player": "Pat Freiermuth",
-   "pos": "TE",
-   "proj": 2.8,
-   "actual": 4,
-   "err": -1.2
-  },
-  {
-   "week": 14,
-   "player": "Rico Dowdle",
+   "player": "Blake Corum",
    "pos": "RB",
-   "proj": 1.9,
-   "actual": 3,
-   "err": -1.1
-  },
-  {
-   "week": 14,
-   "player": "Roman Wilson",
-   "pos": "WR",
    "proj": 1.8,
    "actual": 1,
    "err": 0.8
   },
   {
-   "week": 13,
-   "player": "AJ Barner",
-   "pos": "TE",
-   "proj": 3.0,
-   "actual": 1,
-   "err": 2.0
-  },
-  {
-   "week": 13,
-   "player": "Brevyn Spann-Ford",
-   "pos": "TE",
-   "proj": 1.5,
-   "actual": 2,
-   "err": -0.5
-  },
-  {
-   "week": 13,
-   "player": "CeeDee Lamb",
+   "week": 14,
+   "player": "Bo Melton",
    "pos": "WR",
-   "proj": 6.0,
-   "actual": 5,
+   "proj": 1.0,
+   "actual": 0,
    "err": 1.0
   },
   {
-   "week": 13,
-   "player": "Cooper Kupp",
-   "pos": "WR",
-   "proj": 2.5,
-   "actual": 1,
-   "err": 1.5
-  },
-  {
-   "week": 13,
-   "player": "George Pickens",
-   "pos": "WR",
-   "proj": 6.3,
-   "actual": 3,
-   "err": 3.3
-  },
-  {
-   "week": 13,
-   "player": "Javonte Williams",
+   "week": 14,
+   "player": "Braelon Allen",
    "pos": "RB",
-   "proj": 2.2,
-   "actual": 3,
-   "err": -0.8
-  },
-  {
-   "week": 13,
-   "player": "Jaxon Smith-Njigba",
-   "pos": "WR",
-   "proj": 6.2,
-   "actual": 2,
-   "err": 4.2
-  },
-  {
-   "week": 13,
-   "player": "Rashid Shaheed",
-   "pos": "WR",
-   "proj": 1.5,
-   "actual": 2,
-   "err": -0.5
-  },
-  {
-   "week": 13,
-   "player": "Ryan Flournoy",
-   "pos": "WR",
-   "proj": 2.1,
-   "actual": 4,
-   "err": -1.9
-  },
-  {
-   "week": 12,
-   "player": "Bucky Irving",
-   "pos": "RB",
-   "proj": 2.5,
-   "actual": 2,
-   "err": 0.5
-  },
-  {
-   "week": 12,
-   "player": "Cade Otton",
-   "pos": "TE",
-   "proj": 3.2,
-   "actual": 5,
-   "err": -1.8
-  },
-  {
-   "week": 12,
-   "player": "Chris Godwin Jr.",
-   "pos": "WR",
-   "proj": 3.2,
-   "actual": 5,
-   "err": -1.8
-  },
-  {
-   "week": 12,
-   "player": "Chuba Hubbard",
-   "pos": "RB",
-   "proj": 2.5,
-   "actual": 4,
-   "err": -1.5
-  },
-  {
-   "week": 12,
-   "player": "Darren Waller",
-   "pos": "TE",
-   "proj": 3.1,
-   "actual": 1,
-   "err": 2.1
-  },
-  {
-   "week": 12,
-   "player": "Emeka Egbuka",
-   "pos": "WR",
-   "proj": 3.3,
-   "actual": 7,
-   "err": -3.7
-  },
-  {
-   "week": 12,
-   "player": "Jalen Coker",
-   "pos": "WR",
-   "proj": 3.2,
-   "actual": 6,
-   "err": -2.8
-  },
-  {
-   "week": 12,
-   "player": "John Metchie III",
-   "pos": "WR",
    "proj": 1.4,
    "actual": 1,
    "err": 0.4
   },
   {
-   "week": 12,
-   "player": "Kenny Gainwell",
+   "week": 14,
+   "player": "Breece Hall",
    "pos": "RB",
-   "proj": 2.3,
-   "actual": 4,
-   "err": -1.7
-  },
-  {
-   "week": 12,
-   "player": "Mitchell Evans",
-   "pos": "TE",
-   "proj": 1.9,
-   "actual": 3,
-   "err": -1.1
-  },
-  {
-   "week": 12,
-   "player": "Ted Hurst III",
-   "pos": "WR",
-   "proj": 1.9,
-   "actual": 3,
-   "err": -1.1
-  },
-  {
-   "week": 12,
-   "player": "Tetairoa McMillan",
-   "pos": "WR",
-   "proj": 4.2,
-   "actual": 6,
-   "err": -1.8
-  },
-  {
-   "week": 12,
-   "player": "Tez Johnson",
-   "pos": "WR",
-   "proj": 1.5,
-   "actual": 1,
-   "err": 0.5
-  },
-  {
-   "week": 12,
-   "player": "Tommy Tremble",
-   "pos": "TE",
-   "proj": 2.9,
-   "actual": 1,
-   "err": 1.9
-  },
-  {
-   "week": 11,
-   "player": "Antonio Williams",
-   "pos": "WR",
-   "proj": 2.8,
-   "actual": 9,
-   "err": -6.2
-  },
-  {
-   "week": 11,
-   "player": "Chase Brown",
-   "pos": "RB",
-   "proj": 4.5,
-   "actual": 5,
-   "err": -0.5
-  },
-  {
-   "week": 11,
-   "player": "Chig Okonkwo",
-   "pos": "TE",
-   "proj": 3.5,
-   "actual": 4,
-   "err": -0.5
-  },
-  {
-   "week": 11,
-   "player": "Dohnte Meyers",
-   "pos": "WR",
-   "proj": 1.8,
-   "actual": 1,
-   "err": 0.8
-  },
-  {
-   "week": 11,
-   "player": "Ja'Marr Chase",
-   "pos": "WR",
-   "proj": 6.0,
-   "actual": 5,
-   "err": 1.0
-  },
-  {
-   "week": 11,
-   "player": "Mike Gesicki",
-   "pos": "TE",
-   "proj": 2.2,
-   "actual": 5,
-   "err": -2.8
-  },
-  {
-   "week": 11,
-   "player": "Rachaad White",
-   "pos": "RB",
-   "proj": 1.8,
-   "actual": 0,
-   "err": 1.8
-  },
-  {
-   "week": 11,
-   "player": "Samaje Perine",
-   "pos": "RB",
-   "proj": 1.0,
-   "actual": 4,
-   "err": -3.0
-  },
-  {
-   "week": 11,
-   "player": "Stefon Diggs",
-   "pos": "WR",
-   "proj": 4.0,
-   "actual": 4,
-   "err": 0.0
-  },
-  {
-   "week": 11,
-   "player": "Tee Higgins",
-   "pos": "WR",
-   "proj": 4.7,
-   "actual": 2,
-   "err": 2.7
-  },
-  {
-   "week": 11,
-   "player": "Treylon Burks",
-   "pos": "WR",
    "proj": 2.1,
-   "actual": 2,
-   "err": 0.1
-  },
-  {
-   "week": 10,
-   "player": "Charlie Kolar",
-   "pos": "TE",
-   "proj": 2.9,
-   "actual": 2,
-   "err": 0.9
-  },
-  {
-   "week": 10,
-   "player": "Justice Hill",
-   "pos": "RB",
-   "proj": 2.5,
-   "actual": 5,
-   "err": -2.5
-  },
-  {
-   "week": 10,
-   "player": "Keaton Mitchell",
-   "pos": "RB",
-   "proj": 2.0,
-   "actual": 0,
-   "err": 2.0
-  },
-  {
-   "week": 10,
-   "player": "Kimani Vidal",
-   "pos": "RB",
-   "proj": 1.6,
-   "actual": 2,
-   "err": -0.4
-  },
-  {
-   "week": 10,
-   "player": "Mark Andrews",
-   "pos": "TE",
-   "proj": 3.9,
-   "actual": 8,
-   "err": -4.2
-  },
-  {
-   "week": 10,
-   "player": "Oronde Gadsden II",
-   "pos": "TE",
-   "proj": 2.8,
-   "actual": 1,
-   "err": 1.8
-  },
-  {
-   "week": 10,
-   "player": "Quentin Johnston",
-   "pos": "WR",
-   "proj": 2.4,
-   "actual": 1,
-   "err": 1.4
-  },
-  {
-   "week": 10,
-   "player": "Rashod Bateman",
-   "pos": "WR",
-   "proj": 1.9,
    "actual": 3,
-   "err": -1.1
-  },
-  {
-   "week": 10,
-   "player": "Tre Harris",
-   "pos": "WR",
-   "proj": 3.3,
-   "actual": 5,
-   "err": -1.7
-  },
-  {
-   "week": 10,
-   "player": "Zay Flowers",
-   "pos": "WR",
-   "proj": 4.6,
-   "actual": 6,
-   "err": -1.4
-  },
-  {
-   "week": 9,
-   "player": "Aaron Jones",
-   "pos": "RB",
-   "proj": 1.8,
-   "actual": 1,
-   "err": 0.8
-  },
-  {
-   "week": 9,
-   "player": "DJ Moore",
-   "pos": "WR",
-   "proj": 3.2,
-   "actual": 3,
-   "err": 0.2
-  },
-  {
-   "week": 9,
-   "player": "Dalton Kincaid",
-   "pos": "TE",
-   "proj": 3.1,
-   "actual": 3,
-   "err": 0.1
-  },
-  {
-   "week": 9,
-   "player": "James Cook",
-   "pos": "RB",
-   "proj": 1.2,
-   "actual": 0,
-   "err": 1.2
-  },
-  {
-   "week": 9,
-   "player": "Jordan Addison",
-   "pos": "WR",
-   "proj": 3.2,
-   "actual": 2,
-   "err": 1.2
-  },
-  {
-   "week": 9,
-   "player": "Justin Jefferson",
-   "pos": "WR",
-   "proj": 4.5,
-   "actual": 3,
-   "err": 1.5
-  },
-  {
-   "week": 9,
-   "player": "Keon Coleman",
-   "pos": "WR",
-   "proj": 2.2,
-   "actual": 3,
-   "err": -0.8
-  },
-  {
-   "week": 9,
-   "player": "Khalil Shakir",
-   "pos": "WR",
-   "proj": 3.1,
-   "actual": 4,
    "err": -0.9
-  },
-  {
-   "week": 9,
-   "player": "T.J. Hockenson",
-   "pos": "TE",
-   "proj": 4.6,
-   "actual": 4,
-   "err": 0.6
-  },
-  {
-   "week": 9,
-   "player": "Ty Johnson",
-   "pos": "RB",
-   "proj": 1.9,
-   "actual": 2,
-   "err": -0.1
-  },
-  {
-   "week": 8,
-   "player": "AJ Barner",
-   "pos": "TE",
-   "proj": 2.6,
-   "actual": 2,
-   "err": 0.6
-  },
-  {
-   "week": 8,
-   "player": "Colston Loveland",
-   "pos": "TE",
-   "proj": 3.3,
-   "actual": 7,
-   "err": -3.7
-  },
-  {
-   "week": 8,
-   "player": "Cooper Kupp",
-   "pos": "WR",
-   "proj": 2.2,
-   "actual": 1,
-   "err": 1.2
-  },
-  {
-   "week": 8,
-   "player": "D'Andre Swift",
-   "pos": "RB",
-   "proj": 2.6,
-   "actual": 2,
-   "err": 0.6
-  },
-  {
-   "week": 8,
-   "player": "Jaxon Smith-Njigba",
-   "pos": "WR",
-   "proj": 7.2,
-   "actual": 6,
-   "err": 1.2
-  },
-  {
-   "week": 8,
-   "player": "Kalif Raymond",
-   "pos": "WR",
-   "proj": 2.4,
-   "actual": 2,
-   "err": 0.4
-  },
-  {
-   "week": 8,
-   "player": "Luther Burden III",
-   "pos": "WR",
-   "proj": 4.0,
-   "actual": 7,
-   "err": -3.0
-  },
-  {
-   "week": 8,
-   "player": "Rome Odunze",
-   "pos": "WR",
-   "proj": 3.0,
-   "actual": 4,
-   "err": -1.0
-  },
-  {
-   "week": 7,
-   "player": "AJ Barner",
-   "pos": "TE",
-   "proj": 2.9,
-   "actual": 4,
-   "err": -1.1
-  },
-  {
-   "week": 7,
-   "player": "Aaron Jones",
-   "pos": "RB",
-   "proj": 1.9,
-   "actual": 1,
-   "err": 0.9
-  },
-  {
-   "week": 7,
-   "player": "Alvin Kamara",
-   "pos": "RB",
-   "proj": 2.6,
-   "actual": 7,
-   "err": -4.4
-  },
-  {
-   "week": 7,
-   "player": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "proj": 5.2,
-   "actual": 9,
-   "err": -3.8
-  },
-  {
-   "week": 7,
-   "player": "Ashton Jeanty",
-   "pos": "RB",
-   "proj": 3.3,
-   "actual": 8,
-   "err": -4.7
-  },
-  {
-   "week": 7,
-   "player": "Bijan Robinson",
-   "pos": "RB",
-   "proj": 3.8,
-   "actual": 5,
-   "err": -1.2
-  },
-  {
-   "week": 7,
-   "player": "Bryce Lance",
-   "pos": "WR",
-   "proj": 1.0,
-   "actual": 2,
-   "err": -1.0
-  },
-  {
-   "week": 7,
-   "player": "Bucky Irving",
-   "pos": "RB",
-   "proj": 2.3,
-   "actual": 1,
-   "err": 1.3
-  },
-  {
-   "week": 7,
-   "player": "Cade Otton",
-   "pos": "TE",
-   "proj": 2.9,
-   "actual": 0,
-   "err": 2.9
-  },
-  {
-   "week": 7,
-   "player": "Carnell Tate",
-   "pos": "WR",
-   "proj": 4.3,
-   "actual": 5,
-   "err": -0.7
-  },
-  {
-   "week": 7,
-   "player": "CeeDee Lamb",
-   "pos": "WR",
-   "proj": 5.7,
-   "actual": 5,
-   "err": 0.7
-  },
-  {
-   "week": 7,
-   "player": "Chase Brown",
-   "pos": "RB",
-   "proj": 4.0,
-   "actual": 4,
-   "err": -0.0
-  },
-  {
-   "week": 7,
-   "player": "Chris Bell",
-   "pos": "WR",
-   "proj": 0.6,
-   "actual": 3,
-   "err": -2.4
-  },
-  {
-   "week": 7,
-   "player": "Chris Godwin Jr.",
-   "pos": "WR",
-   "proj": 3.8,
-   "actual": 4,
-   "err": -0.2
-  },
-  {
-   "week": 7,
-   "player": "Chris Olave",
-   "pos": "WR",
-   "proj": 5.2,
-   "actual": 6,
-   "err": -0.8
-  },
-  {
-   "week": 7,
-   "player": "Christian McCaffrey",
-   "pos": "RB",
-   "proj": 4.5,
-   "actual": 6,
-   "err": -1.5
-  },
-  {
-   "week": 7,
-   "player": "Christian Watson",
-   "pos": "WR",
-   "proj": 4.0,
-   "actual": 5,
-   "err": -1.0
-  },
-  {
-   "week": 7,
-   "player": "Cody White",
-   "pos": "WR",
-   "proj": 1.3,
-   "actual": 1,
-   "err": 0.3
-  },
-  {
-   "week": 7,
-   "player": "Colston Loveland",
-   "pos": "TE",
-   "proj": 3.0,
-   "actual": 7,
-   "err": -4.0
-  },
-  {
-   "week": 7,
-   "player": "Cooper Kupp",
-   "pos": "WR",
-   "proj": 2.8,
-   "actual": 2,
-   "err": 0.8
-  },
-  {
-   "week": 7,
-   "player": "Courtland Sutton",
-   "pos": "WR",
-   "proj": 2.5,
-   "actual": 3,
-   "err": -0.5
-  },
-  {
-   "week": 7,
-   "player": "D'Andre Swift",
-   "pos": "RB",
-   "proj": 2.6,
-   "actual": 4,
-   "err": -1.4
-  },
-  {
-   "week": 7,
-   "player": "DK Metcalf",
-   "pos": "WR",
-   "proj": 4.4,
-   "actual": 2,
-   "err": 2.4
-  },
-  {
-   "week": 7,
-   "player": "Dalton Schultz",
-   "pos": "TE",
-   "proj": 4.4,
-   "actual": 5,
-   "err": -0.6
-  },
-  {
-   "week": 7,
-   "player": "Darius Cooper",
-   "pos": "WR",
-   "proj": 1.7,
-   "actual": 1,
-   "err": 0.7
-  },
-  {
-   "week": 7,
-   "player": "Darnell Mooney",
-   "pos": "WR",
-   "proj": 1.6,
-   "actual": 1,
-   "err": 0.6
-  },
-  {
-   "week": 7,
-   "player": "Darnell Washington",
-   "pos": "TE",
-   "proj": 2.9,
-   "actual": 1,
-   "err": 1.9
-  },
-  {
-   "week": 7,
-   "player": "Darren Waller",
-   "pos": "TE",
-   "proj": 3.2,
-   "actual": 1,
-   "err": 2.2
-  },
-  {
-   "week": 7,
-   "player": "DeMario Douglas",
-   "pos": "WR",
-   "proj": 2.6,
-   "actual": 3,
-   "err": -0.4
-  },
-  {
-   "week": 7,
-   "player": "Denzel Boston",
-   "pos": "WR",
-   "proj": 3.2,
-   "actual": 3,
-   "err": 0.2
-  },
-  {
-   "week": 7,
-   "player": "Devaughn Vele",
-   "pos": "WR",
-   "proj": 3.9,
-   "actual": 5,
-   "err": -1.1
-  },
-  {
-   "week": 7,
-   "player": "Dohnte Meyers",
-   "pos": "WR",
-   "proj": 2.9,
-   "actual": 0,
-   "err": 2.9
-  },
-  {
-   "week": 7,
-   "player": "Drake London",
-   "pos": "WR",
-   "proj": 4.9,
-   "actual": 7,
-   "err": -2.1
-  },
-  {
-   "week": 7,
-   "player": "Evan Engram",
-   "pos": "TE",
-   "proj": 2.2,
-   "actual": 1,
-   "err": 1.2
-  },
-  {
-   "week": 7,
-   "player": "Garrett Wilson",
-   "pos": "WR",
-   "proj": 5.1,
-   "actual": 2,
-   "err": 3.1
-  },
-  {
-   "week": 7,
-   "player": "George Kittle",
-   "pos": "TE",
-   "proj": 4.3,
-   "actual": 8,
-   "err": -3.7
-  },
-  {
-   "week": 7,
-   "player": "George Pickens",
-   "pos": "WR",
-   "proj": 4.8,
-   "actual": 4,
-   "err": 0.8
-  },
-  {
-   "week": 7,
-   "player": "Germie Bernard",
-   "pos": "WR",
-   "proj": 4.4,
-   "actual": 3,
-   "err": 1.4
-  },
-  {
-   "week": 7,
-   "player": "Harold Fannin Jr.",
-   "pos": "TE",
-   "proj": 3.3,
-   "actual": 6,
-   "err": -2.7
-  },
-  {
-   "week": 7,
-   "player": "Hunter Henry",
-   "pos": "TE",
-   "proj": 2.7,
-   "actual": 7,
-   "err": -4.3
-  },
-  {
-   "week": 7,
-   "player": "Isaac TeSlaa",
-   "pos": "WR",
-   "proj": 2.3,
-   "actual": 1,
-   "err": 1.3
-  },
-  {
-   "week": 7,
-   "player": "Isaiah Likely",
-   "pos": "TE",
-   "proj": 5.7,
-   "actual": 2,
-   "err": 3.7
-  },
-  {
-   "week": 7,
-   "player": "Ja'Marr Chase",
-   "pos": "WR",
-   "proj": 4.8,
-   "actual": 5,
-   "err": -0.2
-  },
-  {
-   "week": 7,
-   "player": "Jahan Dotson",
-   "pos": "WR",
-   "proj": 2.0,
-   "actual": 1,
-   "err": 1.0
-  },
-  {
-   "week": 7,
-   "player": "Jahmyr Gibbs",
-   "pos": "RB",
-   "proj": 4.7,
-   "actual": 5,
-   "err": -0.3
-  },
-  {
-   "week": 7,
-   "player": "Jake Ferguson",
-   "pos": "TE",
-   "proj": 2.5,
-   "actual": 0,
-   "err": 2.5
-  },
-  {
-   "week": 7,
-   "player": "Jameson Williams",
-   "pos": "WR",
-   "proj": 2.9,
-   "actual": 5,
-   "err": -2.1
-  },
-  {
-   "week": 7,
-   "player": "Javonte Williams",
-   "pos": "RB",
-   "proj": 2.2,
-   "actual": 0,
-   "err": 2.2
-  },
-  {
-   "week": 7,
-   "player": "Jaxon Smith-Njigba",
-   "pos": "WR",
-   "proj": 6.1,
-   "actual": 9,
-   "err": -2.9
-  },
-  {
-   "week": 7,
-   "player": "Jaylen Waddle",
-   "pos": "WR",
-   "proj": 3.3,
-   "actual": 4,
-   "err": -0.7
-  },
-  {
-   "week": 7,
-   "player": "Jaylen Warren",
-   "pos": "RB",
-   "proj": 2.9,
-   "actual": 3,
-   "err": -0.1
-  },
-  {
-   "week": 7,
-   "player": "Jaylin Noel",
-   "pos": "WR",
-   "proj": 2.6,
-   "actual": 2,
-   "err": 0.6
-  },
-  {
-   "week": 7,
-   "player": "Jerry Jeudy",
-   "pos": "WR",
-   "proj": 2.5,
-   "actual": 4,
-   "err": -1.5
-  },
-  {
-   "week": 7,
-   "player": "Jonathan Taylor",
-   "pos": "RB",
-   "proj": 2.0,
-   "actual": 2,
-   "err": 0.0
-  },
-  {
-   "week": 7,
-   "player": "Josh Downs",
-   "pos": "WR",
-   "proj": 3.3,
-   "actual": 2,
-   "err": 1.3
-  },
-  {
-   "week": 7,
-   "player": "Juwan Johnson",
-   "pos": "TE",
-   "proj": 3.2,
-   "actual": 1,
-   "err": 2.2
-  },
-  {
-   "week": 7,
-   "player": "KC Concepcion",
-   "pos": "WR",
-   "proj": 3.1,
-   "actual": 8,
-   "err": -4.9
-  },
-  {
-   "week": 7,
-   "player": "Kalif Raymond",
-   "pos": "WR",
-   "proj": 4.2,
-   "actual": 0,
-   "err": 4.2
-  },
-  {
-   "week": 7,
-   "player": "Kayshon Boutte",
-   "pos": "WR",
-   "proj": 2.3,
-   "actual": 1,
-   "err": 1.3
-  },
-  {
-   "week": 7,
-   "player": "Keenan Allen",
-   "pos": "WR",
-   "proj": 3.9,
-   "actual": 3,
-   "err": 0.9
-  },
-  {
-   "week": 7,
-   "player": "Kendrick Bourne",
-   "pos": "WR",
-   "proj": 4.4,
-   "actual": 3,
-   "err": 1.4
-  },
-  {
-   "week": 7,
-   "player": "Kenneth Walker III",
-   "pos": "RB",
-   "proj": 2.0,
-   "actual": 4,
-   "err": -2.0
-  },
-  {
-   "week": 7,
-   "player": "Kenny Gainwell",
-   "pos": "RB",
-   "proj": 1.9,
-   "actual": 0,
-   "err": 1.9
-  },
-  {
-   "week": 7,
-   "player": "Kenyon Sadiq",
-   "pos": "TE",
-   "proj": 2.9,
-   "actual": 1,
-   "err": 1.9
-  },
-  {
-   "week": 7,
-   "player": "Konata Mumpfield",
-   "pos": "WR",
-   "proj": 1.7,
-   "actual": 1,
-   "err": 0.7
-  },
-  {
-   "week": 7,
-   "player": "Kyle Pitts",
-   "pos": "TE",
-   "proj": 3.1,
-   "actual": 5,
-   "err": -1.9
-  },
-  {
-   "week": 7,
-   "player": "Kyren Williams",
-   "pos": "RB",
-   "proj": 4.0,
-   "actual": 2,
-   "err": 2.0
-  },
-  {
-   "week": 7,
-   "player": "Laquon Treadwell",
-   "pos": "WR",
-   "proj": 2.5,
-   "actual": 2,
-   "err": 0.5
-  },
-  {
-   "week": 7,
-   "player": "Luther Burden III",
-   "pos": "WR",
-   "proj": 4.4,
-   "actual": 4,
-   "err": 0.4
-  },
-  {
-   "week": 7,
-   "player": "Makai Lemon",
-   "pos": "WR",
-   "proj": 3.0,
-   "actual": 7,
-   "err": -4.0
-  },
-  {
-   "week": 7,
-   "player": "Malachi Fields",
-   "pos": "WR",
-   "proj": 2.1,
-   "actual": 4,
-   "err": -1.9
-  },
-  {
-   "week": 7,
-   "player": "Malik Nabers",
-   "pos": "WR",
-   "proj": 5.4,
-   "actual": 7,
-   "err": -1.6
-  },
-  {
-   "week": 7,
-   "player": "Malik Washington",
-   "pos": "WR",
-   "proj": 4.6,
-   "actual": 3,
-   "err": 1.6
-  },
-  {
-   "week": 7,
-   "player": "Mark Andrews",
-   "pos": "TE",
-   "proj": 3.3,
-   "actual": 3,
-   "err": 0.3
-  },
-  {
-   "week": 7,
-   "player": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "proj": 1.6,
-   "actual": 1,
-   "err": 0.6
-  },
-  {
-   "week": 7,
-   "player": "Matthew Golden",
-   "pos": "WR",
-   "proj": 4.3,
-   "actual": 6,
-   "err": -1.7
-  },
-  {
-   "week": 7,
-   "player": "Michael Mayer",
-   "pos": "TE",
-   "proj": 4.2,
-   "actual": 3,
-   "err": 1.2
-  },
-  {
-   "week": 7,
-   "player": "Michael Wilson",
-   "pos": "WR",
-   "proj": 4.8,
-   "actual": 4,
-   "err": 0.8
-  },
-  {
-   "week": 7,
-   "player": "Pat Freiermuth",
-   "pos": "TE",
-   "proj": 3.0,
-   "actual": 2,
-   "err": 1.0
-  },
-  {
-   "week": 7,
-   "player": "Quinshon Judkins",
-   "pos": "RB",
-   "proj": 2.8,
-   "actual": 1,
-   "err": 1.8
-  },
-  {
-   "week": 7,
-   "player": "RJ Harvey",
-   "pos": "RB",
-   "proj": 4.0,
-   "actual": 2,
-   "err": 2.0
-  },
-  {
-   "week": 7,
-   "player": "Rashid Shaheed",
-   "pos": "WR",
-   "proj": 2.1,
-   "actual": 2,
-   "err": 0.1
-  },
-  {
-   "week": 7,
-   "player": "Rashod Bateman",
-   "pos": "WR",
-   "proj": 1.9,
-   "actual": 2,
-   "err": -0.1
-  },
-  {
-   "week": 7,
-   "player": "Rhamondre Stevenson",
-   "pos": "RB",
-   "proj": 1.6,
-   "actual": 5,
-   "err": -3.4
-  },
-  {
-   "week": 7,
-   "player": "Rome Odunze",
-   "pos": "WR",
-   "proj": 3.2,
-   "actual": 4,
-   "err": -0.8
-  },
-  {
-   "week": 7,
-   "player": "Ryan Flournoy",
-   "pos": "WR",
-   "proj": 3.2,
-   "actual": 4,
-   "err": -0.8
-  },
-  {
-   "week": 7,
-   "player": "Sam LaPorta",
-   "pos": "TE",
-   "proj": 4.8,
-   "actual": 1,
-   "err": 3.8
-  },
-  {
-   "week": 7,
-   "player": "T.J. Hockenson",
-   "pos": "TE",
-   "proj": 4.2,
-   "actual": 4,
-   "err": 0.2
-  },
-  {
-   "week": 7,
-   "player": "Ted Hurst III",
-   "pos": "WR",
-   "proj": 2.0,
-   "actual": 0,
-   "err": 2.0
-  },
-  {
-   "week": 7,
-   "player": "Tee Higgins",
-   "pos": "WR",
-   "proj": 4.7,
-   "actual": 6,
-   "err": -1.3
-  },
-  {
-   "week": 7,
-   "player": "Tetairoa McMillan",
-   "pos": "WR",
-   "proj": 5.4,
-   "actual": 4,
-   "err": 1.4
-  },
-  {
-   "week": 7,
-   "player": "Tommy Tremble",
-   "pos": "TE",
-   "proj": 2.8,
-   "actual": 1,
-   "err": 1.8
-  },
-  {
-   "week": 7,
-   "player": "Travis Kelce",
-   "pos": "TE",
-   "proj": 3.3,
-   "actual": 4,
-   "err": -0.7
-  },
-  {
-   "week": 7,
-   "player": "Tre Tucker",
-   "pos": "WR",
-   "proj": 2.8,
-   "actual": 5,
-   "err": -2.2
-  },
-  {
-   "week": 7,
-   "player": "Trey McBride",
-   "pos": "TE",
-   "proj": 6.8,
-   "actual": 10,
-   "err": -3.2
-  },
-  {
-   "week": 7,
-   "player": "Tucker Kraft",
-   "pos": "TE",
-   "proj": 3.5,
-   "actual": 4,
-   "err": -0.5
-  },
-  {
-   "week": 7,
-   "player": "Tyler Higbee",
-   "pos": "TE",
-   "proj": 4.2,
-   "actual": 2,
-   "err": 2.2
-  },
-  {
-   "week": 7,
-   "player": "Wan'Dale Robinson",
-   "pos": "WR",
-   "proj": 3.4,
-   "actual": 4,
-   "err": -0.6
-  },
-  {
-   "week": 7,
-   "player": "Woody Marks",
-   "pos": "RB",
-   "proj": 1.7,
-   "actual": 1,
-   "err": 0.7
-  },
-  {
-   "week": 7,
-   "player": "Xavier Hutchinson",
-   "pos": "WR",
-   "proj": 2.8,
-   "actual": 3,
-   "err": -0.2
-  },
-  {
-   "week": 7,
-   "player": "Xavier Worthy",
-   "pos": "WR",
-   "proj": 3.2,
-   "actual": 3,
-   "err": 0.2
-  },
-  {
-   "week": 7,
-   "player": "Zay Flowers",
-   "pos": "WR",
-   "proj": 6.7,
-   "actual": 8,
-   "err": -1.3
-  },
-  {
-   "week": 6,
-   "player": "AJ Barner",
-   "pos": "TE",
-   "proj": 2.5,
-   "actual": 3,
-   "err": -0.5
-  },
-  {
-   "week": 6,
-   "player": "Antonio Williams",
-   "pos": "WR",
-   "proj": 2.8,
-   "actual": 3,
-   "err": -0.2
-  },
-  {
-   "week": 6,
-   "player": "Ashton Jeanty",
-   "pos": "RB",
-   "proj": 4.4,
-   "actual": 4,
-   "err": 0.4
-  },
-  {
-   "week": 6,
-   "player": "Bijan Robinson",
-   "pos": "RB",
-   "proj": 3.6,
-   "actual": 2,
-   "err": 1.6
-  },
-  {
-   "week": 6,
-   "player": "Brenton Strange",
-   "pos": "TE",
-   "proj": 3.8,
-   "actual": 5,
-   "err": -1.2
-  },
-  {
-   "week": 6,
-   "player": "Brian Thomas Jr.",
-   "pos": "WR",
-   "proj": 1.6,
-   "actual": 0,
-   "err": 1.6
-  },
-  {
-   "week": 6,
-   "player": "Bryce Lance",
-   "pos": "WR",
-   "proj": 1.0,
-   "actual": 2,
-   "err": -1.0
-  },
-  {
-   "week": 6,
-   "player": "Bucky Irving",
-   "pos": "RB",
-   "proj": 2.1,
-   "actual": 2,
-   "err": 0.1
-  },
-  {
-   "week": 6,
-   "player": "Cade Otton",
-   "pos": "TE",
-   "proj": 3.2,
-   "actual": 1,
-   "err": 2.2
-  },
-  {
-   "week": 6,
-   "player": "Carnell Tate",
-   "pos": "WR",
-   "proj": 4.2,
-   "actual": 6,
-   "err": -1.8
-  },
-  {
-   "week": 6,
-   "player": "CeeDee Lamb",
-   "pos": "WR",
-   "proj": 7.2,
-   "actual": 9,
-   "err": -1.8
-  },
-  {
-   "week": 6,
-   "player": "Chris Godwin Jr.",
-   "pos": "WR",
-   "proj": 2.7,
-   "actual": 4,
-   "err": -1.3
-  },
-  {
-   "week": 6,
-   "player": "Chris Olave",
-   "pos": "WR",
-   "proj": 6.9,
-   "actual": 4,
-   "err": 2.9
-  },
-  {
-   "week": 6,
-   "player": "Christian McCaffrey",
-   "pos": "RB",
-   "proj": 3.3,
-   "actual": 9,
-   "err": -5.7
-  },
-  {
-   "week": 6,
-   "player": "Christian Watson",
-   "pos": "WR",
-   "proj": 3.8,
-   "actual": 3,
-   "err": 0.8
-  },
-  {
-   "week": 6,
-   "player": "Colston Loveland",
-   "pos": "TE",
-   "proj": 3.1,
-   "actual": 6,
-   "err": -2.9
-  },
-  {
-   "week": 6,
-   "player": "Cooper Kupp",
-   "pos": "WR",
-   "proj": 1.7,
-   "actual": 5,
-   "err": -3.3
-  },
-  {
-   "week": 6,
-   "player": "Courtland Sutton",
-   "pos": "WR",
-   "proj": 2.4,
-   "actual": 2,
-   "err": 0.4
-  },
-  {
-   "week": 6,
-   "player": "D'Andre Swift",
-   "pos": "RB",
-   "proj": 2.5,
-   "actual": 4,
-   "err": -1.5
-  },
-  {
-   "week": 6,
-   "player": "DK Metcalf",
-   "pos": "WR",
-   "proj": 3.1,
-   "actual": 11,
-   "err": -7.9
-  },
-  {
-   "week": 6,
-   "player": "Dalton Kincaid",
-   "pos": "TE",
-   "proj": 3.0,
-   "actual": 7,
-   "err": -4.0
-  },
-  {
-   "week": 6,
-   "player": "Dalton Schultz",
-   "pos": "TE",
-   "proj": 4.7,
-   "actual": 4,
-   "err": 0.7
   }
  ],
- "generated_at": "2026-12-21T16:13:57+00:00"
+ "generated_at": "2026-12-21T19:36:16+00:00"
 }
