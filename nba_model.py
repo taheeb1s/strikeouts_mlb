@@ -360,6 +360,39 @@ def backtest(d, train, test, prev_map):
 OUT_WORDS = ("out", "doubtful", "suspend", "inactive", "not with team")
 
 
+def injuries_direct():
+    """ESPN's public injuries endpoint, read without the wrapper.
+
+    {athlete_id: status}. Returns {} on any trouble - this is the
+    fallback, so it must never be the thing that breaks the run.
+    """
+    url = ("https://site.api.espn.com/apis/site/v2/sports/"
+           "basketball/nba/injuries")
+    try:
+        import urllib.request
+        req = urllib.request.Request(
+            url, headers={"User-Agent": "strikeouts-mlb/1.0"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            doc = json.loads(r.read().decode("utf-8"))
+    except Exception:
+        return {}
+
+    out = {}
+    for team in doc.get("injuries", []):
+        for item in team.get("injuries", []):
+            ath = item.get("athlete") or {}
+            pid = ath.get("id")
+            status = (item.get("status")
+                      or (item.get("type") or {}).get("description") or "")
+            if pid is None:
+                continue
+            try:
+                out[int(pid)] = str(status)
+            except (TypeError, ValueError):
+                continue
+    return out
+
+
 def injury_status():
     """Who's ruled out tonight, from ESPN.
 
@@ -368,14 +401,23 @@ def injury_status():
     better than no projection at all. Whatever happens gets logged so a
     silent failure can't masquerade as "nobody is hurt".
     """
+    raw, why = None, ""
     try:
         raw = frame(nba.espn_nba_injuries())
     except Exception as e:
-        print(f"  injuries: unavailable ({type(e).__name__}) - "
-              f"projecting everyone")
-        return {}, False
+        why = f"{type(e).__name__}"
     if raw is None or not len(raw):
-        print("  injuries: endpoint returned nothing - projecting everyone")
+        # Fall back to ESPN's own endpoint. The wrapper has broken before
+        # and the knowledge of who is out is worth more than the tidy
+        # call - without it the model projects players who are not going
+        # to be on the floor, which is the single largest thing it knows.
+        out = injuries_direct()
+        if out:
+            print(f"  injuries: wrapper failed ({why or 'empty'}), "
+                  f"read ESPN directly - {len(out)} listed")
+            return out, True
+        print(f"  injuries: UNAVAILABLE ({why or 'empty'}) and the direct "
+              f"read failed too - projecting everyone as fit")
         return {}, False
 
     cols = {c.lower(): c for c in raw.columns}
@@ -571,6 +613,16 @@ def main():
             "games": sorted({f"{r.team} {'vs' if r.home else 'at'} {r.opponent}"
                              for _, r in P.iterrows() if r.home}),
             "injuries_applied": bool(inj_ok),
+            # Say it on the page, not only in a build log nobody reads.
+            # This ran false for weeks while the projections looked
+            # perfectly normal, including players who were ruled out.
+            "warning": (None if inj_ok else
+                        "The injury feed could not be read, so these "
+                        "projections assume everyone is available - "
+                        "including players who are ruled out. Knowing "
+                        "who is sitting is the single biggest thing "
+                        "this model uses. Treat tonight's numbers as "
+                        "unreliable until it comes back."),
             "residuals": resid,
             "trusted_band": [0.25, 0.75],
             "honesty": {
