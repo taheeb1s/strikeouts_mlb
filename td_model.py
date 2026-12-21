@@ -200,6 +200,65 @@ def backtest(d, train, test):
     return te
 
 
+def truncated(path, games, per_team=3):
+    """Is this week's archive missing, or too small to be a real week?
+
+    A full week holds roughly `per_team` qualifying players for each of
+    the ~32 teams on the slate. The damaged archives hold the handful
+    whose game had not kicked off when the last daily run went out. Any
+    archive under a third of what the slate implies is treated as
+    damaged and rebuilt. Returns False only when the file looks whole.
+    """
+    try:
+        have = len(json.load(open(path)).get("players", []))
+    except Exception:
+        return True
+    teams = set(games.home_team) | set(games.away_team)
+    return have < max(8, len(teams) * per_team // 3)
+
+
+def archive_merge(path, out, id_key="player_id"):
+    """Write a week's archive without ever losing what is already in it.
+
+    The daily run rebuilds the week and writes it here. If that write
+    simply replaced the file, a run made after some of the week's games
+    had kicked off would shrink the archive - and that is exactly what
+    was happening: the slate was built from games still to come, so by
+    Sunday night it held two or three teams, and that is what got
+    written over a full week's projections.
+
+    Keep the first projection recorded for each player. It is the one
+    made before anyone played, so it is the one worth grading. Anyone
+    the earlier write did not have gets added.
+
+    Returns (players in the file now, how many were new).
+    """
+    players, first_seen = {}, None
+    try:
+        prev = json.load(open(path))
+        first_seen = prev.get("first_written") or prev.get("generated_at")
+        for p in prev.get("players", []):
+            k = p.get(id_key) or p.get("player")
+            if k is not None:
+                players[k] = p
+    except Exception:
+        pass
+
+    added = 0
+    for p in out.get("players", []):
+        k = p.get(id_key) or p.get("player")
+        if k is not None and k not in players:
+            players[k] = p
+            added += 1
+
+    merged = dict(out)
+    merged["players"] = list(players.values())
+    merged["first_written"] = first_seen or out.get("generated_at")
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    json.dump(merged, open(path, "w"), indent=1)
+    return len(players), added
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--season", type=int, default=datetime.now().year)
@@ -267,9 +326,26 @@ def main():
     # played inside it
     cur = cur[cur.week < target]
 
-    # Only games still to play - a Thursday game already finished
-    # would otherwise get predicted after the fact.
-    wk = unplayed[unplayed.week == target]
+    # The WHOLE week, not just the games still to come.
+    #
+    # This used to read `unplayed[unplayed.week == target]`, which looks
+    # right and is badly wrong. The target week stays put until its last
+    # game finishes, so by Sunday night the slate had shrunk to the two
+    # or three teams still waiting to play - and the daily run wrote that
+    # shrunken set straight over the week's archive. Week 6, rebuilt from
+    # history, holds 235 players; every week graded live held about 25.
+    # Nine projections in ten were being thrown away before anything
+    # could be graded, and the ones that survived were not a random
+    # sample - they were whoever happened to play in the late window.
+    #
+    # Features still come only from weeks before this one (see `cur`
+    # above), so projecting a game that has already kicked off is still
+    # walk-forward and still honest. The live page is handed only the
+    # unplayed subset further down; the archive gets everybody.
+    wk = sched[sched.week == target]
+    live_teams = set()
+    for _, g in unplayed[unplayed.week == target].iterrows():
+        live_teams.update((g.home_team, g.away_team))
     facing, game_of = {}, {}
     for _, g in wk.iterrows():
         facing[g.home_team] = g.away_team
@@ -322,6 +398,20 @@ def main():
               f"{r.p_any:>5.0%} {r.p_two:>5.0%} {r.p_first:>6.1%}")
 
     if args.json:
+        def player_rows(frame):
+            return [
+                {"player": r.player, "player_id": r.player_id,
+                 "team": r.team, "opponent": r.opponent,
+                 "game": r.game, "pos": r.pos,
+                 "p_any": round(float(r.p_any), 4),
+                 "p_two": round(float(r.p_two), 4),
+                 "p_first": round(float(r.p_first), 4),
+                 "i5pg": round(float(r.i5pg), 2),
+                 "rzpg": round(float(r.rzpg), 2),
+                 "td_rate": round(float(r.td_rate), 3)}
+                for _, r in frame.iterrows()
+            ]
+
         out = {
             "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "season": args.season, "week": target, "trained_on": train,
@@ -332,26 +422,19 @@ def main():
                          "probabilities are calibrated. Not compared to any "
                          "market - no touchdown odds are collected."),
             },
-            "players": [
-                {"player": r.player, "player_id": r.player_id,
-                 "team": r.team, "opponent": r.opponent,
-                 "game": r.game, "pos": r.pos,
-                 "p_any": round(float(r.p_any), 4),
-                 "p_two": round(float(r.p_two), 4),
-                 "p_first": round(float(r.p_first), 4),
-                 "i5pg": round(float(r.i5pg), 2),
-                 "rzpg": round(float(r.rzpg), 2),
-                 "td_rate": round(float(r.td_rate), 3)}
-                for _, r in P.iterrows()
-            ],
+            # The page only ever wants games that have not kicked off.
+            "players": player_rows(P[P.team.isin(live_teams)]),
         }
         json.dump(out, open("td_model.json", "w"), indent=1)
-        # Archive before next week overwrites it, so these can be graded.
-        os.makedirs("proj_history", exist_ok=True)
-        json.dump(out, open(f"proj_history/td_{args.season}_wk{target}.json",
-                            "w"), indent=1)
-        print(f"\n  Wrote td_model.json ({len(P)} players)")
-        print(f"  Archived proj_history/td_{args.season}_wk{target}.json")
+
+        # The archive gets the whole week, and never shrinks.
+        kept, added = archive_merge(
+            f"proj_history/td_{args.season}_wk{target}.json",
+            dict(out, players=player_rows(P)))
+        print(f"\n  Wrote td_model.json "
+              f"({int(P.team.isin(live_teams).sum())} players still to play)")
+        print(f"  Archived proj_history/td_{args.season}_wk{target}.json "
+              f"({kept} players, {added} new)")
     return 0
 
 
@@ -368,7 +451,14 @@ def backfill(season, m1, m2, feat, d):
     made = 0
     for wk in sorted(int(w) for w in played.week.unique()):
         path = f"proj_history/td_{season}_wk{wk}.json"
-        if os.path.exists(path) or wk < FIRST_WEEK:
+        if wk < FIRST_WEEK:
+            continue
+        # Rebuild a week that is missing OR visibly truncated. The old
+        # live write shrank each week's archive to whoever had not yet
+        # kicked off, leaving about 25 players where a full week holds
+        # 200-plus. Skipping anything that merely exists would have left
+        # that damage in place for the rest of the season.
+        if truncated(path, played[played.week == wk]) is False:
             continue
         games = played[played.week == wk]
         facing, game_of = {}, {}
