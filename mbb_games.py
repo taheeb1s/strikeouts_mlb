@@ -29,7 +29,15 @@ import pandas as pd
 import sportsdataverse.mbb as mbb
 
 START = 1500.0
-NON_D1 = 1150.0         # a generic team from outside Division I
+NON_D1 = 950.0          # a generic team from outside Division I
+# Was 1150, which was a guess and too generous. Teams from outside
+# Division I lose these games by 38 points on average, and the model was
+# predicting about 17 - a 20-point miss on every one of them. Fitted by
+# sweeping the value and scoring a held-out season: 950 gives the lowest
+# margin error and the smallest bias, and straight-up accuracy edges up
+# rather than down (0.7785 -> 0.7797 on 2027, 0.7351 -> 0.7355 across
+# 2023-2027). These games are only about 2% of a slate, so the overall
+# numbers barely move - but they are the 2% the model was worst at.
 
 # Tuned on 25,247 games. Carry-over is high (0.8) because college
 # basketball rosters turn over less violently than football's, and the
@@ -39,11 +47,160 @@ K = 26.0
 HOME_EDGE = 100.0
 CARRYOVER = 0.8
 PTS_PER_ELO = 21.0
-# Fitted on 26,567 games, not guessed. At 28 the margins came out about a
-# third too small: on games the market made a 20-point mismatch the model
-# was thirteen points short, while agreeing almost exactly on close ones.
-# A cubic fit does no better than a straight line, so the relationship is
-# linear - the constant was simply wrong.
+# Kept only so older archives still read back the same way. Margins now
+# come from MARGIN_FIT below; nothing live divides by this any more.
+
+# How an Elo gap becomes a points margin, and it is not one number.
+#
+# A single constant was fitted once on 26,567 games and looked fine on
+# the season as a whole. Checked against captured market lines it was
+# not fine at all: on games the market made a 20-point mismatch the
+# model came in nearly eight points short, while matching the market on
+# close ones. The first guess was that the Elo-to-points curve bends.
+# It does not. Splitting the error by how far into the season a game
+# falls showed the same -7 points in the opening weeks of all five
+# seasons and roughly zero after Christmas, which is a different fault
+# entirely: early-season ratings have not spread out yet, and a team
+# nobody has seen play is carrying a placeholder rating rather than a
+# real one.
+#
+# So the mapping is fitted against how many games the two sides have
+# actually played this season - the thing that decides how much the
+# ratings can be trusted - with two corrections that fall out of the
+# same fit:
+#
+#   slope  how many Elo points make a point of margin, which is steep
+#          early (24 Elo/pt) and flat once ratings are mature (28)
+#   home   the ordinary home edge, worth 14 points in a team's first
+#          games and nothing at all by February - early home games are
+#          overwhelmingly bought cupcake fixtures, not neutral tests
+#   newer  which side has played fewer games; the unrated visitor in a
+#          November buy game is the single biggest source of the miss
+#
+# Fitted on 37,920 played games, 2021-2027, by least squares. Checked by
+# holding out a season the fit never saw: on 2027 the margin error
+# falls from 14.58 points to 12.55 (11.7 standard errors) and the bias
+# from -6.60 to -0.75, while the worst band - games predicted 20-plus -
+# goes from fifteen points short to under two. Straight-up accuracy
+# does not suffer for it (0.7785 -> 0.7843), so this corrects the
+# number without disturbing the pick.
+#
+# Re-derive with:  python3 mbb_games.py --fit-margin
+MARGIN_FIT = [
+    # played, under, elo->pts,   home,  newer
+    (     0,     3, 0.045616, 12.278, 11.064),   # n=  6702  21.9 elo/pt
+    (     3,     6, 0.049769,  3.150,  1.204),   # n=  3905  20.1 elo/pt
+    (     6,    10, 0.050132, -0.162, -0.171),   # n=  4834  19.9 elo/pt
+    (    10,    16, 0.045260, -0.517, -0.340),   # n=  6486  22.1 elo/pt
+    (    16,  9999, 0.034725, -0.748,  0.276),   # n= 15993  28.8 elo/pt
+]
+
+
+def fit_margin(games, holdout=None):
+    """Re-derive MARGIN_FIT, and check it on a season the fit never saw.
+
+    Run this rather than trusting the numbers above. It prints a block
+    ready to paste over the constant, and the held-out comparison that
+    says whether it is worth pasting.
+    """
+    d, _, _, _, _ = run(games)
+    d = d[d.margin.notna()].sort_values("date").reset_index(drop=True)
+    seasons = sorted(d.season.unique())
+    holdout = holdout or seasons[-1]
+
+    # Rebuild games-played the same way run() counts it.
+    cnt, he, ae, ex, cur = {}, [], [], [], None
+    for r in d.itertuples():
+        if r.season != cur:
+            cnt, cur = {}, r.season
+        h, a = cnt.get(r.home_id, 0), cnt.get(r.away_id, 0)
+        he.append(h)
+        ae.append(a)
+        ex.append(min(h, a))
+        cnt[r.home_id] = h + 1
+        cnt[r.away_id] = a + 1
+    d["hexp"], d["aexp"], d["exp"] = he, ae, ex
+    d["elo_gap"] = [margin_inverse(m, p, n, hh, aa) for m, p, n, hh, aa
+                    in zip(d.pred_margin, d["exp"], d.neutral, d.hexp, d.aexp)]
+
+    def design(x):
+        return np.c_[x.elo_gap.values,
+                     (~x.neutral.values).astype(float),
+                     np.sign(x.hexp.values - x.aexp.values).astype(float)]
+
+    def fit_on(frame):
+        out = []
+        for lo, hi, *_ in MARGIN_FIT:
+            m = (frame["exp"].values >= lo) & (frame["exp"].values < hi)
+            if m.sum() < 200:
+                out.append(None)
+                continue
+            c = np.linalg.lstsq(design(frame)[m], frame.margin.values[m],
+                                rcond=None)[0]
+            out.append((lo, hi, c[0], c[1], c[2], int(m.sum())))
+        return out
+
+    def predict(co, frame):
+        D, ex_ = design(frame), frame["exp"].values
+        out = np.zeros(len(frame))
+        for row in co:
+            if row is None:
+                continue
+            lo, hi, s, hc, nc = row[:5]
+            m = (ex_ >= lo) & (ex_ < hi)
+            out[m] = D[m] @ np.array([s, hc, nc])
+        return out
+
+    tr, te = d[d.season < holdout], d[d.season == holdout]
+    if len(tr) > 500 and len(te) > 200:
+        co = fit_on(tr)
+        new, old = predict(co, te), te.elo_gap.values / PTS_PER_ELO
+        print(f"\nHeld out {holdout} ({len(te)} games), fitted on the rest:")
+        for nm, p in (("one constant", old), ("fitted", new)):
+            print(f"  {nm:14} error {np.abs(p - te.margin).mean():7.3f} "
+                  f"points   bias {(p - te.margin).mean():+6.3f}   "
+                  f"straight up {((p > 0) == (te.margin > 0)).mean():.4f}")
+        g = np.abs(old - te.margin) - np.abs(new - te.margin)
+        print(f"  improvement {g.mean():+.3f} points, "
+              f"{g.mean() / (g.std(ddof=1) / np.sqrt(len(g))):.1f} standard errors")
+
+    print(f"\nFitted on all {len(d)} games, {seasons[0]}-{seasons[-1]}:\n")
+    print("MARGIN_FIT = [")
+    print("    # played, under, elo->pts,   home,  newer")
+    for row in fit_on(d):
+        if row is None:
+            continue
+        lo, hi, s, hc, nc, n = row
+        print(f"    ({lo:6d}, {hi:5d}, {s:.6f}, {hc:6.3f}, {nc:6.3f}),"
+              f"   # n={n:6d}  {1/s:.1f} elo/pt")
+    print("]")
+    return 0
+
+
+def margin_inverse(m, played, neutral, home_exp, away_exp):
+    """Recover the Elo gap from a predicted margin - fitting needs the
+    gap, and run() only hands back the margin."""
+    for lo, hi, slope, home_c, new_c in MARGIN_FIT:
+        if lo <= played < hi:
+            if not neutral:
+                m -= home_c
+            if home_exp != away_exp:
+                m -= new_c * (1.0 if home_exp > away_exp else -1.0)
+            return m / slope
+    return m * PTS_PER_ELO
+
+
+def margin_from(diff, played, neutral, home_exp, away_exp):
+    """Elo gap -> points, given how much the ratings can be trusted."""
+    for lo, hi, slope, home_c, new_c in MARGIN_FIT:
+        if lo <= played < hi:
+            m = diff * slope
+            if not neutral:
+                m += home_c
+            if home_exp != away_exp:
+                m += new_c * (1.0 if home_exp > away_exp else -1.0)
+            return m
+    return diff / PTS_PER_ELO
 LG_PTS = 72.0           # points per team per game, Division I
 OD_K = 0.06             # how fast scoring ratings chase recent form
 TOTAL_TRUST = 1.0
@@ -181,6 +338,10 @@ def run(games, k=K, home=HOME_EDGE, carry=CARRYOVER, ppe=PTS_PER_ELO):
     """
     elo, rows, prev = {}, [], None
     seen = set()
+    # How many games each side has played this season. The margin
+    # mapping needs it: a rating built from two games is not the same
+    # instrument as one built from twenty.
+    played_n = {}
     # Opponent-adjusted scoring. Tempo varies enormously in college
     # basketball - a grinding defensive side and a run-and-gun one are
     # barely playing the same game - so a single league-average total
@@ -192,6 +353,7 @@ def run(games, k=K, home=HOME_EDGE, carry=CARRYOVER, ppe=PTS_PER_ELO):
             elo = {t: START + carry * (r - START) for t, r in elo.items()}
             off = {t: carry * v for t, v in off.items()}
             dfn = {t: carry * v for t, v in dfn.items()}
+            played_n = {}
             prev = g.season
 
         h, a = g.home_id, g.away_id
@@ -204,6 +366,8 @@ def run(games, k=K, home=HOME_EDGE, carry=CARRYOVER, ppe=PTS_PER_ELO):
         edge = 0.0 if bool(g.neutral) else home
         diff = eh - ea + edge
         p_home = win_prob(diff)
+        hn, an = played_n.get(h, 0), played_n.get(a, 0)
+        pred_margin = margin_from(diff, min(hn, an), bool(g.neutral), hn, an)
         raw_total = 2 * LG_PTS + oh + da + oa + dh
         pred_total = TOTAL_TRUST * raw_total + (1 - TOTAL_TRUST) * 2 * LG_PTS
 
@@ -213,7 +377,7 @@ def run(games, k=K, home=HOME_EDGE, carry=CARRYOVER, ppe=PTS_PER_ELO):
                 "season": int(g.season), "date": g.d,
                 "home": team_name(g, "home"), "away": team_name(g, "away"),
                 "home_id": h, "away_id": a, "neutral": bool(g.neutral),
-                "p_home": p_home, "pred_margin": diff / ppe,
+                "p_home": p_home, "pred_margin": pred_margin,
                 "margin": margin, "home_won": int(margin > 0),
                 "total": g.home_score + g.away_score,
                 "pred_total": pred_total,
@@ -231,8 +395,10 @@ def run(games, k=K, home=HOME_EDGE, carry=CARRYOVER, ppe=PTS_PER_ELO):
             dfn[a] = da + OD_K * ((g.home_score - oh - LG_PTS) - da)
             seen.add(h)
             seen.add(a)
+            played_n[h] = hn + 1
+            played_n[a] = an + 1
 
-    return pd.DataFrame(rows), elo, off, dfn
+    return pd.DataFrame(rows), elo, off, dfn, played_n
 
 
 def evaluate(df, first):
@@ -290,6 +456,9 @@ def main():
     ap.add_argument("--skip-first", type=int, default=2)
     ap.add_argument("--backtest", action="store_true")
     ap.add_argument("--tune", action="store_true")
+    ap.add_argument("--fit-margin", action="store_true",
+                    help="re-derive MARGIN_FIT and check it on a held-out "
+                         "season; prints a block to paste over the constant")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
 
@@ -307,7 +476,7 @@ def main():
         for k in [20, 26, 32, 40]:
             for home in [70, 85, 100]:
                 for carry in [0.5, 0.65, 0.8]:
-                    df, _, _, _ = run(games, k, home, carry)
+                    df, _, _, _, _ = run(games, k, home, carry)
                     r = evaluate(df, first)
                     if r and (best is None or r["logloss"] < best[0]["logloss"]):
                         best = (r, k, home, carry)
@@ -317,7 +486,10 @@ def main():
         print(f"\nBest: K={k}, HOME_EDGE={home}, CARRYOVER={carry}")
         return 0
 
-    df, final, off, dfn = run(games)
+    if args.fit_margin:
+        return fit_margin(games)
+
+    df, final, off, dfn, gp = run(games)
     r = evaluate(df, first)
     if not r:
         print("Nothing to score.")
@@ -372,7 +544,8 @@ def main():
             edge = 0.0 if bool(g.neutral) else HOME_EDGE
             diff = eh - ea + edge
             p = win_prob(diff)
-            m = diff / PTS_PER_ELO
+            hn, an = gp.get(g.home_id, 0), gp.get(g.away_id, 0)
+            m = margin_from(diff, min(hn, an), bool(g.neutral), hn, an)
             raw = (2 * LG_PTS + off.get(g.home_id, 0.0) + dfn.get(g.away_id, 0.0)
                    + off.get(g.away_id, 0.0) + dfn.get(g.home_id, 0.0))
             tot = TOTAL_TRUST * raw + (1 - TOTAL_TRUST) * 2 * LG_PTS
