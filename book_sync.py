@@ -1,0 +1,415 @@
+#!/usr/bin/env python3
+"""
+Feeds The Book - the paper betting ledger artifact.
+
+    python3 book_sync.py --slate            -> writes slate.json
+    python3 book_sync.py --grade open.json  -> writes settled.json
+
+Two jobs, deliberately kept apart so one failing does not take the other
+down with it.
+
+--slate reads the model files from the repository and writes the list of
+selections the ledger offers. Every selection carries a key saying how to
+find it again in a box score: a dated fixture for a game, a player id and
+a stat for a prop. Without that key a settled bet is only a sentence, and
+nothing can grade it afterwards.
+
+--grade takes the ledger's open bets, looks up what actually happened and
+says won, lost or push for each. It reports what it could not settle just
+as plainly as what it could, because a grader that quietly skips half the
+book is worse than no grader at all.
+
+Everything is read from the nflverse and sportsdataverse data releases on
+GitHub rather than from a live scoreboard, so this runs anywhere that can
+reach GitHub. Those releases lag live play by up to a day, which is why
+this is built to run in the morning against the night before.
+"""
+
+import argparse
+import io
+import json
+import sys
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+
+REPO = "https://raw.githubusercontent.com/taheeb1s/strikeouts_mlb/main"
+
+# A prop's stat name here maps to the column that carries it.
+NBA_STAT = {
+    "points": "points",
+    "rebounds": "rebounds",
+    "assists": "assists",
+    "three_point_field_goals_made": "three_point_field_goals_made",
+    "pra": None,            # summed below
+}
+NHL_STAT = {"shots": "shots_on_goal", "goals": "goals"}
+
+
+def fetch(name):
+    req = urllib.request.Request(f"{REPO}/{name}",
+                                 headers={"User-Agent": "book-sync/1.0"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def try_fetch(name):
+    try:
+        return fetch(name)
+    except Exception as e:
+        print(f"  {name}: unavailable ({type(e).__name__})")
+        return None
+
+
+# ---------------------------------------------------------------------------
+# Building the slate
+# ---------------------------------------------------------------------------
+def build_slate():
+    out = {"built": date.today().isoformat(), "markets": []}
+
+    def add(sport, market, label, sel, proj, prob, extra, key):
+        out["markets"].append({
+            "s": sport, "m": market, "l": label, "sel": sel,
+            "p": round(proj, 2) if proj is not None else None,
+            "q": round(prob, 4) if prob is not None else None,
+            "x": extra, "k": key})
+
+    mb = try_fetch("mbb_games.json")
+    if mb:
+        for g in mb.get("games", []):
+            if not g.get("pick"):
+                continue
+            add("CBB", "Moneyline", f"{g['away']} at {g['home']}", g["pick"],
+                g.get("pred_margin"), g.get("confidence"),
+                f"market {g['mkt_margin']:+.1f}" if g.get("mkt_margin") is not None else "",
+                {"t": "game", "lg": "mbb", "date": g["date"],
+                 "home": g["home"], "away": g["away"], "side": g["pick"]})
+
+    for fname, sport, lg in (("nfl_games.json", "NFL", "nfl"),
+                             ("cfb_games.json", "CFB", "cfb")):
+        d = try_fetch(fname)
+        if not d:
+            continue
+        for g in d.get("games", []):
+            if not g.get("pick"):
+                continue
+            add(sport, "Moneyline", f"{g['away']} at {g['home']}", g["pick"],
+                g.get("pred_margin"), g.get("confidence"), "",
+                {"t": "game", "lg": lg, "season": g.get("season"),
+                 "week": g.get("week"), "home": g["home"], "away": g["away"],
+                 "side": g["pick"]})
+
+    nb = try_fetch("nba_model.json")
+    if nb:
+        names = {"points": "Points", "rebounds": "Rebounds", "assists": "Assists",
+                 "threes": "Threes", "pra": "P+R+A"}
+        stat = {"points": "points", "rebounds": "rebounds", "assists": "assists",
+                "threes": "three_point_field_goals_made", "pra": "pra"}
+        for p in nb.get("players", []):
+            who = (f"{p['player']} ({p['team']} "
+                   f"{'vs' if p.get('home') else 'at'} {p['opponent']})")
+            for k, nm in names.items():
+                q, ln = p.get(k + "_pover"), p.get(k + "_line")
+                # Only the band the site already treats as trustworthy.
+                if q is None or ln is None or not (0.25 <= q <= 0.75):
+                    continue
+                add("NBA", nm, who, f"Over {ln}", p.get(k), q, f"proj {p.get(k)}",
+                    {"t": "prop", "lg": "nba", "date": nb.get("date"),
+                     "pid": p.get("athlete_id"), "stat": stat[k],
+                     "line": ln, "side": "over"})
+            if p.get("p_first"):
+                add("NBA", "First point", who, "Yes", None, p["p_first"], "",
+                    {"t": "first", "lg": "nba", "date": nb.get("date"),
+                     "pid": p.get("athlete_id")})
+
+    hk = try_fetch("nhl_model.json")
+    if hk:
+        for p in hk.get("players", []):
+            who = (f"{p['player']} ({p['team']} "
+                   f"{'vs' if p.get('home') else 'at'} {p['opponent']})")
+            if (p.get("p_over") is not None and p.get("line") is not None
+                    and 0.25 <= p["p_over"] <= 0.75):
+                add("NHL", "Shots on goal", who, f"Over {p['line']}", p.get("proj"),
+                    p["p_over"], f"proj {p.get('proj')}",
+                    {"t": "prop", "lg": "nhl", "date": hk.get("date"),
+                     "pid": p.get("player_id"), "stat": "shots",
+                     "line": p["line"], "side": "over"})
+            if p.get("p_goal"):
+                add("NHL", "Anytime goal", who, "Yes", None, p["p_goal"], "",
+                    {"t": "atleast", "lg": "nhl", "date": hk.get("date"),
+                     "pid": p.get("player_id"), "stat": "goals", "line": 0.5})
+
+    td = try_fetch("td_model.json")
+    if td:
+        for p in td.get("players", []):
+            who = f"{p['player']} ({p['pos']}, {p['team']} vs {p['opponent']})"
+            for prob, nm, line in ((p.get("p_any"), "Anytime TD", 0.5),
+                                   (p.get("p_two"), "2+ TD", 1.5)):
+                if prob:
+                    add("NFL", nm, who, "Yes", None, prob, "",
+                        {"t": "atleast", "lg": "nfl", "season": td.get("season"),
+                         "week": td.get("week"), "pid": p.get("player_id"),
+                         "stat": "tds", "line": line})
+
+    qb = try_fetch("qb_model.json")
+    if qb:
+        for p in qb.get("players", []):
+            who = f"{p['player']} ({p['team']} vs {p['opponent']})"
+            for k, nm in (("completions", "Completions"),
+                          ("passing_yards", "Passing yards")):
+                ln = round(p[k] * 2) / 2
+                add("NFL", nm, who, f"Over {ln}", p[k], None,
+                    "model projection, no probability",
+                    {"t": "prop", "lg": "nfl", "season": qb.get("season"),
+                     "week": qb.get("week"), "pid": p.get("player_id"),
+                     "stat": k, "line": ln, "side": "over"})
+
+    json.dump(out, open("slate.json", "w"), separators=(",", ":"))
+    n = len(out["markets"])
+    print(f"\n  slate.json: {n} selections, every one with a grading key")
+    return 0 if n else 1
+
+
+# ---------------------------------------------------------------------------
+# Grading
+# ---------------------------------------------------------------------------
+def norm(name):
+    """School names differ in punctuation between sources: Hawai'i and
+    Hawaii, St. and St, N Orleans and New Orleans."""
+    out = []
+    for ch in str(name).lower():
+        if ch.isalnum():
+            out.append(ch)
+    t = "".join(out)
+    for a, b in (("saint", "st"), ("state", "st"), ("university", ""),
+                 ("newor", "nor")):
+        t = t.replace(a, b)
+    return t
+
+
+def over_under(actual, line, side):
+    """A line ending .5 cannot push; a whole number can."""
+    if actual == line:
+        return "push"
+    hit = actual > line
+    return "won" if (hit if side == "over" else not hit) else "lost"
+
+
+class Results:
+    """Loads a league's results once, on first use, and not before."""
+
+    def __init__(self):
+        self._cache = {}
+
+    def _load(self, key, fn):
+        if key not in self._cache:
+            try:
+                self._cache[key] = fn()
+            except Exception as e:
+                print(f"  could not load {key}: {type(e).__name__}: {str(e)[:120]}")
+                self._cache[key] = None
+        return self._cache[key]
+
+    def nba_box(self, season):
+        def go():
+            import sportsdataverse.nba as nba
+            d = nba.load_nba_player_boxscore(seasons=[season])
+            return d.to_pandas() if hasattr(d, "to_pandas") else d
+        return self._load(f"nba{season}", go)
+
+    def nhl_box(self, season):
+        def go():
+            import sportsdataverse.nhl as nhl
+            d = nhl.load_nhl_player_boxscore(seasons=[season])
+            return d.to_pandas() if hasattr(d, "to_pandas") else d
+        return self._load(f"nhl{season}", go)
+
+    def mbb_sched(self, season):
+        def go():
+            import sportsdataverse.mbb as mbb
+            d = mbb.load_mbb_schedule(seasons=[season])
+            return d.to_pandas() if hasattr(d, "to_pandas") else d
+        return self._load(f"mbb{season}", go)
+
+    def nfl_sched(self, season):
+        def go():
+            import nflreadpy as nfl
+            return nfl.load_schedules(seasons=[season]).to_pandas()
+        return self._load(f"nflsched{season}", go)
+
+    def nfl_stats(self, season):
+        def go():
+            import nflreadpy as nfl
+            return nfl.load_player_stats(seasons=[season]).to_pandas()
+        return self._load(f"nflstats{season}", go)
+
+
+def season_of(datestr):
+    """Basketball and hockey seasons are labelled by the year they end."""
+    y, m, _ = (int(x) for x in datestr.split("-"))
+    return y + 1 if m >= 8 else y
+
+
+def grade_one(k, R):
+    """-> (result, why). result is None when it cannot be settled yet."""
+    if not k:
+        return None, "written by hand, nothing to look up"
+    t, lg = k.get("t"), k.get("lg")
+
+    # ---- games ------------------------------------------------------------
+    if t == "game":
+        if lg == "mbb":
+            s = R.mbb_sched(season_of(k["date"]))
+            if s is None:
+                return None, "schedule unavailable"
+            # home_name is the MASCOT - "Rainbow Warriors", "Ramblers" -
+            # while the model stores the school. home_location carries the
+            # school. Matching on the wrong one silently finds nothing,
+            # which is exactly how the closing-line grader managed to
+            # report zero for three weeks.
+            day = s[s["game_date"].astype(str).str[:10] == k["date"]]
+            d = day[(day.home_location.map(norm) == norm(k["home"]))
+                    & (day.away_location.map(norm) == norm(k["away"]))]
+            if not len(d):
+                return None, "fixture not found"
+            g = d.iloc[0]
+            if not bool(g.get("status_type_completed")):
+                return None, "not finished"
+            hs, as_ = g.home_score, g.away_score
+        else:
+            s = R.nfl_sched(k["season"]) if lg == "nfl" else None
+            if s is None:
+                return None, f"{lg} results not wired up"
+            d = s[(s.week == k["week"]) & (s.home_team == k["home"])
+                  & (s.away_team == k["away"])]
+            if not len(d):
+                return None, "fixture not found"
+            g = d.iloc[0]
+            if g.home_score is None or str(g.home_score) == "nan":
+                return None, "not finished"
+            hs, as_ = g.home_score, g.away_score
+        if hs == as_:
+            return "push", "tied"
+        winner = k["home"] if hs > as_ else k["away"]
+        return ("won" if winner == k["side"] else "lost",
+                f"{k['away']} {int(as_)} at {k['home']} {int(hs)}")
+
+    # ---- player lines -----------------------------------------------------
+    if t in ("prop", "atleast", "first"):
+        if k.get("pid") is None:
+            return None, "no player id stored"
+
+        if lg == "nba":
+            b = R.nba_box(season_of(k["date"]))
+            if b is None:
+                return None, "box scores unavailable"
+            day = b[b.game_date.astype(str).str[:10] == k["date"]]
+            d = day[day.athlete_id.astype(str) == str(k["pid"])]
+            if not len(d):
+                # If the night was played and this player has no line in it,
+                # he did not play. A book voids that rather than settling it,
+                # and leaving it open forever would be worse than either.
+                if len(day):
+                    return "push", "did not play, treated as void"
+                return None, "that night is not in the data yet"
+            row = d.iloc[0]
+            if t == "first":
+                return None, "first scorer is not in the box score"
+            actual = (float(row.points) + float(row.rebounds) + float(row.assists)
+                      if k["stat"] == "pra" else float(row[k["stat"]]))
+
+        elif lg == "nhl":
+            b = R.nhl_box(season_of(k["date"]))
+            if b is None:
+                return None, "box scores unavailable"
+            day = b[b.game_date.astype(str).str[:10] == k["date"]]
+            d = day[day.player_id.astype(str) == str(k["pid"])]
+            if not len(d):
+                if len(day):
+                    return "push", "did not play, treated as void"
+                return None, "that night is not in the data yet"
+            actual = float(d.iloc[0][NHL_STAT.get(k["stat"], k["stat"])])
+
+        elif lg == "nfl":
+            st = R.nfl_stats(k["season"])
+            if st is None:
+                return None, "player stats unavailable"
+            wk = st[st.week == k["week"]]
+            d = wk[wk.player_id.astype(str) == str(k["pid"])]
+            if not len(d):
+                if len(wk):
+                    return "push", "did not play, treated as void"
+                return None, "that week is not in the data yet"
+            row = d.iloc[0]
+            if k["stat"] == "tds":
+                actual = float(row.get("rushing_tds", 0) or 0) + \
+                         float(row.get("receiving_tds", 0) or 0)
+            else:
+                actual = float(row.get(k["stat"], 0) or 0)
+        else:
+            return None, f"unknown league {lg}"
+
+        side = k.get("side", "over")
+        res = over_under(actual, float(k["line"]), side)
+        return res, f"{actual:g} against {k['line']:g}"
+
+    return None, f"unknown bet type {t}"
+
+
+def grade(path):
+    try:
+        bets = json.load(open(path))
+    except Exception as e:
+        print(f"could not read {path}: {e}")
+        return 1
+    if isinstance(bets, dict):
+        bets = bets.get("bets", [])
+
+    R = Results()
+    out, done, skipped = [], 0, 0
+    for b in bets:
+        legs = b.get("legs", [])
+        verdicts = []
+        for l in legs:
+            res, why = grade_one(l.get("k"), R)
+            verdicts.append((res, why, l.get("sel")))
+
+        if any(v[0] is None for v in verdicts):
+            skipped += 1
+            why = next(v[1] for v in verdicts if v[0] is None)
+            print(f"  [open]   {b.get('id')}: {why}")
+            continue
+
+        # A parlay needs every leg; one loser sinks it, a push drops out.
+        if any(v[0] == "lost" for v in verdicts):
+            result = "lost"
+        elif all(v[0] == "push" for v in verdicts):
+            result = "push"
+        else:
+            result = "won"
+        out.append({"id": b.get("id"), "result": result,
+                    "detail": "; ".join(f"{v[2]}: {v[1]}" for v in verdicts)})
+        done += 1
+        print(f"  [{result:5}] {b.get('id')}: "
+              + "; ".join(f"{v[2]} — {v[1]}" for v in verdicts))
+
+    json.dump({"graded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+               "settled": out}, open("settled.json", "w"), indent=1)
+    print(f"\n  settled {done}, still open {skipped} -> settled.json")
+    return 0
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--slate", action="store_true")
+    ap.add_argument("--grade", metavar="OPEN_JSON")
+    a = ap.parse_args()
+    if a.slate:
+        return build_slate()
+    if a.grade:
+        return grade(a.grade)
+    ap.print_help()
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
