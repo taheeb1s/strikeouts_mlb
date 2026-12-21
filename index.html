@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -843,6 +844,14 @@
     font-size: 0.84rem; color: var(--ink-soft); max-width: 62ch;
   }
   .projnote b { color: var(--ink); font-weight: 600; }
+  /* A model running without something it needs. Red, and at the top,
+     because the numbers underneath still look perfectly ordinary. */
+  .alert {
+    padding: 0.7rem 0.95rem; margin: 0 0 1rem;
+    background: #FDF2F4; border-left: 3px solid var(--pencil);
+    font-size: 0.86rem; color: var(--ink); max-width: 68ch;
+  }
+  .alert b { color: var(--pencil); font-weight: 700; }
 
   .nfl-views {
     display: flex; flex-direction: column;
@@ -2488,6 +2497,8 @@ function nbaView() {
       p.p_first == null ? "—" : (p.p_first * 100).toFixed(1) + "%" },
   ];
   return `
+    ${d.warning ? `<div class="alert"><b>Injury feed down.</b>
+      ${d.warning}</div>` : ""}
     <dl class="totals">
       <div class="t"><dt>Slate</dt><dd>${d.date}
         <small>${(d.games || []).length} games · ${d.players.length} players</small></dd></div>
