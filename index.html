@@ -3713,29 +3713,6 @@ function parlayBlock(title, legs, note) {
 // and not a line anyone offers.
 const MIN_PROJ = { pra: 15, points: 8, rebounds: 3, assists: 2, threes: 1, "": 1.5 };
 
-function overLegs(players, markets, gameOf, idOf) {
-  const legs = [];
-  for (const p of players) {
-    for (const [key, label] of markets) {
-      const prob = key ? p[key + "_pover"] : p.p_over;
-      const line = key ? p[key + "_line"] : p.line;
-      const proj = key ? p[key] : p.proj;
-      if (prob == null || line == null) continue;
-      if (proj == null || proj < (MIN_PROJ[key] ?? 1)) continue;
-      const over = prob >= 0.5;
-      const q = over ? prob : 1 - prob;
-      if (q < 0.5 || q > 0.75) continue;
-      legs.push({
-        id: idOf(p) + ":" + key,
-        who: p.player, game: gameOf(p), kind: key || "shots",
-        what: `${over ? "over" : "under"} ${line} ${label}`,
-        p: q,
-      });
-    }
-  }
-  return legs;
-}
-
 function tdParlays() {
   const d = state.td;
   if (!d || !d.players) return "";
@@ -3751,31 +3728,43 @@ function nhlParlays() {
   const d = state.nhl;
   if (!d || !d.players) return "";
   const gameOf = p => [p.team, p.opponent].sort().join("@");
-  const shots = overLegs(d.players, [["", "shots"]], gameOf,
-                         p => String(p.player_id));
+  // Shot overs and unders used to appear here too. They came from a line
+  // the model set itself, so the probability beside them was an artifact
+  // of rounding rather than a read on the player. Anytime goalscorer is
+  // modelled directly - no line involved - and is well calibrated, so it
+  // is the only leg left.
   const goals = d.players.map(p => ({
     id: p.player_id + ":g", who: p.player, game: gameOf(p), kind: "goal",
     what: `goal vs ${p.opponent}`, p: p.p_goal,
   }));
-  return parlayBlock("Suggested parlays", goals.concat(shots),
-    "Anytime goalscorer legs mixed with shot overs and unders at the " +
-    "half-point line.");
+  return parlayBlock("Suggested parlays", goals,
+    "Anytime goalscorer only. The probability is modelled directly and " +
+    "is calibrated across its range; shot lines are not posted here " +
+    "because the model has no real line to price them against.");
 }
 
 function nbaParlays() {
-  const d = state.nba;
-  if (!d || !d.players) return "";
-  const gameOf = p => [p.team, p.opponent].sort().join("@");
-  const legs = overLegs(d.players,
-    [["pra", "PRA"], ["points", "points"], ["rebounds", "rebounds"],
-     ["assists", "assists"], ["threes", "threes"]],
-    gameOf, p => String(p.athlete_id));
-  if (!legs.length) return "";
-  return parlayBlock("Suggested parlays", legs,
-    "Over and under legs at the half-point line beside each projection. " +
-    "The probability comes from the model's own miss distribution, " +
-    "measured rather than assumed — a normal curve fits PRA well and is " +
-    "badly wrong for threes.");
+  // Removed, not hidden. These legs were built from a line the model made
+  // up for itself - floor(projection) + 0.5 - so the probability measured
+  // where the decimal fell rather than anything about the player. It
+  // showed as three different players sharing one number: Gui Santos,
+  // Anthony Davis and Aday Mara all came out at 67.7% on under 2.5
+  // assists. Across the whole slate the legs ran 50.5% to 67.7% with a
+  // median of 54.5%, which is what a coin flip looks like dressed up.
+  //
+  // The first-point parlays below are a different thing: that probability
+  // is modelled directly and is not derived from any line, so it stays.
+  return `<div class="panel">
+    <h3>No prop parlays here</h3>
+    <p class="cal-key" style="max-width:64ch">These used to suggest overs
+      and unders at a half-point line. That line was not a real one &mdash;
+      the model invented it from its own projection, so the probability
+      beside it only recorded where the decimal fell. Three players as
+      different as Anthony Davis and a deep bench guard were coming out
+      with identical confidence. The projections above are what this model
+      actually produces and what has been measured; to bet one, take the
+      line your book is posting and compare it to the number here.</p>
+  </div>`;
 }
 
 function nbaFirstParlays() {
