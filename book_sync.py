@@ -151,7 +151,7 @@ def build_slate():
                     f"projection {proj:g}",
                     {"t": "prop", "lg": "nba", "date": nb.get("date"),
                      "pid": p.get("athlete_id"), "stat": stat[k],
-                     "proj": proj, "resid": f"nba:{k}",
+                     "proj": proj, "resid": f"nba:{k}", "step": 1,
                      "line": n - 0.5, "side": "over"})
             if p.get("p_first"):
                 add("NBA", "First point", who, "Yes", None, p["p_first"], "",
@@ -176,7 +176,7 @@ def build_slate():
                     p.get("proj"), q, f"projection {p['proj']:g}",
                     {"t": "prop", "lg": "nhl", "date": hk.get("date"),
                      "pid": p.get("player_id"), "stat": "shots",
-                     "proj": p["proj"], "resid": "nhl:shots",
+                     "proj": p["proj"], "resid": "nhl:shots", "step": 1,
                      "line": n - 0.5, "side": "over"})
             if p.get("p_goal"):
                 add("NHL", "Anytime goal", who, "Yes", None, p["p_goal"], "",
@@ -215,7 +215,7 @@ def build_slate():
                 {"t": "prop", "lg": "nfl", "season": sk.get("season"),
                  "week": sk.get("week"), "pid": p.get("player_id"),
                  "stat": p["market"], "proj": p.get("proj"),
-                 "resid": f"nfl:{p['market']}",
+                 "resid": f"nfl:{p['market']}", "step": step,
                  "line": n - 0.5, "side": "over"})
 
     qb = try_fetch("qb_model.json")
@@ -301,7 +301,11 @@ def call_for(table, proj, step=1):
         if lo < proj <= hi:
             r = res
             break
-    if not r:
+    # Judge the band this projection actually lands in, not the whole
+    # table. A collapsed band elsewhere - low-count stats leave them -
+    # says nothing about this one, and killing the whole market for it
+    # threw away every three-point line on the slate.
+    if not r or len(r) < 20:
         return None
     n = int(proj // step) * step + step * 2
     # "0+ rushing yards" is not a bet. A call has to clear one whole step.
