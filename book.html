@@ -185,6 +185,15 @@
     font-family: var(--sans); background: none; border: 0; cursor: pointer;
     color: var(--debit); font-size: 0.8rem; padding: 0 0.2rem;
   }
+  .legline { display: flex; gap: 0.3rem; align-items: center; margin-top: 0.3rem; }
+  .legline input { width: 4.6rem; text-align: right; padding: 0.15rem 0.3rem; }
+  .ou {
+    font-family: var(--sans); font-size: 0.74rem; padding: 0.2rem 0.5rem;
+    border: 1px solid var(--rule); background: #fff; cursor: pointer;
+    color: var(--ink-soft);
+  }
+  .ou.on { background: var(--royal); border-color: var(--royal); color: #fff; }
+  .ou:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
   .legprice { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }
   .legprice input { width: 5.4rem; text-align: right; }
   .addleg {
@@ -461,6 +470,35 @@ function fmtPct(v) { return (v < 0 ? "−" : "") + Math.abs(v).toFixed(1) + "%";
 // point spread costs, and almost nothing here is a point spread. Defaulting
 // a 96% favourite to -110 claimed a 44-point edge that does not exist, and
 // multiplied five of them into a 24-to-1 parlay that is really even money.
+// A projection becomes a probability only once there is a line to compare
+// it to. The residual tables say how wrong this market tends to be at this
+// projection size, measured rather than assumed, so the share of past
+// misses that would have cleared your line is the answer.
+function probOver(residKey, proj, line) {
+  const t = SLATE.residuals && SLATE.residuals[residKey];
+  if (!t || !t.edges || !t.resid || proj == null || line == null) return null;
+  let band = t.resid.length - 1;
+  for (let i = 0; i < t.edges.length; i++) {
+    if (proj <= t.edges[i]) { band = i; break; }
+  }
+  const r = t.resid[band];
+  if (!r || !r.length) return null;
+  const need = line - proj;
+  let over = 0;
+  for (const x of r) if (x > need) over++;
+  return over / r.length;
+}
+
+// A leg that carries a projection works out its own probability from the
+// line and side currently on it.
+function legProb(l) {
+  if (!l.k || l.k.proj == null || !l.k.resid) return l.q;
+  if (l.line == null) return null;
+  const po = probOver(l.k.resid, l.k.proj, l.line);
+  if (po == null) return null;
+  return l.side === "under" ? 1 - po : po;
+}
+
 function fairOdds(q) {
   if (q == null || q <= 0 || q >= 1) return -110;
   return q < 0.5 ? Math.round(100 * (1 - q) / q)
@@ -863,7 +901,19 @@ function drawSlip() {
       <div class="leg">
         <div><span class="sel">${esc(l.sel)}</span>
           ${l.label ? `<span class="meta">${esc(l.label)}</span>` : ""}
-          ${l.q != null ? `<span class="meta">model ${pct(l.q)}</span>` : ""}</div>
+          ${l.k && l.k.proj != null && l.k.resid ? `
+            <div class="legline">
+              <button class="ou${l.side === "over" ? " on" : ""}"
+                      data-side="${i}" data-v="over">Over</button>
+              <button class="ou${l.side === "under" ? " on" : ""}"
+                      data-side="${i}" data-v="under">Under</button>
+              <input type="number" step="0.5" data-legline="${i}"
+                     value="${l.line == null ? "" : l.line}"
+                     aria-label="Line for ${esc(l.sel)}">
+              <span class="meta">proj ${l.k.proj}</span>
+            </div>` : ""}
+          ${l.q != null ? `<span class="meta">model ${pct(l.q)}</span>`
+            : `<span class="meta">set a line to price it</span>`}</div>
         <div class="legprice">
           <input type="number" step="1" data-legodds="${i}" value="${l.odds}"
                  aria-label="Price for ${esc(l.sel)}">
@@ -924,7 +974,7 @@ function render() {
 document.addEventListener("click", e => {
   const t = e.target.closest(
     "[data-tab],[data-sport],[data-market],[data-add],[data-drop],[data-settle]," +
-    "[data-unsettle],[data-ask],[data-keep],[data-void],#place,#clear,#export");
+    "[data-unsettle],[data-ask],[data-keep],[data-void],[data-side],#place,#clear,#export");
   if (!t) return;
   if (t.dataset.tab) { S.tab = t.dataset.tab; return render(); }
   if (t.dataset.sport !== undefined && t.hasAttribute("data-sport")) {
@@ -936,10 +986,26 @@ document.addEventListener("click", e => {
     if (m && !S.slip.some(l => l.sel === m.sel && l.label === m.l)) {
       // k is how this selection is found again in a box score. Without it a
       // settled bet is just a sentence, and nothing can grade it later.
-      S.slip.push({ sel: m.sel, label: m.l, market: m.m, sport: m.s,
-                    q: m.q, odds: fairOdds(m.q), k: m.k || null });
+      const isProj = m.k && m.k.proj != null && m.k.resid;
+      // Start the line at the nearest half point to the projection, which
+      // is where a book usually sits, then let it be typed over.
+      const line0 = isProj ? Math.round(m.k.proj * 2) / 2 : null;
+      const leg = { sel: m.sel, label: m.l, market: m.m, sport: m.s,
+                    q: m.q, k: m.k || null,
+                    line: line0, side: isProj ? "over" : null };
+      leg.q = isProj ? legProb(leg) : m.q;
+      leg.odds = fairOdds(leg.q);
+      S.slip.push(leg);
     }
     return render();
+  }
+  if (t.hasAttribute("data-side")) {
+    const l = S.slip[Number(t.dataset.side)];
+    l.side = t.dataset.v;
+    l.q = legProb(l);
+    l.odds = fairOdds(l.q);
+    drawSlip();
+    return;
   }
   if (t.hasAttribute("data-drop")) { S.slip.splice(Number(t.dataset.drop), 1); return render(); }
   if (t.hasAttribute("data-settle")) {
@@ -981,6 +1047,17 @@ document.addEventListener("input", e => {
   if (e.target.id === "q") { S.query = e.target.value; const p = e.target.selectionStart;
     render(); const n = document.getElementById("q"); if (n) { n.focus(); n.setSelectionRange(p, p); } }
   else if (e.target.id === "stake") { S.stake = Number(e.target.value) || 0; drawSlip(); restoreFocus("stake"); }
+  else if (e.target.hasAttribute("data-legline")) {
+    const i = Number(e.target.dataset.legline);
+    const l = S.slip[i];
+    const v = e.target.value === "" ? null : Number(e.target.value);
+    l.line = v;
+    l.q = legProb(l);
+    l.odds = fairOdds(l.q);
+    drawSlip();
+    const n = document.querySelector(`[data-legline="${i}"]`);
+    if (n) { n.focus(); const q = n.value; n.value = ""; n.value = q; }
+  }
   else if (e.target.hasAttribute("data-legodds")) {
     const i = Number(e.target.dataset.legodds);
     S.slip[i].odds = Number(e.target.value) || 0;
@@ -1027,6 +1104,17 @@ function restoreFocus(id) {
 
 function place() {
   if (!S.slip.length || S.stake <= 0) return;
+  // A projection leg is not a bet until it has a line and a side. Copy
+  // them onto the key so the graders - here and in book_sync.py - see a
+  // normal over/under and need to know nothing about projections.
+  for (const l of S.slip) {
+    if (l.k && l.k.proj != null) {
+      if (l.line == null) { note("Set a line on every projection leg first.", true); return; }
+      l.k = { ...l.k, line: l.line, side: l.side || "over" };
+      // Name it now it is a bet: who, which way, what number.
+      l.sel = `${l.sel} ${l.side || "over"} ${l.line}`;
+    }
+  }
   const parlay = S.slip.length > 1 && S.asParlay;
   const made = [];
   if (parlay) {
@@ -1072,6 +1160,9 @@ void function unusedExportHook(e) {
 const FILES = ["mbb_games.json", "nfl_games.json", "cfb_games.json",
                "nba_model.json", "nhl_model.json", "td_model.json",
                "qb_model.json", "skill_model.json"];
+// A book posts props on players who matter; without a floor this offered
+// lines on deep bench minutes.
+const FLOOR = { pra: 15, points: 8, rebounds: 3, assists: 2, threes: 1 };
 const GRADES = ["nba_grade.json", "nhl_grade.json", "td_grade.json",
                 "skill_grade.json"];
 let RAW = {};
@@ -1082,6 +1173,16 @@ async function grab(name) {
     if (!r.ok) return null;
     return await r.json();
   } catch (_) { return null; }
+}
+
+function buildResiduals() {
+  const out = {};
+  const nb = RAW["nba_model.json"];
+  if (nb && nb.residuals)
+    for (const k of Object.keys(nb.residuals)) out["nba:" + k] = nb.residuals[k];
+  const hk = RAW["nhl_model.json"];
+  if (hk && hk.residuals) out["nhl:shots"] = hk.residuals;
+  return out;
 }
 
 function buildSlate() {
@@ -1117,13 +1218,16 @@ function buildSlate() {
     const names = { points: "Points", rebounds: "Rebounds", assists: "Assists",
                     threes: "Threes", pra: "P+R+A" };
     for (const p of (nb.players || [])) {
-      const who = p.player + " (" + p.team + (p.home ? " vs " : " at ") + p.opponent + ")";
+      const who = p.team + (p.home ? " vs " : " at ") + p.opponent;
       for (const k of Object.keys(names)) {
-        const q = p[k + "_pover"], ln = p[k + "_line"];
-        if (q == null || ln == null || q < 0.25 || q > 0.75) continue;
-        add("NBA", names[k], who, "Over " + ln, p[k], q, "proj " + p[k],
+        // A projection, not an over. The line is yours to set; the
+        // probability follows from it and the residual table.
+        const proj = p[k];
+        if (proj == null || proj < (FLOOR[k] || 1)) continue;
+        add("NBA", names[k], who, p.player, proj, null,
+            "projection — set your own line",
             { t: "prop", lg: "nba", date: nb.date, player: p.player,
-              stat: k, line: ln, side: "over" });
+              stat: k, proj, resid: "nba:" + k, side: "over" });
       }
       if (p.p_first)
         add("NBA", "First point", who, "Yes", null, p.p_first, "",
@@ -1133,12 +1237,12 @@ function buildSlate() {
 
   const hk = RAW["nhl_model.json"];
   if (hk) for (const p of (hk.players || [])) {
-    const who = p.player + " (" + p.team + (p.home ? " vs " : " at ") + p.opponent + ")";
-    if (p.p_over != null && p.line != null && p.p_over >= 0.25 && p.p_over <= 0.75)
-      add("NHL", "Shots on goal", who, "Over " + p.line, p.proj, p.p_over,
-          "proj " + p.proj,
+    const who = p.team + (p.home ? " vs " : " at ") + p.opponent;
+    if (p.proj != null)
+      add("NHL", "Shots on goal", who, p.player, p.proj, null,
+          "projection — set your own line",
           { t: "prop", lg: "nhl", date: hk.date, player: p.player,
-            stat: "shots", line: p.line, side: "over" });
+            stat: "shots", proj: p.proj, resid: "nhl:shots", side: "over" });
     if (p.p_goal)
       add("NHL", "Anytime goal", who, "Yes", null, p.p_goal, "",
           { t: "atleast", lg: "nhl", date: hk.date, player: p.player,
@@ -1294,7 +1398,8 @@ async function start() {
   const got = await Promise.all(FILES.concat(GRADES).map(grab));
   FILES.concat(GRADES).forEach((f, i) => { RAW[f] = got[i]; });
 
-  SLATE = { built: (RAW["mbb_games.json"] || {}).generated_at || "", markets: buildSlate() };
+  SLATE = { built: (RAW["mbb_games.json"] || {}).generated_at || "",
+            markets: buildSlate(), residuals: buildResiduals() };
   const n = SLATE.markets.length;
   const missing = FILES.filter(f => !RAW[f]).length;
   document.getElementById("built").textContent = n
