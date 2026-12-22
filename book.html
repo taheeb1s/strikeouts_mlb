@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1070,8 +1071,9 @@ void function unusedExportHook(e) {
 // ---------------------------------------------------------------------------
 const FILES = ["mbb_games.json", "nfl_games.json", "cfb_games.json",
                "nba_model.json", "nhl_model.json", "td_model.json",
-               "qb_model.json"];
-const GRADES = ["nba_grade.json", "nhl_grade.json", "td_grade.json"];
+               "qb_model.json", "skill_model.json"];
+const GRADES = ["nba_grade.json", "nhl_grade.json", "td_grade.json",
+                "skill_grade.json"];
 let RAW = {};
 
 async function grab(name) {
@@ -1156,6 +1158,16 @@ function buildSlate() {
             player: p.player, stat: "tds", line: 1.5 });
   }
 
+  const sk = RAW["skill_model.json"];
+  if (sk) for (const p of (sk.players || [])) {
+    const who = p.player + " (" + (p.position || "") + ", " + p.team
+              + " vs " + (p.opponent || "") + ")";
+    add("NFL", p.label || p.market, who, "Over " + p.line, p.proj, p.p_over,
+        "season avg " + p.season_avg,
+        { t: "prop", lg: "nfl", season: sk.season, week: sk.week,
+          player: p.player, stat: p.market, line: p.line, side: "over" });
+  }
+
   const qb = RAW["qb_model.json"];
   if (qb) for (const p of (qb.players || [])) {
     const who = p.player + " (" + p.team + " vs " + p.opponent + ")";
@@ -1228,6 +1240,16 @@ function gradeLeg(k) {
       r => r.date === k.date && sameName(r.player, k.player));
     if (!row || row.actual == null) return null;
     if (k.stat === "goals") return null;   // the grade file carries shots only
+    return settleLine(row.actual, k.line, k.side);
+  }
+
+  if (k.lg === "nfl" && ["receiving_yards", "rushing_yards", "carries"].includes(k.stat)) {
+    const g = RAW["skill_grade.json"];
+    const m = g && g.markets && g.markets[k.stat];
+    if (!m) return null;
+    const row = (m.recent || []).find(
+      r => r.week === k.week && sameName(r.player, k.player));
+    if (!row || row.actual == null) return null;
     return settleLine(row.actual, k.line, k.side);
   }
 
