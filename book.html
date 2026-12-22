@@ -185,6 +185,9 @@
     font-family: var(--sans); background: none; border: 0; cursor: pointer;
     color: var(--debit); font-size: 0.8rem; padding: 0 0.2rem;
   }
+  .legnum { display: flex; gap: 0.3rem; align-items: baseline; margin-top: 0.3rem; }
+  .legnum input { width: 5rem; text-align: right; padding: 0.15rem 0.3rem; }
+  .legnum .plus { font-weight: 700; margin-right: 0.3rem; }
   .legprice { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }
   .legprice input { width: 5.4rem; text-align: right; }
   .addleg {
@@ -486,12 +489,11 @@ function callFor(table, proj, step) {
     bands = table.map(b => [b.lo, b.hi, b.resid || []]);
   }
   if (!bands.length) return null;
-  // A table whose bands collapsed cannot price anything - it happens on
-  // low-count stats, where the quantile cut repeats and a band ends up
-  // holding one placeholder value.
-  if (bands.some(b => !b[2] || b[2].length < 20)) return null;
   let r = bands[bands.length - 1][2];
   for (const [lo, hi, res] of bands) { if (lo < proj && proj <= hi) { r = res; break; } }
+  // Judge the band this projection lands in, not the whole table. A
+  // collapsed band elsewhere says nothing about this one.
+  if (!r || r.length < 20) return null;
   for (let n = Math.floor(proj / step) * step + step * 2; n >= step; n -= step) {
     const need = n - 0.5 - proj;
     let c = 0;
@@ -500,6 +502,47 @@ function callFor(table, proj, step) {
     if (q >= 0.5) return { n, q };
   }
   return null;
+}
+
+// P(stat reaches n), from the model's own miss distribution.
+//
+// Lets the number on a prop be moved: the threshold is not fixed when the
+// slate is built, it is just where the model first stops being more
+// likely than not. Nudge it and this says what that costs.
+function probAtLeast(residKey, proj, n) {
+  const t = (SLATE.residuals || {})[residKey];
+  if (!t || proj == null || n == null) return null;
+  let bands = [];
+  if (t.edges && t.resid) {
+    let lo = -Infinity;
+    t.resid.forEach((r, i) => {
+      const hi = i < t.edges.length ? t.edges[i] : Infinity;
+      bands.push([lo, hi, r]);
+      lo = hi;
+    });
+  } else if (Array.isArray(t)) {
+    bands = t.map(b => [b.lo, b.hi, b.resid || []]);
+  }
+  if (!bands.length) return null;
+  let r = bands[bands.length - 1][2];
+  for (const [lo, hi, res] of bands) { if (lo < proj && proj <= hi) { r = res; break; } }
+  if (!r || r.length < 20) return null;
+  const need = n - 0.5 - proj;
+  let c = 0;
+  for (const x of r) if (x > need) c++;
+  return c / r.length;
+}
+
+// Move a prop leg to a new threshold and reprice it.
+function setLegNumber(i, n) {
+  const l = S.slip[i];
+  if (!l || !l.k || l.k.proj == null) return;
+  const q = probAtLeast(l.k.resid, l.k.proj, n);
+  if (q == null) return;
+  l.k = { ...l.k, line: n - 0.5 };
+  l.q = q;
+  l.odds = fairOdds(q);
+  l.sel = n + "+";
 }
 
 function fairOdds(q) {
@@ -905,8 +948,15 @@ function drawSlip() {
         <div><span class="sel">${esc(l.sel)}</span>
           ${l.label ? `<span class="meta">${esc(l.label)}</span>` : ""}
           ${l.q != null ? `<span class="meta">model ${pct(l.q)}</span>` : ""}
-          ${l.k && l.k.proj != null
-            ? `<span class="meta">projection ${l.k.proj}</span>` : ""}</div>
+          ${l.k && l.k.proj != null && l.k.resid ? `
+            <div class="legnum">
+              <input type="number" step="${l.k.step || 1}" min="0"
+                     data-legnum="${i}" value="${(l.k.line || 0) + 0.5}"
+                     aria-label="Prop number for ${esc(l.label)}">
+              <span class="plus">+</span>
+              <span class="meta">projection ${l.k.proj}</span>
+            </div>` : ""}
+          </div>
         <div class="legprice">
           <input type="number" step="1" data-legodds="${i}" value="${l.odds}"
                  aria-label="Price for ${esc(l.sel)}">
@@ -1024,6 +1074,14 @@ document.addEventListener("input", e => {
   if (e.target.id === "q") { S.query = e.target.value; const p = e.target.selectionStart;
     render(); const n = document.getElementById("q"); if (n) { n.focus(); n.setSelectionRange(p, p); } }
   else if (e.target.id === "stake") { S.stake = Number(e.target.value) || 0; drawSlip(); restoreFocus("stake"); }
+  else if (e.target.hasAttribute("data-legnum")) {
+    const i = Number(e.target.dataset.legnum);
+    const v = Number(e.target.value);
+    if (Number.isFinite(v)) setLegNumber(i, v);
+    drawSlip();
+    const n = document.querySelector(`[data-legnum="${i}"]`);
+    if (n) { n.focus(); const q = n.value; n.value = ""; n.value = q; }
+  }
   else if (e.target.hasAttribute("data-legodds")) {
     const i = Number(e.target.dataset.legodds);
     S.slip[i].odds = Number(e.target.value) || 0;
@@ -1137,6 +1195,9 @@ function buildResiduals() {
     for (const k of Object.keys(nb.residuals)) out["nba:" + k] = nb.residuals[k];
   const hk = RAW["nhl_model.json"];
   if (hk && hk.residuals) out["nhl:shots"] = hk.residuals;
+  const sk = RAW["skill_model.json"];
+  if (sk && sk.residuals)
+    for (const k of Object.keys(sk.residuals)) out["nfl:" + k] = sk.residuals[k];
   return out;
 }
 
@@ -1211,7 +1272,8 @@ function buildSlate() {
       add("NHL", "Shots on goal", p.player + " · " + who, cs.n + "+", p.proj,
           cs.q, "projection " + p.proj,
           { t: "prop", lg: "nhl", date: hk.date, player: p.player,
-            stat: "shots", proj: p.proj, line: cs.n - 0.5, side: "over" });
+            stat: "shots", proj: p.proj, resid: "nhl:shots", step: 1,
+            line: cs.n - 0.5, side: "over" });
     if (p.p_goal)
       add("NHL", "Anytime goal", who, "Yes", null, p.p_goal, "",
           { t: "atleast", lg: "nhl", date: hk.date, player: p.player,
@@ -1242,6 +1304,7 @@ function buildSlate() {
         "projection " + p.proj + " · season avg " + p.season_avg,
         { t: "prop", lg: "nfl", season: sk.season, week: sk.week,
           player: p.player, stat: p.market, proj: p.proj,
+          resid: "nfl:" + p.market, step: p.market === "carries" ? 1 : 5,
           line: ck.n - 0.5, side: "over" });
   }
 
