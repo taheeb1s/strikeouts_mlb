@@ -1,5 +1,5 @@
 {
- "graded": 29,
+ "graded": 31,
  "weeks": [
   12,
   13,
@@ -8,17 +8,41 @@
  ],
  "markets": {
   "completions": {
-   "mae": 5.4,
-   "bias": -0.193,
-   "actual_mean": 20.07
+   "mae": 5.419,
+   "bias": -0.013,
+   "actual_mean": 19.94
   },
   "passing_yards": {
-   "mae": 62.4,
-   "bias": -3.862,
-   "actual_mean": 227.31
+   "mae": 64.581,
+   "bias": -0.948,
+   "actual_mean": 224.39
   }
  },
  "recent": [
+  {
+   "week": 15,
+   "player": "Patrick Mahomes",
+   "completions": [
+    21.3,
+    13.0
+   ],
+   "passing_yards": [
+    246.5,
+    109.0
+   ]
+  },
+  {
+   "week": 15,
+   "player": "Tommy DeVito",
+   "completions": [
+    19.9,
+    23.0
+   ],
+   "passing_yards": [
+    200.1,
+    255.0
+   ]
+  },
   {
    "week": 15,
    "player": "Jared Goff",
@@ -368,5 +392,5 @@
    ]
   }
  ],
- "generated_at": "2026-12-21T19:36:55+00:00"
+ "generated_at": "2026-12-22T12:18:30+00:00"
 }

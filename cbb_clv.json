@@ -1,5 +1,5 @@
 {
- "graded": 201,
+ "graded": 200,
  "dates": [
   "2026-11-29",
   "2026-12-04",
@@ -8,11 +8,11 @@
   "2026-12-20",
   "2026-12-21"
  ],
- "moved": 189,
+ "moved": 188,
  "toward_model": 103,
- "clv_rate": 0.545,
- "avg_move_toward": 0.086,
- "avg_edge": 4.21,
+ "clv_rate": 0.5479,
+ "avg_move_toward": 0.088,
+ "avg_edge": 4.16,
  "name_rate": 0.997,
  "by_edge": [
   {
@@ -35,9 +35,9 @@
   },
   {
    "band": "over 7 pts",
-   "n": 36,
+   "n": 35,
    "toward": 18,
-   "rate": 0.5
+   "rate": 0.514
   }
  ],
  "recent": [
@@ -360,16 +360,6 @@
    "close": -1.5,
    "side": "home",
    "toward": null
-  },
-  {
-   "date": "2026-12-21",
-   "away": "Prairie View",
-   "home": "Texas",
-   "model": 23.8,
-   "open": 38.8,
-   "close": 39.2,
-   "side": "away",
-   "toward": false
   },
   {
    "date": "2026-12-21",
@@ -1240,7 +1230,17 @@
    "close": 7.2,
    "side": "home",
    "toward": true
+  },
+  {
+   "date": "2026-12-19",
+   "away": "Sam Houston",
+   "home": "Utah",
+   "model": -2.3,
+   "open": 4.8,
+   "close": 4.7,
+   "side": "away",
+   "toward": true
   }
  ],
- "generated_at": "2026-12-21T19:36:56+00:00"
+ "generated_at": "2026-12-22T12:18:32+00:00"
 }

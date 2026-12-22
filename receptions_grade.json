@@ -1,5 +1,5 @@
 {
- "graded": 1414,
+ "graded": 1429,
  "weeks": [
   6,
   7,
@@ -12,40 +12,40 @@
   14,
   15
  ],
- "model_mae": 1.537,
- "naive_mae": 1.559,
- "gap": 0.022,
+ "model_mae": 1.535,
+ "naive_mae": 1.556,
+ "gap": 0.021,
  "se": 1.1,
  "market_mae": 1.43,
- "floor_hit": 0.7093,
- "floor_hit_naive": 0.6386,
- "at_least_2": 0.7079,
+ "floor_hit": 0.7096,
+ "floor_hit_naive": 0.6382,
+ "at_least_2": 0.7068,
  "bet": {
-  "n": 1411,
-  "raw": 0.5379,
+  "n": 1426,
+  "raw": 0.5372,
   "floored": 0.5245,
-  "floored_under_share": 0.9745,
-  "always_under": 0.523,
+  "floored_under_share": 0.9748,
+  "always_under": 0.5231,
   "break_even": 0.524
  },
  "by_pos": [
   {
    "pos": "WR",
-   "n": 759,
-   "model": 1.622,
-   "naive": 1.577
+   "n": 767,
+   "model": 1.618,
+   "naive": 1.574
   },
   {
    "pos": "TE",
-   "n": 360,
-   "model": 1.494,
-   "naive": 1.572
+   "n": 364,
+   "model": 1.489,
+   "naive": 1.566
   },
   {
    "pos": "RB",
-   "n": 295,
-   "model": 1.369,
-   "naive": 1.495
+   "n": 298,
+   "model": 1.376,
+   "naive": 1.497
   }
  ],
  "recent": [
@@ -395,6 +395,14 @@
   },
   {
    "week": 15,
+   "player": "Cyrus Allen",
+   "pos": "WR",
+   "proj": 1.3,
+   "actual": 1,
+   "err": 0.3
+  },
+  {
+   "week": 15,
    "player": "D'Andre Swift",
    "pos": "RB",
    "proj": 2.7,
@@ -464,6 +472,14 @@
    "proj": 1.4,
    "actual": 0,
    "err": 1.4
+  },
+  {
+   "week": 15,
+   "player": "DeMario Douglas",
+   "pos": "WR",
+   "proj": 2.6,
+   "actual": 2,
+   "err": 0.6
   },
   {
    "week": 15,
@@ -555,6 +571,14 @@
   },
   {
    "week": 15,
+   "player": "Eli Raridon",
+   "pos": "TE",
+   "proj": 2.2,
+   "actual": 3,
+   "err": -0.8
+  },
+  {
+   "week": 15,
    "player": "Elic Ayomanor",
    "pos": "WR",
    "proj": 1.3,
@@ -576,6 +600,14 @@
    "proj": 4.0,
    "actual": 2,
    "err": 2.0
+  },
+  {
+   "week": 15,
+   "player": "Emmett Johnson",
+   "pos": "RB",
+   "proj": 2.5,
+   "actual": 0,
+   "err": 2.5
   },
   {
    "week": 15,
@@ -640,6 +672,14 @@
    "proj": 4.9,
    "actual": 7,
    "err": -2.1
+  },
+  {
+   "week": 15,
+   "player": "Hunter Henry",
+   "pos": "TE",
+   "proj": 2.7,
+   "actual": 5,
+   "err": -2.3
   },
   {
    "week": 15,
@@ -859,6 +899,14 @@
   },
   {
    "week": 15,
+   "player": "Josh Downs",
+   "pos": "WR",
+   "proj": 3.7,
+   "actual": 1,
+   "err": 2.7
+  },
+  {
+   "week": 15,
    "player": "Josh Jacobs",
    "pos": "RB",
    "proj": 2.5,
@@ -931,6 +979,14 @@
   },
   {
    "week": 15,
+   "player": "Kenneth Walker III",
+   "pos": "RB",
+   "proj": 2.8,
+   "actual": 1,
+   "err": 1.8
+  },
+  {
+   "week": 15,
    "player": "Kenyon Sadiq",
    "pos": "TE",
    "proj": 1.9,
@@ -979,6 +1035,14 @@
   },
   {
    "week": 15,
+   "player": "Kyle Williams",
+   "pos": "WR",
+   "proj": 0.9,
+   "actual": 1,
+   "err": -0.1
+  },
+  {
+   "week": 15,
    "player": "Kyren Williams",
    "pos": "RB",
    "proj": 2.4,
@@ -1008,6 +1072,14 @@
    "proj": 4.0,
    "actual": 6,
    "err": -2.0
+  },
+  {
+   "week": 15,
+   "player": "Mack Hollins",
+   "pos": "WR",
+   "proj": 3.3,
+   "actual": 5,
+   "err": -1.7
   },
   {
    "week": 15,
@@ -1155,6 +1227,14 @@
   },
   {
    "week": 15,
+   "player": "Noah Gray",
+   "pos": "TE",
+   "proj": 2.0,
+   "actual": 2,
+   "err": 0.0
+  },
+  {
+   "week": 15,
    "player": "Omar Cooper Jr.",
    "pos": "WR",
    "proj": 3.8,
@@ -1227,6 +1307,14 @@
   },
   {
    "week": 15,
+   "player": "Rashee Rice",
+   "pos": "WR",
+   "proj": 4.2,
+   "actual": 2,
+   "err": 2.2
+  },
+  {
+   "week": 15,
    "player": "Rashid Shaheed",
    "pos": "WR",
    "proj": 2.1,
@@ -1240,6 +1328,14 @@
    "proj": 2.0,
    "actual": 0,
    "err": 2.0
+  },
+  {
+   "week": 15,
+   "player": "Rhamondre Stevenson",
+   "pos": "RB",
+   "proj": 2.6,
+   "actual": 4,
+   "err": -1.4
   },
   {
    "week": 15,
@@ -1264,6 +1360,14 @@
    "proj": 3.2,
    "actual": 5,
    "err": -1.8
+  },
+  {
+   "week": 15,
+   "player": "Romeo Doubs",
+   "pos": "WR",
+   "proj": 1.8,
+   "actual": 3,
+   "err": -1.2
   },
   {
    "week": 15,
@@ -1419,6 +1523,14 @@
   },
   {
    "week": 15,
+   "player": "Travis Kelce",
+   "pos": "TE",
+   "proj": 4.3,
+   "actual": 5,
+   "err": -0.7
+  },
+  {
+   "week": 15,
    "player": "Tre Tucker",
    "pos": "WR",
    "proj": 3.0,
@@ -1515,6 +1627,14 @@
   },
   {
    "week": 15,
+   "player": "Xavier Worthy",
+   "pos": "WR",
+   "proj": 1.9,
+   "actual": 1,
+   "err": 0.9
+  },
+  {
+   "week": 15,
    "player": "Zachariah Branch",
    "pos": "WR",
    "proj": 1.7,
@@ -1528,127 +1648,7 @@
    "proj": 1.9,
    "actual": 1,
    "err": 0.9
-  },
-  {
-   "week": 15,
-   "player": "Zay Flowers",
-   "pos": "WR",
-   "proj": 5.0,
-   "actual": 6,
-   "err": -1.0
-  },
-  {
-   "week": 14,
-   "player": "AJ Barner",
-   "pos": "TE",
-   "proj": 2.9,
-   "actual": 1,
-   "err": 1.9
-  },
-  {
-   "week": 14,
-   "player": "Aaron Jones",
-   "pos": "RB",
-   "proj": 1.8,
-   "actual": 3,
-   "err": -1.2
-  },
-  {
-   "week": 14,
-   "player": "Adonai Mitchell",
-   "pos": "WR",
-   "proj": 2.9,
-   "actual": 1,
-   "err": 1.9
-  },
-  {
-   "week": 14,
-   "player": "Alvin Kamara",
-   "pos": "RB",
-   "proj": 2.3,
-   "actual": 1,
-   "err": 1.3
-  },
-  {
-   "week": 14,
-   "player": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "proj": 6.2,
-   "actual": 10,
-   "err": -3.8
-  },
-  {
-   "week": 14,
-   "player": "Ashton Dulin",
-   "pos": "WR",
-   "proj": 1.0,
-   "actual": 1,
-   "err": 0.0
-  },
-  {
-   "week": 14,
-   "player": "Ashton Jeanty",
-   "pos": "RB",
-   "proj": 4.3,
-   "actual": 4,
-   "err": 0.3
-  },
-  {
-   "week": 14,
-   "player": "Austin Ekeler",
-   "pos": "RB",
-   "proj": 1.9,
-   "actual": 1,
-   "err": 0.9
-  },
-  {
-   "week": 14,
-   "player": "Bhayshul Tuten",
-   "pos": "RB",
-   "proj": 2.6,
-   "actual": 0,
-   "err": 2.6
-  },
-  {
-   "week": 14,
-   "player": "Bijan Robinson",
-   "pos": "RB",
-   "proj": 3.0,
-   "actual": 3,
-   "err": -0.0
-  },
-  {
-   "week": 14,
-   "player": "Blake Corum",
-   "pos": "RB",
-   "proj": 1.8,
-   "actual": 1,
-   "err": 0.8
-  },
-  {
-   "week": 14,
-   "player": "Bo Melton",
-   "pos": "WR",
-   "proj": 1.0,
-   "actual": 0,
-   "err": 1.0
-  },
-  {
-   "week": 14,
-   "player": "Braelon Allen",
-   "pos": "RB",
-   "proj": 1.4,
-   "actual": 1,
-   "err": 0.4
-  },
-  {
-   "week": 14,
-   "player": "Breece Hall",
-   "pos": "RB",
-   "proj": 2.1,
-   "actual": 3,
-   "err": -0.9
   }
  ],
- "generated_at": "2026-12-21T19:36:16+00:00"
+ "generated_at": "2026-12-22T12:18:00+00:00"
 }
