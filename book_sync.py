@@ -73,16 +73,36 @@ def build_slate():
             "q": round(prob, 4) if prob is not None else None,
             "x": extra, "k": key})
 
+    # Both sides of a game, not just the one the model likes.
+    #
+    # The model's confidence in its pick implies the other team's chance
+    # too, and that side is worth posting: an underdog the model gives 22%
+    # is a bet at better than +355, and that is where a price is most
+    # often wrong. The row says which side the model is actually on.
+    def both_sides(sport, lg, g, extra, key_extra):
+        pick, conf = g.get("pick"), g.get("confidence")
+        if not pick or conf is None:
+            return
+        other = g["away"] if pick == g["home"] else g["home"]
+        pm = g.get("pred_margin")
+        for team, q in ((pick, conf), (other, 1.0 - conf)):
+            # pred_margin is the home side's. Read it from whichever team
+            # the row is for, so +6 always means "wins by about six".
+            margin = (pm if pm is None or team == g["home"] else -pm)
+            add(sport, "Moneyline", f"{g['away']} at {g['home']}", team,
+                margin, q,
+                (extra + " · " if extra else "")
+                + ("model's pick" if team == pick else "against the model"),
+                {"t": "game", "lg": lg, "home": g["home"], "away": g["away"],
+                 "side": team, **key_extra})
+
     mb = try_fetch("mbb_games.json")
     if mb:
         for g in mb.get("games", []):
-            if not g.get("pick"):
-                continue
-            add("CBB", "Moneyline", f"{g['away']} at {g['home']}", g["pick"],
-                g.get("pred_margin"), g.get("confidence"),
-                f"market {g['mkt_margin']:+.1f}" if g.get("mkt_margin") is not None else "",
-                {"t": "game", "lg": "mbb", "date": g["date"],
-                 "home": g["home"], "away": g["away"], "side": g["pick"]})
+            both_sides("CBB", "mbb", g,
+                       f"market {g['mkt_margin']:+.1f}"
+                       if g.get("mkt_margin") is not None else "",
+                       {"date": g["date"]})
 
     for fname, sport, lg in (("nfl_games.json", "NFL", "nfl"),
                              ("cfb_games.json", "CFB", "cfb")):
@@ -90,13 +110,8 @@ def build_slate():
         if not d:
             continue
         for g in d.get("games", []):
-            if not g.get("pick"):
-                continue
-            add(sport, "Moneyline", f"{g['away']} at {g['home']}", g["pick"],
-                g.get("pred_margin"), g.get("confidence"), "",
-                {"t": "game", "lg": lg, "season": g.get("season"),
-                 "week": g.get("week"), "home": g["home"], "away": g["away"],
-                 "side": g["pick"]})
+            both_sides(sport, lg, g, "",
+                       {"season": g.get("season"), "week": g.get("week")})
 
     # NBA props are projections, not overs and unders.
     #
