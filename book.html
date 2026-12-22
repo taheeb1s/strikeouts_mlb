@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Book — paper betting ledger</title>
+<meta name="claude:search" content="A paper betting ledger for a multi-sport projection model. You pick a selection from a frozen slate of model picks across college basketball, NBA, NHL and NFL, type in the price you were offered, set a stake, and place it as a single or a parlay. The ledger tracks a running bankroll, settles bets you mark won or lost, and shows model probability against the implied probability of the price you entered. Styled as a ruled accounting book rather than a sportsbook.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FCFCFD;
+    --pane: #F3F5F9;
+    --rule: #C9CEDA;
+    --rule-soft: #E4E8F0;
+    --ink: #000000;
+    --ink-soft: #55596A;
+    --royal: #003DA5;
+    --credit: #0B6B3A;
+    --debit: #C8102E;
+    --serif: "Spectral", Georgia, serif;
+    --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper); color: var(--ink);
+    font-family: var(--serif); font-size: 16px; line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .num { font-variant-numeric: tabular-nums lining-nums; }
+
+  /* ---------- the standing of the book ---------- */
+  .standing {
+    border-bottom: 2px solid var(--ink);
+    padding: 1.4rem 1.5rem 1rem;
+    display: grid; gap: 1.5rem;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+  .standing h1 {
+    margin: 0; font-weight: 700; font-size: 1.6rem; letter-spacing: -0.01em;
+  }
+  .standing .sub {
+    font-family: var(--sans); font-size: 0.8rem; color: var(--ink-soft);
+    margin-top: 0.2rem;
+  }
+  .balance { display: flex; gap: 2rem; flex-wrap: wrap; }
+  .fig { text-align: right; }
+  .fig dt {
+    font-family: var(--sans); font-size: 0.7rem; color: var(--ink-soft);
+    letter-spacing: 0.02em;
+  }
+  .fig dd {
+    margin: 0.1rem 0 0; font-size: 1.5rem; font-weight: 600;
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+  .fig dd.lead { font-size: 2.3rem; font-weight: 700; line-height: 1; }
+  .up { color: var(--credit); }
+  .down { color: var(--debit); }
+
+  /* bankroll trace — only drawn once there is something to trace */
+  /* The balance trace sits with the figures it belongs to, not across the
+     whole page — it is a footnote to the balance, not a headline. */
+  .storednote {
+    font-family: var(--sans); font-size: 0.76rem; color: var(--ink-soft);
+    margin: 0.35rem 0 0; display: flex; align-items: center; gap: 0.4rem;
+  }
+  .storednote.warn { color: var(--debit); }
+  .storednote input { width: 6rem; padding: 0.15rem 0.35rem; font-size: 0.8rem; }
+  .linky {
+    background: none; border: 0; padding: 0; cursor: pointer;
+    color: var(--royal); font: inherit; text-decoration: underline;
+  }
+  .linky:focus-visible { outline: 2px solid var(--royal); outline-offset: 2px; }
+  .pagenote {
+    font-family: var(--sans); font-size: 0.78rem; color: var(--credit);
+    margin: 0.3rem 0 0; min-height: 1em;
+  }
+  .pagenote.warn { color: var(--debit); }
+  .trace { grid-column: 2; justify-self: end; width: min(22rem, 100%); }
+  .trace:empty { display: none; }
+  .trace svg { display: block; width: 100%; height: 34px; overflow: visible; }
+  .trace figcaption {
+    font-family: var(--sans); font-size: 0.7rem; color: var(--ink-soft);
+    text-align: right; margin-top: 0.15rem;
+  }
+
+  /* ---------- tabs ---------- */
+  nav.tabs {
+    display: flex; gap: 0; border-bottom: 1px solid var(--rule);
+    padding: 0 1.5rem; background: var(--paper);
+    position: sticky; top: 0; z-index: 5;
+  }
+  nav.tabs button {
+    font-family: var(--sans); font-size: 0.9rem; font-weight: 500;
+    background: none; border: 0; border-bottom: 2px solid transparent;
+    padding: 0.7rem 0.1rem; margin-right: 1.6rem; cursor: pointer;
+    color: var(--ink-soft);
+  }
+  nav.tabs button[aria-selected="true"] {
+    color: var(--ink); border-bottom-color: var(--royal);
+  }
+  nav.tabs button:focus-visible { outline: 2px solid var(--royal); outline-offset: 2px; }
+  nav.tabs .count {
+    font-variant-numeric: tabular-nums; color: var(--ink-soft);
+    font-size: 0.78rem; margin-left: 0.3rem;
+  }
+
+  main { padding: 1.3rem 1.5rem 11rem; max-width: 1180px; }
+  /* The slip is anchored bottom-right. Without a gutter it sits on top of
+     the Fair price and Projection columns, which are the two the slate
+     exists to show. */
+  @media (min-width: 62rem) {
+    main { padding-right: 28rem; max-width: none; }
+  }
+
+  /* ---------- filters ---------- */
+  .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.9rem; }
+  .chip {
+    font-family: var(--sans); font-size: 0.8rem;
+    border: 1px solid var(--rule); background: var(--paper);
+    padding: 0.3rem 0.7rem; cursor: pointer; color: var(--ink-soft);
+  }
+  .chip[aria-pressed="true"] {
+    background: var(--royal); border-color: var(--royal); color: #fff;
+  }
+  .chip:focus-visible { outline: 2px solid var(--royal); outline-offset: 2px; }
+  input[type="search"], input[type="text"], input[type="number"] {
+    font-family: var(--sans); font-size: 0.9rem;
+    border: 1px solid var(--rule); background: #fff;
+    padding: 0.4rem 0.6rem; color: var(--ink);
+  }
+  input:focus-visible { outline: 2px solid var(--royal); outline-offset: 1px; }
+  .search-row { display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.8rem; flex-wrap: wrap; }
+  .search-row input[type="search"] { flex: 1 1 16rem; min-width: 0; }
+  .hint { font-family: var(--sans); font-size: 0.78rem; color: var(--ink-soft); }
+
+  /* ---------- ledger tables ---------- */
+  table { width: 100%; border-collapse: collapse; }
+  caption { text-align: left; font-family: var(--sans); font-size: 0.78rem;
+            color: var(--ink-soft); padding-bottom: 0.4rem; }
+  th {
+    font-family: var(--sans); font-size: 0.72rem; font-weight: 600;
+    color: var(--ink-soft); text-align: left; letter-spacing: 0.02em;
+    border-bottom: 1px solid var(--ink); padding: 0.35rem 0.5rem;
+    white-space: nowrap;
+  }
+  th.r, td.r { text-align: right; }
+  td {
+    border-bottom: 1px solid var(--rule-soft);
+    padding: 0.45rem 0.5rem; vertical-align: top;
+  }
+  tbody tr.pick { cursor: pointer; }
+  tbody tr.pick:hover td { background: var(--pane); }
+  tbody tr.pick:focus-within td { background: var(--pane); }
+  .sel { font-weight: 600; }
+  .meta { font-family: var(--sans); font-size: 0.76rem; color: var(--ink-soft); display: block; }
+  .mkt { font-family: var(--sans); font-size: 0.76rem; color: var(--royal); }
+  .q { font-variant-numeric: tabular-nums; font-weight: 600; }
+  /* The price is the number to act on, so it carries the weight. */
+  .fair { color: var(--royal); font-weight: 600; }
+
+  /* ---------- the slip ---------- */
+  .slip {
+    position: fixed; right: 0; bottom: 0; width: min(26rem, 100%);
+    background: #fff; border-top: 2px solid var(--ink); border-left: 1px solid var(--rule);
+    padding: 0.9rem 1.1rem 1.1rem; z-index: 20;
+    max-height: 72vh; overflow: auto;
+    box-shadow: 0 -2px 0 rgba(0,0,0,0.04);
+  }
+  .slip h2 { margin: 0 0 0.5rem; font-size: 1.05rem; font-weight: 700; }
+  .empty-slip { border-top-color: var(--rule); }
+  .empty-slip h2 { color: var(--ink-soft); font-weight: 600; font-size: 0.98rem; }
+  .empty-slip .hint { margin: 0 0 0.3rem; max-width: 34ch; }
+  .empty-slip .addleg { border-top: 0; padding-top: 0.2rem; }
+  .slip .leg {
+    border-bottom: 1px solid var(--rule-soft); padding: 0.45rem 0;
+    display: grid; grid-template-columns: 1fr auto; gap: 0.5rem; align-items: start;
+  }
+  .slip .leg .sel { font-size: 0.92rem; }
+  .slip .drop {
+    font-family: var(--sans); background: none; border: 0; cursor: pointer;
+    color: var(--debit); font-size: 0.8rem; padding: 0 0.2rem;
+  }
+  .legprice { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }
+  .legprice input { width: 5.4rem; text-align: right; }
+  .addleg {
+    display: flex; gap: 0.4rem; margin-top: 0.6rem; padding-top: 0.6rem;
+    border-top: 1px solid var(--rule-soft);
+  }
+  .addleg input[type="text"] { flex: 1 1 auto; min-width: 0; }
+  .addleg input[type="number"] { width: 5.4rem; text-align: right; }
+  .day-head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    gap: 1rem; border-bottom: 1px solid var(--ink); padding: 0 0.5rem 0.3rem;
+    margin-top: 1.8rem;
+  }
+  .day-head:first-of-type { margin-top: 0; }
+  .day-head h3 { margin: 0; font-size: 1.05rem; font-weight: 600; }
+  .day-head .tally { font-family: var(--sans); font-size: 0.82rem; }
+  .day-head .tally .num { font-weight: 600; }
+  .stakebar { display: flex; gap: 0.5rem; align-items: center; margin-top: 0.7rem; flex-wrap: wrap; }
+  .stakebar label { font-family: var(--sans); font-size: 0.78rem; color: var(--ink-soft); }
+  .stakebar input { width: 6.2rem; }
+  .verdict {
+    margin-top: 0.7rem; padding: 0.55rem 0.7rem; background: var(--pane);
+    border-left: 3px solid var(--royal); font-family: var(--sans); font-size: 0.82rem;
+  }
+  .verdict.bad { border-left-color: var(--debit); }
+  .verdict b { font-weight: 600; }
+  .actions { display: flex; gap: 0.5rem; margin-top: 0.8rem; flex-wrap: wrap; }
+  button.place, button.ghost {
+    font-family: var(--sans); font-size: 0.86rem; font-weight: 600;
+    padding: 0.5rem 0.9rem; cursor: pointer; border: 1px solid var(--royal);
+  }
+  button.place { background: var(--royal); color: #fff; }
+  button.ghost { background: none; color: var(--royal); }
+  button.place:disabled { background: var(--rule); border-color: var(--rule); color: #fff; cursor: not-allowed; }
+  button.place:focus-visible, button.ghost:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+  .settle { display: flex; gap: 0.3rem; }
+  .settle button {
+    font-family: var(--sans); font-size: 0.74rem; padding: 0.22rem 0.5rem;
+    border: 1px solid var(--rule); background: #fff; cursor: pointer; color: var(--ink-soft);
+  }
+  .settle button:hover { border-color: var(--ink); color: var(--ink); }
+  .settle button.danger {
+    border-color: var(--debit); color: var(--debit); font-weight: 600;
+  }
+  .settle button.danger:hover { background: var(--debit); color: #fff; }
+  .settle button:focus-visible { outline: 2px solid var(--royal); outline-offset: 1px; }
+
+  .stakecell {
+    width: 5.6rem; text-align: right; padding: 0.15rem 0.35rem;
+    border: 1px solid transparent; background: none;
+    font-family: var(--serif); font-size: 1rem; color: var(--ink);
+  }
+  .stakecell:hover { border-color: var(--rule); background: #fff; }
+  .stakecell:focus { border-color: var(--royal); background: #fff; outline: none; }
+  .empty {
+    border: 1px dashed var(--rule); padding: 1.6rem; text-align: center;
+    font-family: var(--sans); font-size: 0.88rem; color: var(--ink-soft);
+  }
+  .empty b { display: block; font-family: var(--serif); font-size: 1.1rem;
+             color: var(--ink); font-weight: 600; margin-bottom: 0.3rem; }
+
+  .note {
+    font-family: var(--sans); font-size: 0.8rem; color: var(--ink-soft);
+    border-left: 3px solid var(--rule); padding: 0.5rem 0.75rem;
+    margin: 1.1rem 0 0; max-width: 68ch;
+  }
+  fieldset { border: 1px solid var(--rule); padding: 0.9rem 1rem; margin: 0 0 1.2rem; }
+  legend { font-family: var(--sans); font-size: 0.8rem; font-weight: 600; padding: 0 0.4rem; }
+  .ownrow { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: flex-end; }
+  .ownrow label { font-family: var(--sans); font-size: 0.74rem; color: var(--ink-soft);
+                  display: flex; flex-direction: column; gap: 0.2rem; }
+  .ownrow input[type="text"] { min-width: 15rem; flex: 1 1 15rem; }
+
+  @media (max-width: 42rem) {
+    .standing { grid-template-columns: 1fr; gap: 0.9rem; padding: 1rem 1rem 0.8rem; }
+    .balance { gap: 1.2rem; }
+    .fig dd.lead { font-size: 1.9rem; }
+    main { padding: 1rem 1rem 6rem; }
+    nav.tabs { padding: 0 1rem; overflow-x: auto; }
+    .slip { width: 100%; }
+    td .hide-s { display: none; }
+  }
+  /* Too narrow for a side rail but too wide for the phone rules: drop the
+     slip to a full-width tray so it stops covering the table. Declared here,
+     after .slip, because media queries add no specificity - source order is
+     what decides. */
+  @media (max-width: 62rem) {
+    .slip { width: 100%; max-height: 60vh; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<header class="standing">
+  <div>
+    <h1>The Book</h1>
+    <p class="sub" id="built">Loading the slate…</p>
+    <p class="storednote" id="stored">Checking storage…</p>
+    <p class="pagenote" id="note"></p>
+  </div>
+  <dl class="balance" id="balance"></dl>
+  <div class="trace" id="trace"></div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" id="tab-slate" aria-selected="true" data-tab="slate">Slate<span class="count" id="c-slate"></span></button>
+  <button role="tab" id="tab-open" aria-selected="false" data-tab="open">Open<span class="count" id="c-open"></span></button>
+  <button role="tab" id="tab-settled" aria-selected="false" data-tab="settled">Ledger<span class="count" id="c-settled"></span></button>
+</nav>
+
+<main id="view"></main>
+<div id="slip"></div>
+
+<script>
+// ---------------------------------------------------------------------------
+// State. Session only, by choice - nothing is written to the browser's store.
+// A republish would otherwise wipe it mid-session, so the hot hooks at the
+// bottom hand it back across one.
+// ---------------------------------------------------------------------------
+let S = {
+  bank0: 1000,
+  bets: [],         // one per placed bet; also one document each in the db
+  slip: [],         // {label, sel, market, sport, q, odds}
+  tab: "slate",
+  sport: "CBB",
+  market: "",
+  query: "",
+  stake: 25,
+  asParlay: false,
+  confirmRemove: null,
+  own: { label: "", odds: -110 }
+};
+let SLATE = { built: "", markets: [] };
+let nextId = 1;
+
+// ---------------------------------------------------------------------------
+// Storage. Your ledger lives in this browser and goes nowhere else.
+//
+// That is the whole access-control story: two people opening this page each
+// get their own book, and neither can reach the other's, because the data
+// never leaves the device it was typed on. No accounts, no rules to get
+// wrong. The cost is that a ledger started on a laptop will not appear on a
+// phone - Export and Import move one across.
+// ---------------------------------------------------------------------------
+const STORE = "the-book-v1";
+let dbState = "connecting";   // connecting | ready | offline
+
+function today() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+function snap() { persist(); }
+
+function persist() {
+  if (dbState !== "ready") return;
+  try {
+    localStorage.setItem(STORE, JSON.stringify(
+      { bank0: S.bank0, bets: S.bets, nextId }));
+  } catch (_) {
+    // Quota, private browsing, or storage switched off. Say so rather than
+    // letting someone build a book that quietly evaporates.
+    dbState = "offline";
+    drawBalance();
+  }
+}
+// Named for what they do, so the rest of the page reads as it did before.
+function saveBet() { persist(); }
+function saveBook() { persist(); }
+function removeBet() { persist(); }
+
+function loadStored() {
+  let raw = null;
+  try {
+    raw = localStorage.getItem(STORE);
+    localStorage.setItem(STORE + "-probe", "1");
+    localStorage.removeItem(STORE + "-probe");
+    dbState = "ready";
+  } catch (_) {
+    dbState = "offline";
+    return;
+  }
+  if (!raw) return;
+  try {
+    const d = JSON.parse(raw);
+    if (Array.isArray(d.bets)) S.bets = d.bets;
+    if (typeof d.bank0 === "number") S.bank0 = d.bank0;
+    nextId = d.nextId || (S.bets.reduce((m, b) => Math.max(m, b.id), 0) + 1);
+  } catch (_) { /* unreadable: start clean rather than throw */ }
+}
+
+function exportLedger() {
+  const blob = new Blob([JSON.stringify(
+    { exported: new Date().toISOString(), bank0: S.bank0, bets: S.bets }, null, 1)],
+    { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "the-book-" + today() + ".json";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+
+function importLedger(file) {
+  const r = new FileReader();
+  r.onload = () => {
+    try {
+      const d = JSON.parse(r.result);
+      if (!Array.isArray(d.bets)) throw new Error("no bets");
+      // Merge rather than replace, and renumber what comes in, so an
+      // imported bet can never land on top of one already here.
+      const have = new Set(S.bets.map(
+        b => b.placed + "|" + b.legs.map(l => l.sel).join()));
+      let added = 0;
+      for (const b of d.bets) {
+        const key = b.placed + "|" + (b.legs || []).map(l => l.sel).join();
+        if (have.has(key)) continue;
+        S.bets.push({ ...b, id: nextId++ });
+        added++;
+      }
+      persist();
+      render();
+      note("Imported " + added + " bet" + (added === 1 ? "" : "s") + ".");
+    } catch (_) {
+      note("That file could not be read as a ledger.", true);
+    }
+  };
+  r.readAsText(file);
+}
+
+let noteTimer = null;
+function note(text, bad) {
+  const el = document.getElementById("note");
+  if (!el) return;
+  el.textContent = text;
+  el.className = "pagenote" + (bad ? " warn" : "");
+  clearTimeout(noteTimer);
+  noteTimer = setTimeout(() => {
+    el.textContent = "";
+    el.className = "pagenote";
+  }, 6000);
+}
+
+// ---------------------------------------------------------------------------
+// Prices. American in, everything else derived.
+// ---------------------------------------------------------------------------
+function decimal(american) {
+  const a = Number(american);
+  if (!a || Number.isNaN(a)) return null;
+  return a > 0 ? 1 + a / 100 : 1 + 100 / Math.abs(a);
+}
+function implied(american) {
+  const d = decimal(american);
+  return d ? 1 / d : null;
+}
+function profitOn(stake, american) {
+  const d = decimal(american);
+  return d ? stake * (d - 1) : 0;
+}
+function money(v) {
+  const s = Math.abs(v).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  return (v < 0 ? "−" : "") + s;
+}
+function signed(v) { return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(2); }
+function pct(q) { return q == null ? "—" : (q * 100).toFixed(1) + "%"; }
+function fmtPct(v) { return (v < 0 ? "−" : "") + Math.abs(v).toFixed(1) + "%"; }
+// A real minus sign, so prices line up with the P&L column rather than
+// sitting a pixel higher on a hyphen.
+// The price a bet would carry if the model were exactly right and the book
+// took nothing. This is the only defensible starting price: -110 is what a
+// point spread costs, and almost nothing here is a point spread. Defaulting
+// a 96% favourite to -110 claimed a 44-point edge that does not exist, and
+// multiplied five of them into a 24-to-1 parlay that is really even money.
+function fairOdds(q) {
+  if (q == null || q <= 0 || q >= 1) return -110;
+  return q < 0.5 ? Math.round(100 * (1 - q) / q)
+                 : -Math.round(100 * q / (1 - q));
+}
+
+function oddsLabel(a) { const n = Number(a); return n > 0 ? "+" + n : "−" + Math.abs(n); }
+
+// A parlay's model probability is the product of its legs, which assumes the
+// legs are independent. Two players in the same game are not, so the number
+// is optimistic there and the slip says so rather than quietly using it.
+function slipProb() {
+  if (!S.slip.length) return null;
+  let p = 1;
+  for (const l of S.slip) { if (l.q == null) return null; p *= l.q; }
+  return p;
+}
+// A parlay pays the product of its legs' decimal prices. Each leg carries
+// its own, so a hand-written leg at +250 and a model leg at -110 combine
+// properly instead of both being charged the same price.
+function parlayOdds() {
+  let d = 1;
+  for (const l of S.slip) d *= decimal(l.odds) || 1;
+  if (d <= 1) return -100000;
+  return d >= 2 ? Math.round((d - 1) * 100) : -Math.round(100 / (d - 1));
+}
+function sameGameRisk() {
+  const games = S.slip.map(l => (l.label.match(/\(([^)]*)\)/) || [])[1] || l.label);
+  return new Set(games).size < games.length;
+}
+
+// ---------------------------------------------------------------------------
+// The standing of the book
+// ---------------------------------------------------------------------------
+function settled() { return S.bets.filter(b => b.result); }
+function open() { return S.bets.filter(b => !b.result); }
+function staked() { return open().reduce((t, b) => t + b.stake, 0); }
+function pnl() {
+  return settled().reduce((t, b) => {
+    if (b.result === "won") return t + profitOn(b.stake, b.odds);
+    if (b.result === "lost") return t - b.stake;
+    return t;
+  }, 0);
+}
+function bankroll() { return S.bank0 + pnl() - staked(); }
+function record() {
+  const w = settled().filter(b => b.result === "won").length;
+  const l = settled().filter(b => b.result === "lost").length;
+  const p = settled().filter(b => b.result === "push").length;
+  return { w, l, p };
+}
+
+function drawBalance() {
+  const P = pnl(), r = record(), turnover = settled().reduce((t, b) => t + b.stake, 0);
+  const roi = turnover ? P / turnover : null;
+  const cls = P > 0 ? "up" : P < 0 ? "down" : "";
+  document.getElementById("balance").innerHTML = `
+    <div class="fig"><dt>Balance</dt><dd class="lead num">${money(bankroll())}</dd></div>
+    <div class="fig"><dt>At stake</dt><dd class="num">${money(staked())}</dd></div>
+    <div class="fig"><dt>Profit and loss</dt><dd class="num ${cls}">${signed(P)}</dd></div>
+    <div class="fig"><dt>Return on turnover</dt><dd class="num ${cls}">${roi == null ? "—" : fmtPct(roi * 100)}</dd></div>
+    <div class="fig"><dt>Record</dt><dd class="num">${r.w}&ndash;${r.l}${r.p ? "&ndash;" + r.p : ""}</dd></div>`;
+  const stored = document.getElementById("stored");
+  if (stored) {
+    const controls = `opening balance
+      <input type="number" id="bank0" step="1" value="${S.bank0}">
+      <button class="linky" id="export">Export</button>
+      <label class="linky" for="importfile">Import</label>
+      <input type="file" id="importfile" accept="application/json,.json" hidden>`;
+    stored.innerHTML = dbState === "ready"
+      ? `Saved in this browser &middot; ${controls}`
+      : dbState === "connecting"
+      ? "Checking storage&hellip;"
+      : `This browser will not save &mdash; the ledger is gone on reload &middot; ${controls}`;
+    stored.className = dbState === "offline" ? "storednote warn" : "storednote";
+  }
+  document.getElementById("c-open").textContent = open().length ? " " + open().length : "";
+  document.getElementById("c-settled").textContent = settled().length ? " " + settled().length : "";
+  drawTrace();
+}
+
+// The running balance after each settled bet. Drawn only once there are two
+// points to join, because a single dot is not a trace of anything.
+function drawTrace() {
+  const el = document.getElementById("trace");
+  const done = settled();
+  // Three points joined by two lines is not a trend, it is a zigzag. Wait
+  // until there is enough settled to be worth looking at.
+  if (done.length < 5) { el.innerHTML = ""; return; }
+  let bal = S.bank0;
+  const pts = [bal];
+  for (const b of done) {
+    if (b.result === "won") bal += profitOn(b.stake, b.odds);
+    else if (b.result === "lost") bal -= b.stake;
+    pts.push(bal);
+  }
+  const lo = Math.min(...pts), hi = Math.max(...pts), span = hi - lo || 1;
+  const W = 1000, H = 42;
+  const d = pts.map((v, i) => {
+    const x = (i / (pts.length - 1)) * W;
+    const y = H - ((v - lo) / span) * H;
+    return (i ? "L" : "M") + x.toFixed(1) + " " + y.toFixed(1);
+  }).join(" ");
+  const last = pts[pts.length - 1];
+  const col = last >= S.bank0 ? "var(--credit)" : "var(--debit)";
+  const zeroY = H - ((S.bank0 - lo) / span) * H;
+  el.innerHTML = `<figure style="margin:0">
+    <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"
+      role="img" aria-label="Running balance after each of ${done.length} settled bets, ${money(last)} now">
+    <line x1="0" y1="${zeroY.toFixed(1)}" x2="${W}" y2="${zeroY.toFixed(1)}"
+      stroke="var(--rule)" stroke-width="1" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>
+    <path d="${d}" fill="none" stroke="${col}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <figcaption>balance over ${done.length} settled bets, opened at ${money(S.bank0)}</figcaption>
+  </figure>`;
+}
+
+// ---------------------------------------------------------------------------
+// Views
+// ---------------------------------------------------------------------------
+function sports() { return [...new Set(SLATE.markets.map(m => m.s))]; }
+function marketsFor(sport) {
+  return [...new Set(SLATE.markets.filter(m => m.s === sport).map(m => m.m))];
+}
+function matches() {
+  const q = S.query.trim().toLowerCase();
+  return SLATE.markets.filter(m =>
+    m.s === S.sport &&
+    (!S.market || m.m === S.market) &&
+    (!q || (m.l + " " + m.sel + " " + m.m).toLowerCase().includes(q)));
+}
+
+function slateView() {
+  const rows = matches();
+  const shown = rows.slice(0, 250);
+  const chips = sports().map(s =>
+    `<button class="chip" data-sport="${s}" aria-pressed="${s === S.sport}">${s}</button>`).join("");
+  const mchips = marketsFor(S.sport).map(m =>
+    `<button class="chip" data-market="${m}" aria-pressed="${m === S.market}">${m}</button>`).join("");
+  return `
+    <div class="filters">${chips}</div>
+    <div class="filters">
+      <button class="chip" data-market="" aria-pressed="${S.market === ""}">All markets</button>${mchips}
+    </div>
+    <div class="search-row">
+      <input type="search" id="q" placeholder="Find a team or player" value="${esc(S.query)}">
+      <span class="hint">${rows.length} selection${rows.length === 1 ? "" : "s"}${
+        rows.length > shown.length ? ` · showing the first ${shown.length}` : ""}</span>
+    </div>
+    ${rows.length ? `
+    <table>
+      <caption>Click a row to add it to the slip. Fair price is what the
+        model's probability is worth with nothing taken out &mdash; beat it and
+        the bet is value, fall short of it and it is not.</caption>
+      <thead><tr>
+        <th>Selection</th><th class="hide-s">Market</th>
+        <th class="r">Model</th><th class="r">Fair price</th>
+        <th class="r">Projection</th>
+      </tr></thead>
+      <tbody>${shown.map((m, i) => `
+        <tr class="pick" tabindex="0" data-add="${SLATE.markets.indexOf(m)}">
+          <td><span class="sel">${esc(m.sel)}</span>
+              <span class="meta">${esc(m.l)}</span></td>
+          <td class="hide-s"><span class="mkt">${esc(m.m)}</span></td>
+          <td class="r q">${pct(m.q)}</td>
+          <td class="r num fair">${m.q == null ? "—" : oddsLabel(fairOdds(m.q))}</td>
+          <td class="r num">${m.p == null ? "—" : m.p}
+              ${m.x ? `<span class="meta">${esc(m.x)}</span>` : ""}</td>
+        </tr>`).join("")}
+      </tbody>
+    </table>` : `<div class="empty"><b>Nothing matches</b>
+        Clear the search, or pick another sport.</div>`}
+    <p class="note">Read live from this site, so it shows whatever the
+      model published this morning. Finished bets settle themselves when you
+      open the page; anything the published results no longer cover stays for
+      you to mark by hand.</p>`;
+}
+
+function openView() {
+  const rows = open();
+  if (!rows.length) return `<div class="empty"><b>Nothing open</b>
+    Pick something from the slate and set a stake. Placed bets wait here until you settle them.</div>`;
+  return `
+    <table id="open-table">
+      <caption>Mark each bet when it finishes. Stakes are already out of the balance.</caption>
+      <thead><tr>
+        <th>Bet</th><th class="r">Price</th><th class="r">Stake</th>
+        <th class="r">Returns</th><th class="r">Model</th><th></th>
+      </tr></thead>
+      <tbody>${rows.map(b => `
+        <tr>
+          <td>${legHTML(b)}</td>
+          <td class="r num">${oddsLabel(b.odds)}</td>
+          <td class="r"><input type="number" class="stakecell num" min="0" step="1"
+                 data-stake="${b.id}" value="${b.stake}"
+                 aria-label="Stake on ${esc(b.legs[0].sel)}"></td>
+          <td class="r num up">${(b.stake + profitOn(b.stake, b.odds)).toFixed(2)}</td>
+          <td class="r q">${pct(b.q)}</td>
+          <td class="r"><span class="settle">
+            <button data-settle="${b.id}" data-r="won">Won</button>
+            <button data-settle="${b.id}" data-r="lost">Lost</button>
+            <button data-settle="${b.id}" data-r="push">Push</button>
+            ${S.confirmRemove === b.id
+              ? `<button class="danger" data-void="${b.id}">Really remove</button>
+                 <button data-keep="1">Keep</button>`
+              : `<button data-ask="${b.id}" aria-label="Remove this bet">Remove</button>`}
+          </span></td>
+        </tr>`).join("")}
+      </tbody>
+    </table>`;
+}
+
+function dayLabel(d) {
+  const t = today();
+  if (d === t) return "Today";
+  const y = new Date(Date.now() - 864e5);
+  const ys = `${y.getFullYear()}-${String(y.getMonth() + 1).padStart(2, "0")}-${String(y.getDate()).padStart(2, "0")}`;
+  if (d === ys) return "Yesterday";
+  const [Y, M, D] = d.split("-").map(Number);
+  return new Date(Y, M - 1, D).toLocaleDateString(undefined,
+    { weekday: "short", day: "numeric", month: "short" });
+}
+
+function betPL(b) {
+  if (b.result === "won") return profitOn(b.stake, b.odds);
+  if (b.result === "lost") return -b.stake;
+  return 0;
+}
+
+function settledView() {
+  const done = settled();
+  if (!done.length) return `<div class="empty"><b>Nothing settled</b>
+    Once you mark a bet won or lost it lands here, filed under the day you placed it.</div>`;
+
+  // Group by the day the bet was placed, newest day first.
+  const days = {};
+  for (const b of done) (days[b.day || "undated"] ||= []).push(b);
+  const order = Object.keys(days).sort().reverse();
+
+  const byMarket = {};
+  for (const b of done) {
+    const k = b.legs.length > 1 ? "Parlays" : (b.legs[0].market || "Written by hand");
+    const e = (byMarket[k] ||= { n: 0, w: 0, stake: 0, ret: 0 });
+    e.n++; e.stake += b.stake; e.ret += betPL(b);
+    if (b.result === "won") e.w++;
+  }
+
+  const blocks = order.map(day => {
+    const rows = days[day].slice().reverse();
+    const pl = rows.reduce((t, b) => t + betPL(b), 0);
+    const turn = rows.reduce((t, b) => t + b.stake, 0);
+    const w = rows.filter(b => b.result === "won").length;
+    const l = rows.filter(b => b.result === "lost").length;
+    const pu = rows.filter(b => b.result === "push").length;
+    return `
+      <div class="day-head">
+        <h3>${esc(dayLabel(day))}</h3>
+        <span class="tally">${w}&ndash;${l}${pu ? "&ndash;" + pu : ""} ·
+          ${money(turn)} staked ·
+          <span class="num ${pl > 0 ? "up" : pl < 0 ? "down" : ""}">${signed(pl)}</span></span>
+      </div>
+      <table>
+        <thead><tr>
+          <th>Bet</th><th class="r">Price</th><th class="r">Stake</th>
+          <th class="r">Result</th><th class="r">P&amp;L</th><th></th>
+        </tr></thead>
+        <tbody>${rows.map(b => {
+          const v = betPL(b);
+          return `<tr>
+            <td>${legHTML(b)}</td>
+            <td class="r num">${oddsLabel(b.odds)}</td>
+            <td class="r num">${b.stake.toFixed(2)}</td>
+            <td class="r"><span class="meta" style="display:inline">${b.result}</span></td>
+            <td class="r num ${v > 0 ? "up" : v < 0 ? "down" : ""}">${signed(v)}</td>
+            <td class="r"><span class="settle">
+              <button data-unsettle="${b.id}">Reopen</button></span></td>
+          </tr>`; }).join("")}
+        </tbody>
+      </table>`;
+  }).join("");
+
+  return `
+    <div id="settled-table">${blocks}</div>
+    <table style="margin-top:2rem">
+      <caption>By market, across every day &mdash; where the money actually went.</caption>
+      <thead><tr><th>Market</th><th class="r">Bets</th><th class="r">Won</th>
+        <th class="r">Turnover</th><th class="r">P&amp;L</th><th class="r">Return</th></tr></thead>
+      <tbody>${Object.entries(byMarket)
+        .sort((a, b) => b[1].n - a[1].n).map(([k, e]) => `
+        <tr><td>${esc(k)}</td><td class="r num">${e.n}</td>
+          <td class="r num">${e.w}</td>
+          <td class="r num">${e.stake.toFixed(2)}</td>
+          <td class="r num ${e.ret > 0 ? "up" : e.ret < 0 ? "down" : ""}">${signed(e.ret)}</td>
+          <td class="r num">${e.stake ? fmtPct(e.ret / e.stake * 100) : "—"}</td>
+        </tr>`).join("")}
+      </tbody>
+    </table>
+    <p class="note">Return is profit over turnover, not over the balance. At a
+      standard &minus;110 price a bet has to land 52.4% of the time to break even, so
+      a win rate on its own says less than this column does.</p>`;
+}
+
+function legHTML(b) {
+  if (b.legs.length === 1) {
+    const l = b.legs[0];
+    return `<span class="sel">${esc(l.sel)}</span>${
+      l.label ? `<span class="meta">${esc(l.label)}</span>` : ""}`;
+  }
+  // "Over 43.5" three times over says nothing about which three. Lead each
+  // leg with whoever it is on.
+  // A player prop reads best as the player then the line; a game reads best
+  // as the pick then the fixture. The bracket tells them apart.
+  const leg = l => {
+    const label = String(l.label || "");
+    if (!label) return esc(l.sel);
+    return label.includes(" (")
+      ? esc(label.split(" (")[0].trim()) + " &mdash; " + esc(l.sel)
+      : esc(l.sel) + " &mdash; " + esc(label);
+  };
+  return `<span class="sel">${b.legs.length}-leg parlay</span>
+    ${b.legs.map(l => `<span class="meta">${leg(l)}</span>`).join("")}`;
+}
+
+// ---------------------------------------------------------------------------
+// The slip
+// ---------------------------------------------------------------------------
+function drawSlip() {
+  const el = document.getElementById("slip");
+  if (!S.slip.length) {
+    // The slip used to disappear when empty, which meant the only way to
+    // write your own leg was to add a model pick first and then delete it.
+    // There was no way to build a parlay from scratch at all.
+    el.innerHTML = `
+      <div class="slip empty-slip" role="region" aria-label="Build a bet">
+        <h2>Build your own parlay</h2>
+        <p class="hint">Write a leg and its price, or click any row in the
+          slate. Add as many as you like, then combine them.</p>
+        <form class="addleg" id="addleg">
+          <input type="text" id="leg-label" placeholder="Chiefs −3.5"
+                 value="${esc(S.own.label)}" aria-label="Your own leg">
+          <input type="number" id="leg-odds" step="1" value="${S.own.odds}"
+                 aria-label="Price for your own leg">
+          <button class="ghost" type="submit">Add</button>
+        </form>
+      </div>`;
+    return;
+  }
+  const parlay = S.slip.length > 1 && S.asParlay;
+  let odds, q = null;
+  if (parlay) {
+    odds = parlayOdds();
+    q = slipProb();
+  } else {
+    odds = S.slip[0].odds;
+    if (S.slip.length === 1) q = S.slip[0].q;
+  }
+  const imp = implied(odds);
+  const edge = (q != null && imp != null) ? q - imp : null;
+  const ev = (q != null && decimal(odds)) ? q * (decimal(odds) - 1) - (1 - q) : null;
+  const ret = S.stake + profitOn(S.stake, odds);
+
+  let verdict;
+  if (q == null && S.slip.length > 1 && !parlay) {
+    // Several separate bets, each with its own probability. Averaging them
+    // into one number would say nothing true about any of them.
+    const withQ = S.slip.filter(l => l.q != null);
+    const prices = [...new Set(S.slip.map(l => l.odds))];
+    verdict = `<div class="verdict">These are <b>${S.slip.length} separate bets</b>
+      ${prices.length === 1 ? `at ${oddsLabel(prices[0])}, ` : "each at its own price, "}
+      ${money(S.stake)} a side — ${money(S.stake * S.slip.length)} in all.
+      ${withQ.length ? `${withQ.length === S.slip.length ? "Each" : `${withQ.length} of them`}
+        carries a model probability (${withQ.map(l => pct(l.q)).join(", ")}); place them
+        and the Open tab shows the edge on each.`
+        : "None carries a model probability, so they settle on result alone."}</div>`;
+  } else if (q == null) {
+    verdict = `<div class="verdict"><b>No model probability here.</b>
+      Nothing to compare the price against — this settles on result alone.</div>`;
+  } else if (Math.abs(edge) < 0.005) {
+    verdict = `<div class="verdict">That is the <b>model's own price</b> for
+      ${pct(q)} — the number where it breaks exactly even, with nothing taken
+      out. It is a starting point, not an offer. Type what you were actually
+      quoted and this will say whether it beats the model or not.</div>`;
+  } else {
+    const good = edge > 0;
+    verdict = `<div class="verdict${good ? "" : " bad"}">
+      Model says <b>${pct(q)}</b>, the price implies <b>${pct(imp)}</b>.
+      ${good ? `That is an edge of <b>${(edge * 100).toFixed(1)} points</b>, worth
+        <b>${signed(ev * S.stake)}</b> on this stake if the model is right.`
+        : `The price is <b>${((-edge) * 100).toFixed(1)} points</b> steeper than the
+        model. Expected loss <b>${signed(ev * S.stake)}</b>.`}
+      ${parlay && sameGameRisk() ? `<br>Legs share a game, so the combined
+        probability is optimistic — correlated outcomes do not multiply.` : ""}
+    </div>`;
+  }
+
+  el.innerHTML = `
+  <div class="slip" role="region" aria-label="Bet slip">
+    <h2>Slip<span class="count num" style="font-family:var(--sans);font-size:0.8rem;color:var(--ink-soft)"> ${S.slip.length}</span></h2>
+    ${S.slip.map((l, i) => `
+      <div class="leg">
+        <div><span class="sel">${esc(l.sel)}</span>
+          ${l.label ? `<span class="meta">${esc(l.label)}</span>` : ""}
+          ${l.q != null ? `<span class="meta">model ${pct(l.q)}</span>` : ""}</div>
+        <div class="legprice">
+          <input type="number" step="1" data-legodds="${i}" value="${l.odds}"
+                 aria-label="Price for ${esc(l.sel)}">
+          <button class="drop" data-drop="${i}" aria-label="Remove ${esc(l.sel)}">Remove</button>
+        </div>
+      </div>`).join("")}
+
+    <form class="addleg" id="addleg">
+      <input type="text" id="leg-label" placeholder="Add a leg of your own"
+             value="${esc(S.own.label)}" aria-label="Your own leg">
+      <input type="number" id="leg-odds" step="1" value="${S.own.odds}"
+             aria-label="Price for your own leg">
+      <button class="ghost" type="submit">Add</button>
+    </form>
+
+    ${S.slip.length > 1 ? `
+      <div class="stakebar">
+        <label><input type="checkbox" id="parlay" ${S.asParlay ? "checked" : ""}>
+          Combine into one parlay at ${oddsLabel(parlayOdds())}</label>
+      </div>` : ""}
+    <div class="stakebar">
+      <label for="stake">${parlay || S.slip.length === 1 ? "Stake" : "Stake each"}</label>
+      <input type="number" id="stake" min="0" step="1" value="${S.stake}">
+      <span class="hint num">${parlay || S.slip.length === 1
+        ? `returns ${ret.toFixed(2)}`
+        : `${money(S.stake * S.slip.length)} in all`}</span>
+    </div>
+    ${verdict}
+    <div class="actions">
+      <button class="place" id="place">${
+        parlay ? "Place parlay" : S.slip.length > 1 ? `Place ${S.slip.length} singles` : "Place bet"}</button>
+      <button class="ghost" id="clear">Clear slip</button>
+    </div>
+  </div>`;
+}
+
+// ---------------------------------------------------------------------------
+// Render
+// ---------------------------------------------------------------------------
+function esc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"']/g,
+    c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+function render() {
+  document.querySelectorAll("nav.tabs button").forEach(b =>
+    b.setAttribute("aria-selected", String(b.dataset.tab === S.tab)));
+  const v = document.getElementById("view");
+  v.innerHTML = S.tab === "slate" ? slateView()
+              : S.tab === "open" ? openView() : settledView();
+  drawBalance();
+  drawSlip();
+  snap();
+}
+
+// ---------------------------------------------------------------------------
+// Events — one delegated listener, so re-rendering never loses a handler
+// ---------------------------------------------------------------------------
+document.addEventListener("click", e => {
+  const t = e.target.closest(
+    "[data-tab],[data-sport],[data-market],[data-add],[data-drop],[data-settle]," +
+    "[data-unsettle],[data-ask],[data-keep],[data-void],#place,#clear,#export");
+  if (!t) return;
+  if (t.dataset.tab) { S.tab = t.dataset.tab; return render(); }
+  if (t.dataset.sport !== undefined && t.hasAttribute("data-sport")) {
+    S.sport = t.dataset.sport; S.market = ""; return render();
+  }
+  if (t.hasAttribute("data-market")) { S.market = t.dataset.market; return render(); }
+  if (t.hasAttribute("data-add")) {
+    const m = SLATE.markets[Number(t.dataset.add)];
+    if (m && !S.slip.some(l => l.sel === m.sel && l.label === m.l)) {
+      // k is how this selection is found again in a box score. Without it a
+      // settled bet is just a sentence, and nothing can grade it later.
+      S.slip.push({ sel: m.sel, label: m.l, market: m.m, sport: m.s,
+                    q: m.q, odds: fairOdds(m.q), k: m.k || null });
+    }
+    return render();
+  }
+  if (t.hasAttribute("data-drop")) { S.slip.splice(Number(t.dataset.drop), 1); return render(); }
+  if (t.hasAttribute("data-settle")) {
+    const b = S.bets.find(x => x.id === Number(t.dataset.settle));
+    if (b) { b.result = t.dataset.r; b.settled = new Date().toISOString(); saveBet(b); }
+    return render();
+  }
+  if (t.hasAttribute("data-unsettle")) {
+    const b = S.bets.find(x => x.id === Number(t.dataset.unsettle));
+    if (b) { b.result = null; b.settled = null; saveBet(b); }
+    return render();
+  }
+  if (t.hasAttribute("data-ask")) {
+    S.confirmRemove = Number(t.dataset.ask);
+    return render();
+  }
+  if (t.hasAttribute("data-keep")) { S.confirmRemove = null; return render(); }
+  if (t.hasAttribute("data-void")) {
+    S.confirmRemove = null;
+    const id = Number(t.dataset.void);
+    S.bets = S.bets.filter(x => x.id !== id);
+    removeBet(id);
+    return render();
+  }
+  if (t.id === "export") return exportLedger();
+  if (t.id === "clear") { S.slip = []; return render(); }
+  if (t.id === "place") return place();
+});
+
+document.addEventListener("keydown", e => {
+  if (e.key !== "Enter" && e.key !== " ") return;
+  const row = e.target.closest("tr.pick");
+  if (!row) return;
+  e.preventDefault();
+  row.click();
+});
+
+document.addEventListener("input", e => {
+  if (e.target.id === "q") { S.query = e.target.value; const p = e.target.selectionStart;
+    render(); const n = document.getElementById("q"); if (n) { n.focus(); n.setSelectionRange(p, p); } }
+  else if (e.target.id === "stake") { S.stake = Number(e.target.value) || 0; drawSlip(); restoreFocus("stake"); }
+  else if (e.target.hasAttribute("data-legodds")) {
+    const i = Number(e.target.dataset.legodds);
+    S.slip[i].odds = Number(e.target.value) || 0;
+    drawSlip();
+    const n = document.querySelector(`[data-legodds="${i}"]`);
+    if (n) { n.focus(); const v = n.value; n.value = ""; n.value = v; }
+  }
+  else if (e.target.id === "leg-label") S.own.label = e.target.value;
+  else if (e.target.id === "leg-odds") S.own.odds = Number(e.target.value) || 0;
+  else if (e.target.id === "bank0") { S.bank0 = Number(e.target.value) || 0; drawBalance(); saveBook(); }
+});
+document.addEventListener("change", e => {
+  if (e.target.id === "importfile") {
+    if (e.target.files && e.target.files[0]) importLedger(e.target.files[0]);
+    e.target.value = "";
+    return;
+  }
+  if (e.target.id === "parlay") { S.asParlay = e.target.checked; drawSlip(); }
+  else if (e.target.hasAttribute("data-stake")) {
+    const b = S.bets.find(x => x.id === Number(e.target.dataset.stake));
+    const v = Math.max(0, Number(e.target.value) || 0);
+    if (b && v !== b.stake) { b.stake = v; saveBet(b); render(); }
+  }
+});
+document.addEventListener("submit", e => {
+  if (e.target.id !== "addleg") return;
+  e.preventDefault();
+  const label = S.own.label.trim();
+  if (!label) return;
+  // A leg you wrote yourself. It needs a price and nothing else - there is
+  // no model probability behind it, and the slip says so rather than
+  // inventing one.
+  S.slip.push({ sel: label, label: "", market: "Written by hand",
+                sport: "", q: null, odds: S.own.odds, k: null });
+  S.own = { label: "", odds: S.own.odds };
+  render();
+  const n = document.getElementById("leg-label");
+  if (n) n.focus();
+});
+function restoreFocus(id) {
+  const n = document.getElementById(id);
+  if (n) { n.focus(); const v = n.value; n.value = ""; n.value = v; }
+}
+
+function place() {
+  if (!S.slip.length || S.stake <= 0) return;
+  const parlay = S.slip.length > 1 && S.asParlay;
+  const made = [];
+  if (parlay) {
+    made.push({ id: nextId++, day: today(), legs: S.slip.slice(),
+                odds: parlayOdds(), stake: S.stake, q: slipProb(),
+                placed: new Date().toISOString(), result: null });
+  } else {
+    // Each leg keeps its own price, so a hand-written leg at +250 is not
+    // quietly booked at whatever the last leg was.
+    for (const l of S.slip) {
+      made.push({ id: nextId++, day: today(), legs: [l], odds: l.odds,
+                  stake: S.stake, q: l.q,
+                  placed: new Date().toISOString(), result: null });
+    }
+  }
+  S.bets.push(...made);
+  S.slip = [];
+  S.asParlay = false;
+  S.tab = "open";
+  render();
+  made.forEach(saveBet);
+}
+
+// Markdown export hands over every row, not just the ones on screen.
+void function unusedExportHook(e) {
+  e.detail.setRows("#open-table", open().map(b => ({
+    Bet: b.legs.map(l => l.sel).join(" + "), Price: oddsLabel(b.odds),
+    Stake: b.stake.toFixed(2), "Model probability": pct(b.q) })));
+  e.detail.setRows("#settled-table", settled().map(b => ({
+    Bet: b.legs.map(l => l.sel).join(" + "), Price: oddsLabel(b.odds),
+    Stake: b.stake.toFixed(2), Result: b.result,
+    "P&L": signed(b.result === "won" ? profitOn(b.stake, b.odds)
+                 : b.result === "lost" ? -b.stake : 0) })));
+};
+
+// ---------------------------------------------------------------------------
+// The slate, built live from the model files sitting next to this page.
+//
+// This page is served from the same place as mbb_games.json and the rest, so
+// it can simply read them. No snapshot, no rebuild step: whatever the
+// workflow published this morning is what you see.
+// ---------------------------------------------------------------------------
+const FILES = ["mbb_games.json", "nfl_games.json", "cfb_games.json",
+               "nba_model.json", "nhl_model.json", "td_model.json",
+               "qb_model.json"];
+const GRADES = ["nba_grade.json", "nhl_grade.json", "td_grade.json"];
+let RAW = {};
+
+async function grab(name) {
+  try {
+    const r = await fetch(name + "?t=" + Date.now());
+    if (!r.ok) return null;
+    return await r.json();
+  } catch (_) { return null; }
+}
+
+function buildSlate() {
+  const out = [];
+  const add = (s, m, l, sel, p, q, x, k) =>
+    out.push({ s, m, l, sel, p: p == null ? null : Math.round(p * 100) / 100,
+               q: q == null ? null : q, x: x || "", k });
+
+  const mb = RAW["mbb_games.json"];
+  if (mb) for (const g of (mb.games || [])) {
+    // score_home / score_away are the model's PREDICTED scores and carry
+    // decimals - they are not results. Real outcomes live in results.recent.
+    if (!g.pick) continue;
+    add("CBB", "Moneyline", g.away + " at " + g.home, g.pick,
+        g.pred_margin, g.confidence,
+        g.mkt_margin != null ? "market " + (g.mkt_margin > 0 ? "+" : "") + g.mkt_margin : "",
+        { t: "game", lg: "mbb", date: g.date, home: g.home, away: g.away, side: g.pick });
+  }
+  for (const [f, sport, lg] of [["nfl_games.json", "NFL", "nfl"],
+                                ["cfb_games.json", "CFB", "cfb"]]) {
+    const d = RAW[f];
+    if (d) for (const g of (d.games || [])) {
+      if (!g.pick) continue;
+      add(sport, "Moneyline", g.away + " at " + g.home, g.pick,
+          g.pred_margin, g.confidence, "",
+          { t: "game", lg, season: g.season, week: g.week,
+            home: g.home, away: g.away, side: g.pick });
+    }
+  }
+
+  const nb = RAW["nba_model.json"];
+  if (nb) {
+    const names = { points: "Points", rebounds: "Rebounds", assists: "Assists",
+                    threes: "Threes", pra: "P+R+A" };
+    for (const p of (nb.players || [])) {
+      const who = p.player + " (" + p.team + (p.home ? " vs " : " at ") + p.opponent + ")";
+      for (const k of Object.keys(names)) {
+        const q = p[k + "_pover"], ln = p[k + "_line"];
+        if (q == null || ln == null || q < 0.25 || q > 0.75) continue;
+        add("NBA", names[k], who, "Over " + ln, p[k], q, "proj " + p[k],
+            { t: "prop", lg: "nba", date: nb.date, player: p.player,
+              stat: k, line: ln, side: "over" });
+      }
+      if (p.p_first)
+        add("NBA", "First point", who, "Yes", null, p.p_first, "",
+            { t: "first", lg: "nba", date: nb.date, player: p.player });
+    }
+  }
+
+  const hk = RAW["nhl_model.json"];
+  if (hk) for (const p of (hk.players || [])) {
+    const who = p.player + " (" + p.team + (p.home ? " vs " : " at ") + p.opponent + ")";
+    if (p.p_over != null && p.line != null && p.p_over >= 0.25 && p.p_over <= 0.75)
+      add("NHL", "Shots on goal", who, "Over " + p.line, p.proj, p.p_over,
+          "proj " + p.proj,
+          { t: "prop", lg: "nhl", date: hk.date, player: p.player,
+            stat: "shots", line: p.line, side: "over" });
+    if (p.p_goal)
+      add("NHL", "Anytime goal", who, "Yes", null, p.p_goal, "",
+          { t: "atleast", lg: "nhl", date: hk.date, player: p.player,
+            stat: "goals", line: 0.5 });
+  }
+
+  const td = RAW["td_model.json"];
+  if (td) for (const p of (td.players || [])) {
+    const who = p.player + " (" + p.pos + ", " + p.team + " vs " + p.opponent + ")";
+    if (p.p_any)
+      add("NFL", "Anytime TD", who, "Yes", null, p.p_any, "",
+          { t: "atleast", lg: "nfl", season: td.season, week: td.week,
+            player: p.player, stat: "tds", line: 0.5 });
+    if (p.p_two)
+      add("NFL", "2+ TD", who, "Yes", null, p.p_two, "",
+          { t: "atleast", lg: "nfl", season: td.season, week: td.week,
+            player: p.player, stat: "tds", line: 1.5 });
+  }
+
+  const qb = RAW["qb_model.json"];
+  if (qb) for (const p of (qb.players || [])) {
+    const who = p.player + " (" + p.team + " vs " + p.opponent + ")";
+    for (const [k, nm] of [["completions", "Completions"],
+                           ["passing_yards", "Passing yards"]]) {
+      const ln = Math.round(p[k] * 2) / 2;
+      add("NFL", nm, who, "Over " + ln, p[k], null,
+          "model projection, no probability",
+          { t: "prop", lg: "nfl", season: qb.season, week: qb.week,
+            player: p.player, stat: k, line: ln, side: "over" });
+    }
+  }
+  return out;
+}
+
+// ---------------------------------------------------------------------------
+// Settling, from the results the model files already carry.
+//
+// Games come from the slate files themselves, which keep the final score once
+// a fixture is done. Player lines come from the grading files, which hold a
+// few hundred recent rows each. Anything older than that window has fallen
+// out of the published data and stays for you to settle by hand - the page
+// says which rather than guessing.
+// ---------------------------------------------------------------------------
+function sameName(a, b) {
+  if (!a || !b) return false;
+  a = String(a).toLowerCase().replace(/[^a-z. ]/g, "");
+  b = String(b).toLowerCase().replace(/[^a-z. ]/g, "");
+  if (a === b) return true;
+  // "C. Gauthier" against "Cutter Gauthier": surname plus first initial.
+  const pa = a.split(/[. ]+/).filter(Boolean), pb = b.split(/[. ]+/).filter(Boolean);
+  if (!pa.length || !pb.length) return false;
+  return pa[pa.length - 1] === pb[pb.length - 1] && pa[0][0] === pb[0][0];
+}
+
+function gradeLeg(k) {
+  if (!k) return null;
+  if (k.t === "game") {
+    const f = k.lg === "mbb" ? "mbb_games.json"
+            : k.lg === "nfl" ? "nfl_games.json" : "cfb_games.json";
+    const d = RAW[f];
+    if (!d) return null;
+    // Only results.recent carries what actually happened: `margin` is the
+    // final home margin. The slate's own score fields are projections.
+    for (const g of ((d.results && d.results.recent) || [])) {
+      if (g.home !== k.home || g.away !== k.away) continue;
+      if (g.margin == null) continue;
+      if (g.margin === 0) return "push";
+      const w = g.margin > 0 ? k.home : k.away;
+      return w === k.side ? "won" : "lost";
+    }
+    return null;
+  }
+
+  if (k.lg === "nba") {
+    const g = RAW["nba_grade.json"];
+    if (!g || k.t === "first") return null;
+    const row = (g.recent || []).find(
+      r => r.date === k.date && sameName(r.player, k.player));
+    if (!row) return null;
+    const pair = row[k.stat];
+    if (!Array.isArray(pair) || pair[1] == null) return null;
+    return settleLine(pair[1], k.line, k.side);
+  }
+
+  if (k.lg === "nhl") {
+    const g = RAW["nhl_grade.json"];
+    if (!g) return null;
+    const row = (g.recent || []).find(
+      r => r.date === k.date && sameName(r.player, k.player));
+    if (!row || row.actual == null) return null;
+    if (k.stat === "goals") return null;   // the grade file carries shots only
+    return settleLine(row.actual, k.line, k.side);
+  }
+
+  if (k.lg === "nfl" && k.stat === "tds") {
+    const g = RAW["td_grade.json"];
+    if (!g) return null;
+    const row = (g.recent || []).find(
+      r => r.week === k.week && sameName(r.player, k.player));
+    if (!row || row.tds == null) return null;
+    return settleLine(row.tds, k.line, "over");
+  }
+  return null;
+}
+
+function settleLine(actual, line, side) {
+  if (actual === line) return "push";
+  const over = actual > line;
+  return (side === "over" ? over : !over) ? "won" : "lost";
+}
+
+function autoGrade() {
+  let settledNow = 0;
+  for (const b of S.bets) {
+    if (b.result) continue;
+    const verdicts = b.legs.map(l => gradeLeg(l.k));
+    if (verdicts.some(v => v === null)) continue;
+    b.result = verdicts.some(v => v === "lost") ? "lost"
+             : verdicts.every(v => v === "push") ? "push" : "won";
+    b.settled = new Date().toISOString();
+    b.autoSettled = true;
+    settledNow++;
+  }
+  if (settledNow) persist();
+  return settledNow;
+}
+
+// ---------------------------------------------------------------------------
+async function start() {
+  loadStored();
+  render();
+
+  const got = await Promise.all(FILES.concat(GRADES).map(grab));
+  FILES.concat(GRADES).forEach((f, i) => { RAW[f] = got[i]; });
+
+  SLATE = { built: (RAW["mbb_games.json"] || {}).generated_at || "", markets: buildSlate() };
+  const n = SLATE.markets.length;
+  const missing = FILES.filter(f => !RAW[f]).length;
+  document.getElementById("built").textContent = n
+    ? n.toLocaleString() + " model selections, read live from the site"
+      + (missing ? " (" + missing + " model file" + (missing === 1 ? "" : "s")
+                   + " unavailable)" : "") + ". Prices are yours to enter."
+    : "No model selections could be loaded. You can still write bets by hand.";
+  document.getElementById("c-slate").textContent = n ? " " + n.toLocaleString() : "";
+  if (!sports().includes(S.sport)) S.sport = sports()[0] || "CBB";
+
+  const settledNow = autoGrade();
+  render();
+  if (settledNow) note("Settled " + settledNow + " bet"
+    + (settledNow === 1 ? "" : "s") + " from last night's results.");
+}
+
+start();
+</script>
+</body>
+</html>
