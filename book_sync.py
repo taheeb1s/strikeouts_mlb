@@ -64,7 +64,7 @@ def try_fetch(name):
 # Building the slate
 # ---------------------------------------------------------------------------
 def build_slate():
-    out = {"built": date.today().isoformat(), "markets": []}
+    out = {"built": date.today().isoformat(), "markets": [], "residuals": {}}
 
     def add(sport, market, label, sel, proj, prob, extra, key):
         out["markets"].append({
@@ -98,24 +98,40 @@ def build_slate():
                  "week": g.get("week"), "home": g["home"], "away": g["away"],
                  "side": g["pick"]})
 
+    # NBA props are projections, not overs and unders.
+    #
+    # The model used to post a line of its own - floor(projection) + 0.5 -
+    # and a probability beside it. That probability measured where the
+    # decimal fell, nothing more: three players as different as Anthony
+    # Davis and a deep bench guard all came out at 67.7% on the same
+    # market. What the model actually produces is a number. The line comes
+    # from whatever your book is posting, and the ledger works out the
+    # probability against that line from the residual table below.
     nb = try_fetch("nba_model.json")
     if nb:
         names = {"points": "Points", "rebounds": "Rebounds", "assists": "Assists",
                  "threes": "Threes", "pra": "P+R+A"}
         stat = {"points": "points", "rebounds": "rebounds", "assists": "assists",
                 "threes": "three_point_field_goals_made", "pra": "pra"}
-        for p in nb.get("players", []):
-            who = (f"{p['player']} ({p['team']} "
-                   f"{'vs' if p.get('home') else 'at'} {p['opponent']})")
+        floor = {"pra": 15, "points": 8, "rebounds": 3, "assists": 2, "threes": 1}
+        if nb.get("residuals"):
             for k, nm in names.items():
-                q, ln = p.get(k + "_pover"), p.get(k + "_line")
-                # Only the band the site already treats as trustworthy.
-                if q is None or ln is None or not (0.25 <= q <= 0.75):
+                if nb["residuals"].get(k):
+                    out["residuals"][f"nba:{k}"] = nb["residuals"][k]
+        for p in nb.get("players", []):
+            who = (f"{p['team']} "
+                   f"{'vs' if p.get('home') else 'at'} {p['opponent']}")
+            for k, nm in names.items():
+                proj = p.get(k)
+                # A book posts props on players who matter. Without a floor
+                # this offered lines on deep bench minutes.
+                if proj is None or proj < floor.get(k, 1):
                     continue
-                add("NBA", nm, who, f"Over {ln}", p.get(k), q, f"proj {p.get(k)}",
+                add("NBA", nm, who, p["player"], proj, None,
+                    "projection — set your own line",
                     {"t": "prop", "lg": "nba", "date": nb.get("date"),
                      "pid": p.get("athlete_id"), "stat": stat[k],
-                     "line": ln, "side": "over"})
+                     "proj": proj, "resid": f"nba:{k}", "side": "over"})
             if p.get("p_first"):
                 add("NBA", "First point", who, "Yes", None, p["p_first"], "",
                     {"t": "first", "lg": "nba", "date": nb.get("date"),
@@ -123,16 +139,19 @@ def build_slate():
 
     hk = try_fetch("nhl_model.json")
     if hk:
+        if hk.get("residuals"):
+            out["residuals"]["nhl:shots"] = hk["residuals"]
         for p in hk.get("players", []):
-            who = (f"{p['player']} ({p['team']} "
-                   f"{'vs' if p.get('home') else 'at'} {p['opponent']})")
-            if (p.get("p_over") is not None and p.get("line") is not None
-                    and 0.25 <= p["p_over"] <= 0.75):
-                add("NHL", "Shots on goal", who, f"Over {p['line']}", p.get("proj"),
-                    p["p_over"], f"proj {p.get('proj')}",
+            who = (f"{p['team']} "
+                   f"{'vs' if p.get('home') else 'at'} {p['opponent']}")
+            # Same as the NBA markets: a projection, priced against the
+            # line your book is posting rather than one the model made up.
+            if p.get("proj") is not None:
+                add("NHL", "Shots on goal", who, p["player"], p.get("proj"),
+                    None, "projection — set your own line",
                     {"t": "prop", "lg": "nhl", "date": hk.get("date"),
                      "pid": p.get("player_id"), "stat": "shots",
-                     "line": p["line"], "side": "over"})
+                     "proj": p["proj"], "resid": "nhl:shots", "side": "over"})
             if p.get("p_goal"):
                 add("NHL", "Anytime goal", who, "Yes", None, p["p_goal"], "",
                     {"t": "atleast", "lg": "nhl", "date": hk.get("date"),
