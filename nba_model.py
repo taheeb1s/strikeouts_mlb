@@ -299,10 +299,31 @@ def residual_table(models, tr, nbins=5):
     for c in MARKETS:
         p = models[c].predict(tr[feature_list(c)])
         a = tr[c + "_act"].values
-        edges = np.quantile(p, np.linspace(0, 1, nbins + 1))[1:-1]
+        # Deduplicate the cut points before binning.
+        #
+        # On a low-count stat the projections cluster so hard that the
+        # quantiles repeat - threes came out as [0.0, 1.0, 1.0, 2.0]. A
+        # repeated edge defines a bin that nothing can fall into, so that
+        # band ended up holding a single placeholder value, and any
+        # probability read out of it was confident and meaningless. Fewer,
+        # populated bands beat five bands where two are empty.
+        edges = list(np.unique(
+            np.quantile(p, np.linspace(0, 1, nbins + 1))[1:-1]))
+        # Deduplicating is not enough on its own: a repeated quantile can
+        # still leave a band with nothing in it. Keep dropping the edge
+        # that creates an under-filled band until every band can carry a
+        # distribution. Three honest bands beat five with two empty.
+        while edges:
+            sizes = [int((np.digitize(p, edges) == b).sum())
+                     for b in range(len(edges) + 1)]
+            small = [b for b, n in enumerate(sizes) if n <= 50]
+            if not small:
+                break
+            edges.pop(min(small[0], len(edges) - 1))
+        edges = np.array(edges)
         bins = np.digitize(p, edges)
         per = []
-        for b in range(nbins):
+        for b in range(len(edges) + 1):
             r = np.sort(a[bins == b] - p[bins == b])
             # 1st to 99th percentile in 1% steps keeps the payload small
             per.append([round(float(x), 2) for x in
