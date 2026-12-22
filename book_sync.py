@@ -150,6 +150,17 @@ def build_slate():
                          "week": td.get("week"), "pid": p.get("player_id"),
                          "stat": "tds", "line": line})
 
+    sk = try_fetch("skill_model.json")
+    if sk:
+        for p in sk.get("players", []):
+            who = (f"{p['player']} ({p.get('position','')}, {p['team']} "
+                   f"vs {p.get('opponent','')})")
+            add("NFL", p.get("label", p["market"]), who, f"Over {p['line']}",
+                p.get("proj"), p.get("p_over"), f"season avg {p.get('season_avg')}",
+                {"t": "prop", "lg": "nfl", "season": sk.get("season"),
+                 "week": sk.get("week"), "pid": p.get("player_id"),
+                 "stat": p["market"], "line": p["line"], "side": "over"})
+
     qb = try_fetch("qb_model.json")
     if qb:
         for p in qb.get("players", []):
