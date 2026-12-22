@@ -127,11 +127,17 @@ def build_slate():
                 # this offered lines on deep bench minutes.
                 if proj is None or proj < floor.get(k, 1):
                     continue
-                add("NBA", nm, who, p["player"], proj, None,
-                    "projection — set your own line",
+                tbl = (nb.get("residuals") or {}).get(k)
+                c = call_for(tbl, proj)
+                if c is None:
+                    continue
+                n, q = c
+                add("NBA", nm, f"{p['player']} · {who}", f"{n}+", proj, q,
+                    f"projection {proj:g}",
                     {"t": "prop", "lg": "nba", "date": nb.get("date"),
                      "pid": p.get("athlete_id"), "stat": stat[k],
-                     "proj": proj, "resid": f"nba:{k}", "side": "over"})
+                     "proj": proj, "resid": f"nba:{k}",
+                     "line": n - 0.5, "side": "over"})
             if p.get("p_first"):
                 add("NBA", "First point", who, "Yes", None, p["p_first"], "",
                     {"t": "first", "lg": "nba", "date": nb.get("date"),
@@ -147,11 +153,16 @@ def build_slate():
             # Same as the NBA markets: a projection, priced against the
             # line your book is posting rather than one the model made up.
             if p.get("proj") is not None:
-                add("NHL", "Shots on goal", who, p["player"], p.get("proj"),
-                    None, "projection — set your own line",
+                c = call_for(hk.get("residuals"), p["proj"])
+                if c is None:
+                    continue
+                n, q = c
+                add("NHL", "Shots on goal", f"{p['player']} · {who}", f"{n}+",
+                    p.get("proj"), q, f"projection {p['proj']:g}",
                     {"t": "prop", "lg": "nhl", "date": hk.get("date"),
                      "pid": p.get("player_id"), "stat": "shots",
-                     "proj": p["proj"], "resid": "nhl:shots", "side": "over"})
+                     "proj": p["proj"], "resid": "nhl:shots",
+                     "line": n - 0.5, "side": "over"})
             if p.get("p_goal"):
                 add("NHL", "Anytime goal", who, "Yes", None, p["p_goal"], "",
                     {"t": "atleast", "lg": "nhl", "date": hk.get("date"),
@@ -171,14 +182,26 @@ def build_slate():
 
     sk = try_fetch("skill_model.json")
     if sk:
+        for k, v in (sk.get("residuals") or {}).items():
+            if v:
+                out["residuals"][f"nfl:{k}"] = v
         for p in sk.get("players", []):
-            who = (f"{p['player']} ({p.get('position','')}, {p['team']} "
-                   f"vs {p.get('opponent','')})")
-            add("NFL", p.get("label", p["market"]), who, f"Over {p['line']}",
-                p.get("proj"), p.get("p_over"), f"season avg {p.get('season_avg')}",
+            who = (f"{p['player']} · {p.get('position','')} "
+                   f"{p['team']} vs {p.get('opponent','')}")
+            step = 1 if p["market"] == "carries" else 5
+            c = call_for((sk.get("residuals") or {}).get(p["market"]),
+                         p.get("proj"), step)
+            if c is None:
+                continue
+            n, q = c
+            add("NFL", p.get("label", p["market"]), who, f"{n}+",
+                p.get("proj"), q,
+                f"projection {p.get('proj'):g} · season avg {p.get('season_avg')}",
                 {"t": "prop", "lg": "nfl", "season": sk.get("season"),
                  "week": sk.get("week"), "pid": p.get("player_id"),
-                 "stat": p["market"], "line": p["line"], "side": "over"})
+                 "stat": p["market"], "proj": p.get("proj"),
+                 "resid": f"nfl:{p['market']}",
+                 "line": n - 0.5, "side": "over"})
 
     qb = try_fetch("qb_model.json")
     if qb:
@@ -214,6 +237,66 @@ def norm(name):
                  ("newor", "nor")):
         t = t.replace(a, b)
     return t
+
+
+def _bands(table):
+    """Residual tables come in two shapes. Normalise to [(lo, hi, resid)].
+
+    The NBA and NHL models publish {"edges": [...], "resid": [[...], ...]},
+    where the edges cut the projection range into one more band than there
+    are edges. skill_model publishes a list of {"lo", "hi", "resid"}
+    already. Both say the same thing.
+    """
+    if not table:
+        return []
+    if isinstance(table, dict) and "edges" in table:
+        edges, resid = table.get("edges") or [], table.get("resid") or []
+        out, lo = [], float("-inf")
+        for i, r in enumerate(resid):
+            hi = edges[i] if i < len(edges) else float("inf")
+            out.append((lo, hi, r))
+            lo = hi
+        return out
+    if isinstance(table, list):
+        return [(b.get("lo", float("-inf")), b.get("hi", float("inf")),
+                 b.get("resid") or []) for b in table if isinstance(b, dict)]
+    return []
+
+
+def call_for(table, proj, step=1):
+    """The highest whole number the model still makes more likely than not.
+
+    A counting stat reads as "3+", not as a half-point line and a decimal.
+    The residual table says how wrong this market tends to be at this
+    projection size, so the threshold and its probability are both
+    measured rather than assumed.
+    """
+    bands = _bands(table)
+    if not bands or proj is None:
+        return None
+    # A table whose bands collapsed cannot price anything. It happens on
+    # low-count stats: threes projections cluster so hard that the quantile
+    # cut produced duplicate edges and bands holding a single value. The
+    # numbers that come out of such a table look confident and mean
+    # nothing, so no call is offered at all.
+    if any(len(b[2]) < 20 for b in bands):
+        return None
+    r = bands[-1][2]
+    for lo, hi, res in bands:
+        if lo < proj <= hi:
+            r = res
+            break
+    if not r:
+        return None
+    n = int(proj // step) * step + step * 2
+    # "0+ rushing yards" is not a bet. A call has to clear one whole step.
+    while n >= step:
+        need = n - 0.5 - proj
+        q = sum(1 for x in r if x > need) / len(r)
+        if q >= 0.5:
+            return n, round(q, 4)
+        n -= step
+    return None
 
 
 def over_under(actual, line, side):
