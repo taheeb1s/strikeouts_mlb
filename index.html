@@ -856,6 +856,8 @@
     font-size: 0.84rem; color: var(--ink-soft); max-width: 62ch;
   }
   .projnote b { color: var(--ink); font-weight: 600; }
+  .good { color: var(--credit, #0B6B3A); font-weight: 600; }
+  .warnish { color: var(--pencil); font-weight: 600; }
   /* A model running without something it needs. Red, and at the top,
      because the numbers underneath still look perfectly ordinary. */
   .alert {
@@ -2484,6 +2486,137 @@ function nhlGradeView() {
     </div>`).join("")}`;
 }
 
+// A counting stat reads better as "3+" than as a line and a decimal.
+//
+// The model's residual table says how wrong it tends to be at this
+// projection size, so the honest threshold is the highest whole number the
+// model still makes more likely than not. Returns the number and the
+// probability of clearing it, both measured rather than assumed.
+function threshold(residKey, proj) {
+  const t = state.nba && state.nba.residuals && state.nba.residuals[residKey];
+  if (!t || !t.edges || !t.resid || proj == null) return null;
+  let band = t.resid.length - 1;
+  for (let i = 0; i < t.edges.length; i++) {
+    if (proj <= t.edges[i]) { band = i; break; }
+  }
+  // A collapsed table cannot price anything - threes clusters so hard
+  // that its quantile cut left bands holding one value. Offer no call
+  // rather than a confident-looking number built on nothing.
+  if (t.resid.some(x => !x || x.length < 20)) return null;
+  const r = t.resid[band];
+  if (!r || !r.length) return null;
+  const pAtLeast = n => {
+    const need = n - 0.5 - proj;
+    let c = 0;
+    for (const x of r) if (x > need) c++;
+    return c / r.length;
+  };
+  let best = null;
+  for (let n = Math.max(0, Math.floor(proj) + 3); n >= 1; n--) {
+    const q = pAtLeast(n);
+    if (q >= 0.5) { best = { n, q }; break; }
+  }
+  return best;
+}
+
+function atLeast(residKey, proj) {
+  const t = threshold(residKey, proj);
+  if (!t) return "—";
+  return `<b>${t.n}+</b><small style="font-size:0.62rem;font-weight:400;
+    color:var(--ink-soft)"> ${(t.q * 100).toFixed(0)}%</small>`;
+}
+
+
+// Rushing yards, carries and receiving yards. Three markets from one model,
+// and they have very different standing - the table says which is which
+// rather than letting them all look equally solid.
+const SKILL_MARKETS = [
+  ["receiving_yards", "Receiving yards"],
+  ["rushing_yards", "Rushing yards"],
+  ["carries", "Carries"],
+];
+
+// Yards get called in fives, carries one at a time. The highest such
+// number the model still makes more likely than not, with the probability
+// it measured for it.
+function skillCall(mkt, proj) {
+  const t = state.skill && state.skill.residuals && state.skill.residuals[mkt];
+  if (!t || !t.length || proj == null) return null;
+  let band = t[t.length - 1];
+  for (const b of t) { if (proj <= b.hi) { band = b; break; } }
+  if (t.some(b => !b.resid || b.resid.length < 20)) return null;
+  const r = band.resid;
+  if (!r || !r.length) return null;
+  const step = mkt === "carries" ? 1 : 5;
+  const pAtLeast = n => {
+    const need = n - (step === 1 ? 0.5 : 0.5) - proj;
+    let c = 0;
+    for (const x of r) if (x > need) c++;
+    return c / r.length;
+  };
+  for (let n = Math.ceil((proj + step * 2) / step) * step; n >= step; n -= step) {
+    const q = pAtLeast(n);
+    if (q >= 0.5) return { n, q };
+  }
+  return null;
+}
+
+function skillView() {
+  const d = state.skill;
+  if (!d || !d.players || !d.players.length)
+    return `<p class="caption">No rushing or receiving projections yet.
+      They are rebuilt each morning once the week's slate is set.</p>`;
+
+  const mkt = state.skillMkt || "receiving_yards";
+  const h = (d.honesty || {})[mkt] || {};
+  const g = (state.skillGrade && state.skillGrade.markets
+             && state.skillGrade.markets[mkt]) || {};
+  const rows = d.players.filter(p => p.market === mkt)
+    .filter(p => !state.q || (p.player + " " + p.team + " " + p.opponent)
+      .toLowerCase().includes(state.q.toLowerCase()));
+
+  const cols = [
+    { key: "player", label: "Player", render: p =>
+      `<span class="who">${p.player}</span>
+       <span class="who2">${p.position} · ${p.team} vs ${p.opponent}</span>` },
+    { key: "proj", label: "Projection", lead: true, render: p => num(p.proj, 1) },
+    { key: "season_avg", label: "Season avg", render: p => num(p.season_avg, 1) },
+    { key: "games", label: "Games", render: p => p.games },
+  ];
+  // Only offer a call when the miss distribution is published to back it.
+  if (d.residuals && d.residuals[mkt] && d.residuals[mkt].length) {
+    cols.push({ key: "call", label: "Call", sort: p => p.proj, render: p => {
+      const c = skillCall(mkt, p.proj);
+      return c ? `<b>${c.n}+</b><small style="font-size:0.62rem;font-weight:400;
+        color:var(--ink-soft)"> ${(c.q * 100).toFixed(0)}%</small>` : "—";
+    } });
+  }
+
+  const verdict = h.verdict === "real"
+    ? `<span class="good">beats the baseline</span>`
+    : h.verdict === "unproven"
+    ? `<span class="warnish">not yet proven</span>`
+    : `<span class="warnish">no better than the baseline</span>`;
+
+  return `
+    <dl class="totals">
+      <div class="t"><dt>Week</dt><dd>${d.week}
+        <small>${rows.length} players</small></dd></div>
+      <div class="t"><dt>Error</dt><dd>${g.mae ?? h.mae ?? "—"}
+        <small>vs ${g.naive ?? h.baseline ?? "—"} season avg</small></dd></div>
+      <div class="t"><dt>Standing</dt><dd style="font-size:1rem">${verdict}
+        <small>${g.se != null ? g.se + " standard errors" :
+          (h.se != null ? h.se + " se in backtest" : "")}</small></dd></div>
+    </dl>
+    <div class="nfl-views">${SKILL_MARKETS.map(([k, label]) =>
+      `<button data-skillmkt="${k}" aria-pressed="${mkt === k}">${label}</button>`)
+      .join('<span aria-hidden="true">·</span>')}</div>
+    <p class="caption" style="max-width:66ch">${h.note || ""}</p>
+    ${dataTable("skill", cols, rows, { defaultKey: "proj",
+      rowId: p => p.key || (p.player_id + p.market), limit: 250,
+      empty: `Nothing matches "${state.q}".` })}`;
+}
+
 function nbaView() {
   const d = state.nba;
   if (!d || !d.players || !d.players.length) {
@@ -2501,10 +2634,16 @@ function nbaView() {
       `${p.player}<span class="sub">${p.team} ${p.home ? "vs" : "at"} ${p.opponent}</span>` },
     { key: "minutes", label: "Min", render: p => num(p.minutes) },
     { key: "pra", label: "PRA", lead: true, render: p => num(p.pra) },
+    { key: "pra_t", label: "PRA call", sort: p => p.pra,
+      render: p => atLeast("pra", p.pra) },
     { key: "points", label: "PTS", render: p => num(p.points) },
+    { key: "points_t", label: "PTS call", sort: p => p.points,
+      render: p => atLeast("points", p.points) },
     { key: "rebounds", label: "REB", render: p => num(p.rebounds) },
     { key: "assists", label: "AST", render: p => num(p.assists) },
     { key: "threes", label: "3PM", render: p => num(p.threes) },
+    { key: "threes_t", label: "3PM call", sort: p => p.threes,
+      render: p => atLeast("threes", p.threes) },
     { key: "p_first", label: "1st", render: p =>
       p.p_first == null ? "—" : (p.p_first * 100).toFixed(1) + "%" },
   ];
@@ -3807,11 +3946,21 @@ const DRAWERS = {
 
   nba: p => `
     <dl class="kv">
-      <div><dt>PRA</dt><dd>${num(p.pra)}</dd></div>
-      <div><dt>Points</dt><dd>${num(p.points)}</dd></div>
-      <div><dt>Rebounds</dt><dd>${num(p.rebounds)}</dd></div>
-      <div><dt>Assists</dt><dd>${num(p.assists)}</dd></div>
-      <div><dt>Threes</dt><dd>${num(p.threes)}</dd></div>
+      <div><dt>PRA</dt><dd>${num(p.pra)}<small style="font-size:0.6rem;
+        font-weight:400;color:var(--ink-soft)"> ${atLeast("pra", p.pra)
+        .replace(/<[^>]+>/g, "")}</small></dd></div>
+      <div><dt>Points</dt><dd>${num(p.points)}<small style="font-size:0.6rem;
+        font-weight:400;color:var(--ink-soft)"> ${atLeast("points", p.points)
+        .replace(/<[^>]+>/g, "")}</small></dd></div>
+      <div><dt>Rebounds</dt><dd>${num(p.rebounds)}<small style="font-size:0.6rem;
+        font-weight:400;color:var(--ink-soft)"> ${atLeast("rebounds", p.rebounds)
+        .replace(/<[^>]+>/g, "")}</small></dd></div>
+      <div><dt>Assists</dt><dd>${num(p.assists)}<small style="font-size:0.6rem;
+        font-weight:400;color:var(--ink-soft)"> ${atLeast("assists", p.assists)
+        .replace(/<[^>]+>/g, "")}</small></dd></div>
+      <div><dt>Threes</dt><dd>${num(p.threes)}<small style="font-size:0.6rem;
+        font-weight:400;color:var(--ink-soft)"> ${atLeast("threes", p.threes)
+        .replace(/<[^>]+>/g, "")}</small></dd></div>
       <div><dt>First point</dt><dd>${p.p_first == null ? "—"
         : (p.p_first * 100).toFixed(1) + "%"}</dd></div>
     </dl>
@@ -4271,6 +4420,7 @@ function render() {
       <button data-view="td" aria-pressed="${state.view === "td"}">Touchdowns</button>
       <button data-view="nba" aria-pressed="${state.view === "nba"}">NBA</button>
       <button data-view="nhl" aria-pressed="${state.view === "nhl"}">NHL</button>
+      <button data-view="skill" aria-pressed="${state.view === "skill"}">Rush &amp; receive</button>
       <button data-view="scores" aria-pressed="${state.view === "scores"}">Scoreboard</button>
       <a class="railout" href="book.html">The Book</a>
     </div>`;
@@ -4460,6 +4610,20 @@ function render() {
     document.getElementById("calc").innerHTML = "";
     document.getElementById("footer").innerHTML =
       `NHL shots on goal. Rebuilt each morning; no odds collected.`;
+    return;
+  }
+
+  if (state.view === "skill") {
+    RAIL(viewBar, searchBar);
+    document.getElementById("body").innerHTML = skillView();
+    document.querySelectorAll("[data-skillmkt]").forEach(b =>
+      b.onclick = () => { state.skillMkt = b.dataset.skillmkt; render(); });
+    wire();
+    document.getElementById("card").innerHTML = "";
+    document.getElementById("calc").innerHTML = "";
+    document.getElementById("footer").innerHTML =
+      `Rushing and receiving projections. Volume times efficiency, each
+       shrunk toward the league. No odds collected.`;
     return;
   }
 
@@ -4729,12 +4893,17 @@ Promise.all([
     .then(r => r.ok ? r.json() : null).catch(() => null),
   fetch("cbb_clv.json", { cache: "no-store" })
     .then(r => r.ok ? r.json() : null).catch(() => null),
-]).then(([c, n, rs, gm, cf, rp, td, rg, tg, nb, ng, hk, hg, mb, qb, cv]) => {
+  fetch("skill_model.json", { cache: "no-store" })
+    .then(r => r.ok ? r.json() : null).catch(() => null),
+  fetch("skill_grade.json", { cache: "no-store" })
+    .then(r => r.ok ? r.json() : null).catch(() => null),
+]).then(([c, n, rs, gm, cf, rp, td, rg, tg, nb, ng, hk, hg, mb, qb, cv, sk, sg]) => {
   state.card = c; state.nfl = n; state.nflScore = rs;
   state.games = gm; state.cfb = cf; state.recProj = rp;
   state.td = td; state.recGrade = rg; state.tdGrade = tg;
   state.nba = nb; state.nbaGrade = ng;
   state.nhl = hk; state.nhlGrade = hg; state.mbb = mb; state.qb = qb; state.clv = cv;
+  state.skill = sk; state.skillGrade = sg;
 })
   .then(() => fetch("projections.json", { cache: "no-store" }))
   .then(r => r.ok ? r.json() : Promise.reject(r.status))
