@@ -63,7 +63,30 @@ def try_fetch(name):
 # ---------------------------------------------------------------------------
 # Building the slate
 # ---------------------------------------------------------------------------
-def build_slate():
+def source_age_hours(d):
+    """How old the model files are, in hours. None if it cannot tell."""
+    stamp = (d or {}).get("generated_at")
+    if not stamp:
+        return None
+    try:
+        t = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+        if t.tzinfo is None:
+            t = t.replace(tzinfo=timezone.utc)
+        return (datetime.now(timezone.utc) - t).total_seconds() / 3600.0
+    except Exception:
+        return None
+
+
+def build_slate(max_age_hours=20.0):
+    """Build the slate, but refuse to build it from stale model files.
+
+    The daily workflow and the job that calls this are on separate
+    schedules, and the workflow's window is wide because GitHub drops
+    runs. So this can easily be called before the morning rebuild has
+    happened - and then it would quietly publish yesterday's games over
+    a good slate, which is exactly what it did on 23 December. Check how
+    old the source is and stop rather than go backwards.
+    """
     out = {"built": date.today().isoformat(), "markets": [], "residuals": {}}
 
     def add(sport, market, label, sel, proj, prob, extra, key):
@@ -97,6 +120,17 @@ def build_slate():
                  "side": team, **key_extra})
 
     mb = try_fetch("mbb_games.json")
+    age = source_age_hours(mb)
+    if age is not None and age > max_age_hours:
+        print(f"  The model files are {age:.1f} hours old, which is older "
+              f"than the {max_age_hours:.0f} hour limit.")
+        print(f"  Generated {mb.get('generated_at')}. The daily workflow has "
+              f"not rebuilt them yet.")
+        print("  Refusing to build: a stale slate published over a good one "
+              "is worse than no refresh at all.")
+        return 2
+    if age is not None:
+        print(f"  model files are {age:.1f} hours old")
     if mb:
         for g in mb.get("games", []):
             both_sides("CBB", "mbb", g,
@@ -533,10 +567,12 @@ def grade(path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slate", action="store_true")
+    ap.add_argument("--max-age-hours", type=float, default=20.0,
+                    help="refuse to build a slate from files older than this")
     ap.add_argument("--grade", metavar="OPEN_JSON")
     a = ap.parse_args()
     if a.slate:
-        return build_slate()
+        return build_slate(a.max_age_hours)
     if a.grade:
         return grade(a.grade)
     ap.print_help()
