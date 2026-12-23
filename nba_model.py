@@ -282,7 +282,7 @@ def fit_first(tr):
         min_samples_leaf=60, random_state=0).fit(t[FIRST_FEATURES], t.was_first)
 
 
-def residual_table(models, tr, nbins=5):
+def residual_table(models, tr, nbins=14):
     """The model's own miss distribution, binned by projection size.
 
     This is what turns a projection into a probability. Measured rather
@@ -294,6 +294,17 @@ def residual_table(models, tr, nbins=5):
     points everywhere between about 30% and 65%. Above 75% the thin
     markets (assists, threes) drift badly, so the page refuses to quote
     outside a trusted band.
+
+    Fourteen bins, not five.
+    
+    A residual is only transferable to another projection in the same
+    band, and with five bins the threes band ran from 0.0 to 1.0. A
+    player projected 0.3 who made none has a residual of -0.3, and that
+    counted as clearing a line of 0.5 for everyone else in the band - so
+    the chance of making one three read 23% at a projection of 0.3 and
+    97% at 0.6. The jump was the binning, not the player. Narrow bands
+    keep the residuals comparable; the merge below removes any that end
+    up too thin to summarise.
     """
     out = {}
     for c in MARKETS:
@@ -307,8 +318,19 @@ def residual_table(models, tr, nbins=5):
         # band ended up holding a single placeholder value, and any
         # probability read out of it was confident and meaningless. Fewer,
         # populated bands beat five bands where two are empty.
-        edges = list(np.unique(
-            np.quantile(p, np.linspace(0, 1, nbins + 1))[1:-1]))
+        q = np.quantile(p, np.linspace(0, 1, nbins + 1))[1:-1]
+        # On a stat that only takes small values, quantiles put all their
+        # resolution where the mass is and leave one wide band at the
+        # bottom. A residual of -0.05 from a player projected 0.05 then
+        # gets borrowed by one projected 0.6, for whom it means something
+        # completely different - which is how the chance of making a
+        # three read 23% at a projection of 0.3 and 97% at 0.6. So cap
+        # how far a band may span: no more than a quarter of a made
+        # three, and residuals stay comparable inside it.
+        span = float(p.max() - p.min())
+        grid = (np.arange(np.floor(p.min() * 4) / 4, p.max(), 0.25)
+                if span <= 8 else np.array([]))
+        edges = list(np.unique(np.concatenate([q, grid])))
         # Deduplicating is not enough on its own: a repeated quantile can
         # still leave a band with nothing in it. Keep dropping the edge
         # that creates an under-filled band until every band can carry a
