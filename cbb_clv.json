@@ -1,46 +1,137 @@
 {
- "graded": 201,
+ "graded": 210,
  "dates": [
   "2026-11-29",
   "2026-12-04",
   "2026-12-17",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-23"
  ],
- "moved": 189,
- "toward_model": 103,
- "clv_rate": 0.545,
- "avg_move_toward": 0.086,
- "avg_edge": 4.21,
+ "moved": 198,
+ "toward_model": 107,
+ "clv_rate": 0.5404,
+ "avg_move_toward": 0.08,
+ "avg_edge": 4.19,
  "name_rate": 0.997,
  "by_edge": [
   {
    "band": "0-2 pts",
-   "n": 63,
-   "toward": 31,
-   "rate": 0.492
+   "n": 66,
+   "toward": 33,
+   "rate": 0.5
   },
   {
    "band": "2-4 pts",
-   "n": 41,
-   "toward": 26,
-   "rate": 0.634
+   "n": 42,
+   "toward": 27,
+   "rate": 0.643
   },
   {
    "band": "4-7 pts",
-   "n": 49,
-   "toward": 28,
-   "rate": 0.571
+   "n": 53,
+   "toward": 29,
+   "rate": 0.547
   },
   {
    "band": "over 7 pts",
-   "n": 36,
+   "n": 37,
    "toward": 18,
-   "rate": 0.5
+   "rate": 0.486
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-23",
+   "away": "NJIT",
+   "home": "Wagner",
+   "model": 7.7,
+   "open": 3.6,
+   "close": 2.8,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-23",
+   "away": "Ohio",
+   "home": "Robert Morris",
+   "model": -5.2,
+   "open": -6.2,
+   "close": -6.8,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-23",
+   "away": "Georgetown",
+   "home": "UConn",
+   "model": 15.8,
+   "open": 14.1,
+   "close": 15.3,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-23",
+   "away": "New Mexico",
+   "home": "Boise St",
+   "model": -3.1,
+   "open": -3.2,
+   "close": -2.7,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-23",
+   "away": "Santa Clara",
+   "home": "Oregon St",
+   "model": 0.1,
+   "open": 2.5,
+   "close": 2.3,
+   "side": "away",
+   "toward": true
+  },
+  {
+   "date": "2026-12-23",
+   "away": "Marquette",
+   "home": "Butler",
+   "model": -3.2,
+   "open": -7.9,
+   "close": -8.1,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-23",
+   "away": "SE Louisiana",
+   "home": "Dayton",
+   "model": 11.3,
+   "open": 16.6,
+   "close": 17.1,
+   "side": "away",
+   "toward": false
+  },
+  {
+   "date": "2026-12-23",
+   "away": "Idaho",
+   "home": "Arizona St",
+   "model": 12.7,
+   "open": 21.0,
+   "close": 21.9,
+   "side": "away",
+   "toward": false
+  },
+  {
+   "date": "2026-12-23",
+   "away": "St John's",
+   "home": "Seton Hall",
+   "model": -1.4,
+   "open": -8.1,
+   "close": -7.5,
+   "side": "home",
+   "toward": true
+  },
   {
    "date": "2026-12-21",
    "away": "North Florida",
@@ -1150,97 +1241,7 @@
    "close": 7.5,
    "side": "home",
    "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Old Dominion",
-   "home": "South Alabama",
-   "model": 3.0,
-   "open": -1.5,
-   "close": -1.3,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Coastal",
-   "home": "Troy",
-   "model": 1.8,
-   "open": 1.5,
-   "close": 1.7,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Wofford",
-   "home": "Samford",
-   "model": 10.0,
-   "open": 4.4,
-   "close": 4.5,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Gonzaga",
-   "home": "Michigan St",
-   "model": 5.7,
-   "open": 0.3,
-   "close": 1.5,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Colorado",
-   "home": "Purdue",
-   "model": 8.6,
-   "open": 6.8,
-   "close": 5.7,
-   "side": "home",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "San Francisco",
-   "home": "G Washington",
-   "model": 2.4,
-   "open": 6.6,
-   "close": 6.7,
-   "side": "away",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Dayton",
-   "home": "Liberty",
-   "model": 5.7,
-   "open": -0.0,
-   "close": 0.9,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Xavier",
-   "home": "Marquette",
-   "model": 7.3,
-   "open": 6.5,
-   "close": 7.3,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Arkansas",
-   "home": "Arizona",
-   "model": 9.0,
-   "open": 6.9,
-   "close": 7.2,
-   "side": "home",
-   "toward": true
   }
  ],
- "generated_at": "2026-12-22T18:22:23+00:00"
+ "generated_at": "2026-12-23T14:31:31+00:00"
 }
