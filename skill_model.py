@@ -409,7 +409,12 @@ def main():
     if a.json:
         out = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                "season": season, "week": target_week,
-               "honesty": HONESTY, "players": live}
+               "honesty": HONESTY,
+               # The miss distribution, binned by projection size. A page
+               # needs it to turn a projection into "80+ yards at 61%"
+               # instead of a half-point line nobody would post.
+               "residuals": {k: tables.get(k) or [] for k in MARKETS},
+               "players": live}
         json.dump(out, open("skill_model.json", "w"), indent=1)
         kept, added = archive_merge(
             f"proj_history/skill_{season}_wk{target_week}.json",
