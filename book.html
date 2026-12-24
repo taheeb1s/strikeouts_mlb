@@ -323,6 +323,7 @@ let S = {
   own: { label: "", odds: -110 }
 };
 let SLATE = { built: "", markets: [] };
+let BLEND_W = null;
 let nextId = 1;
 
 // ---------------------------------------------------------------------------
@@ -474,7 +475,7 @@ function fmtPct(v) { return (v < 0 ? "−" : "") + Math.abs(v).toFixed(1) + "%";
 // The residual table says how wrong this market tends to be at this
 // projection size, so both the threshold and its probability are
 // measured. Tables come in two shapes; both say the same thing.
-function callFor(table, proj, step) {
+function callFor(table, proj, step, hits, gp) {
   step = step || 1;
   if (!table || proj == null) return null;
   let bands = [];
@@ -498,7 +499,7 @@ function callFor(table, proj, step) {
     const need = n - 0.5 - proj;
     let c = 0;
     for (const x of r) if (x > need) c++;
-    const q = c / r.length;
+    const q = withHits(c / r.length, { hits: hits, gp: gp }, n);
     if (q >= 0.5) return { n, q };
   }
   return null;
@@ -533,11 +534,26 @@ function probAtLeast(residKey, proj, n) {
   return c / r.length;
 }
 
+// The model's number pulled toward what this player has actually done.
+//
+// The residual table is built on past seasons, so it runs a few points
+// too confident; the player's own hit rate this season is near unbiased
+// but noisy on 20-odd games. Shrinking one toward the other measured
+// better than either on a held-out half-season. Falls back to the model
+// where there are no counts, which is every market but NBA so far.
+function withHits(q, k, n) {
+  const w = SLATE.blend_w || BLEND_W;
+  if (q == null || !w || !k) return q;
+  const h = k.hits, gp = k.gp;
+  if (!h || !gp || gp < 3 || n < 1 || n > h.length) return q;
+  return (h[n - 1] + w * q) / (gp + w);
+}
+
 // Move a prop leg to a new threshold and reprice it.
 function setLegNumber(i, n) {
   const l = S.slip[i];
   if (!l || !l.k || l.k.proj == null) return;
-  const q = probAtLeast(l.k.resid, l.k.proj, n);
+  const q = withHits(probAtLeast(l.k.resid, l.k.proj, n), l.k, n);
   if (q == null) return;
   l.k = { ...l.k, line: n - 0.5 };
   l.q = q;
@@ -671,10 +687,32 @@ function marketsFor(sport) {
 }
 function matches() {
   const q = S.query.trim().toLowerCase();
+  // Most likely first. The list is cut at 250 rows, so without an order
+  // that cut was arbitrary - this way what survives it is the top of the
+  // card rather than whatever the build happened to emit first.
+  // Anything the model could not price sinks to the bottom.
   return SLATE.markets.filter(m =>
     m.s === S.sport &&
     (!S.market || m.m === S.market) &&
-    (!q || (m.l + " " + m.sel + " " + m.m).toLowerCase().includes(q)));
+    (!q || (m.l + " " + m.sel + " " + m.m).toLowerCase().includes(q)))
+    .sort((a, b) => {
+      const d = (b.q ?? -1) - (a.q ?? -1);
+      if (Math.abs(d) > 1e-9) return d;
+      // Ties are common: a band holds 99 residuals, so probability only
+      // resolves to about a point, and a dozen players can land on the
+      // same number. Break the tie on headroom - how far the projection
+      // clears the number it has to beat - so equal percentages are not
+      // in whatever arbitrary order the build emitted them.
+      return margin(b) - margin(a);
+    });
+}
+
+// How much room a selection has above its threshold, as a share of the
+// threshold, so 1.7 projected against 0.5 ranks against 42 against 34.5.
+function margin(m) {
+  const k = m.k || {};
+  if (k.proj == null || k.line == null) return 0;
+  return (k.proj - k.line) / Math.max(Math.abs(k.line), 0.5);
 }
 
 function slateView() {
@@ -1172,12 +1210,13 @@ void function unusedExportHook(e) {
 // ---------------------------------------------------------------------------
 const FILES = ["mbb_games.json", "nfl_games.json", "cfb_games.json",
                "nba_model.json", "nhl_model.json", "td_model.json",
-               "qb_model.json", "skill_model.json"];
+               "qb_model.json", "skill_model.json",
+               "receptions_proj.json"];
 // A book posts props on players who matter; without a floor this offered
 // lines on deep bench minutes.
 const FLOOR = { pra: 15, points: 8, rebounds: 3, assists: 2, threes: 1 };
 const GRADES = ["nba_grade.json", "nhl_grade.json", "td_grade.json",
-                "skill_grade.json"];
+                "skill_grade.json", "receptions_grade.json"];
 let RAW = {};
 
 async function grab(name) {
@@ -1198,6 +1237,8 @@ function buildResiduals() {
   const sk = RAW["skill_model.json"];
   if (sk && sk.residuals)
     for (const k of Object.keys(sk.residuals)) out["nfl:" + k] = sk.residuals[k];
+  const rc = RAW["receptions_proj.json"];
+  if (rc && rc.residuals) out["nfl:receptions"] = rc.residuals;
   return out;
 }
 
@@ -1249,14 +1290,18 @@ function buildSlate() {
     for (const p of (nb.players || [])) {
       const who = p.team + (p.home ? " vs " : " at ") + p.opponent;
       for (const k of Object.keys(names)) {
-        // A projection, not an over. The line is yours to set; the
-        // probability follows from it and the residual table.
+        // The highest whole number the model still makes more likely than
+        // not, priced against this player's own hit rate this season.
         const proj = p[k];
         if (proj == null || proj < (FLOOR[k] || 1)) continue;
-        add("NBA", names[k], who, p.player, proj, null,
-            "projection — set your own line",
+        const hits = (p.hits || {})[k] || [], gp = p.gp || 0;
+        const c = callFor((nb.residuals || {})[k], proj, 1, hits, gp);
+        if (!c) continue;
+        add("NBA", names[k], p.player + " · " + who, c.n + "+", proj, c.q,
+            "projection " + proj,
             { t: "prop", lg: "nba", date: nb.date, player: p.player,
-              stat: k, proj, resid: "nba:" + k, side: "over" });
+              stat: k, proj, resid: "nba:" + k, step: 1,
+              hits: hits, gp: gp, line: c.n - 0.5, side: "over" });
       }
       if (p.p_first)
         add("NBA", "First point", who, "Yes", null, p.p_first, "",
@@ -1307,6 +1352,33 @@ function buildSlate() {
           resid: "nfl:" + p.market, step: p.market === "carries" ? 1 : 5,
           line: ck.n - 0.5, side: "over" });
   }
+
+  const rc2 = RAW["receptions_proj.json"];
+
+  if (rc2) for (const p of (rc2.players || [])) {
+
+    const c = callFor(rc2.residuals, p.proj);
+
+    if (!c) continue;
+
+    add("NFL", "Receptions",
+
+        p.player + " · " + (p.pos || "") + " " + p.team + " vs " + (p.opponent || ""),
+
+        c.n + "+", p.proj, c.q,
+
+        "projection " + p.proj + " · season avg " + p.season_avg,
+
+        { t: "prop", lg: "nfl", season: rc2.season, week: rc2.week,
+
+          player: p.player, stat: "receptions", proj: p.proj,
+
+          resid: "nfl:receptions", step: 1,
+
+          line: c.n - 0.5, side: "over" });
+
+  }
+
 
   const qb = RAW["qb_model.json"];
   if (qb) for (const p of (qb.players || [])) {
@@ -1434,8 +1506,13 @@ async function start() {
   const got = await Promise.all(FILES.concat(GRADES).map(grab));
   FILES.concat(GRADES).forEach((f, i) => { RAW[f] = got[i]; });
 
+  // Set before buildSlate runs: callFor reads the weight through
+  // withHits, and assigning it inside buildSlate would write onto the
+  // object this line is about to replace.
+  BLEND_W = ((RAW["nba_model.json"] || {}).blend || {}).weight || null;
   SLATE = { built: (RAW["mbb_games.json"] || {}).generated_at || "",
-            markets: buildSlate(), residuals: buildResiduals() };
+            markets: buildSlate(), residuals: buildResiduals(),
+            blend_w: BLEND_W };
   const n = SLATE.markets.length;
   const missing = FILES.filter(f => !RAW[f]).length;
   document.getElementById("built").textContent = n
