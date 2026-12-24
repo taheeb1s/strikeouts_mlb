@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T14:30:21+00:00",
+ "generated_at": "2026-12-24T15:12:54+00:00",
  "season": 2027,
  "backtest": {
-  "games": 27810,
-  "accuracy": 0.7361,
+  "games": 27820,
+  "accuracy": 0.7362,
   "total_mae": 13.6,
-  "home_baseline": 0.6776,
+  "home_baseline": 0.6775,
   "margin_mae": 10.48,
   "seasons": "2023-2027"
  },
@@ -16,14 +16,14 @@
   "Houston": 1854.8,
   "Vanderbilt": 1849.3,
   "Michigan St": 1836.4,
+  "St John's": 1833.2,
   "Florida": 1822.3,
   "Virginia": 1820.9,
-  "St John's": 1807.8,
   "Texas": 1797.0,
   "Kansas": 1788.5,
   "UCLA": 1781.6,
+  "UConn": 1776.3,
   "Iowa State": 1768.8,
-  "UConn": 1767.9,
   "Nebraska": 1748.5,
   "Utah State": 1746.0,
   "High Point": 1743.5,
@@ -44,48 +44,48 @@
   "Gonzaga": 1698.0,
   "Kentucky": 1692.8,
   "Nevada": 1691.7,
-  "Seton Hall": 1689.2,
   "Murray St": 1685.2,
   "Louisville": 1685.2,
   "VCU": 1684.5,
   "San Diego St": 1680.0,
-  "USC": 1676.2
+  "USC": 1676.2,
+  "McNeese": 1673.5
  },
  "results": {
-  "graded": 2747,
-  "won": 2151,
-  "lost": 596,
-  "win_pct": 0.783,
-  "home_baseline": 0.7594,
-  "margin_mae": 12.46,
+  "graded": 2757,
+  "won": 2160,
+  "lost": 597,
+  "win_pct": 0.7835,
+  "home_baseline": 0.7584,
+  "margin_mae": 12.44,
   "bands": [
    {
     "band": "50-60%",
-    "n": 477,
-    "won": 265,
+    "n": 481,
+    "won": 268,
     "said": 0.551,
-    "happened": 0.556
+    "happened": 0.557
    },
    {
     "band": "60-70%",
-    "n": 523,
-    "won": 344,
+    "n": 524,
+    "won": 345,
     "said": 0.651,
     "happened": 0.658
    },
    {
     "band": "70-80%",
-    "n": 585,
-    "won": 452,
+    "n": 587,
+    "won": 454,
     "said": 0.751,
     "happened": 0.773
    },
    {
     "band": "80-90%",
-    "n": 639,
-    "won": 576,
+    "n": 642,
+    "won": 579,
     "said": 0.851,
-    "happened": 0.901
+    "happened": 0.902
    },
    {
     "band": "over 90%",
@@ -96,6 +96,106 @@
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-24",
+    "away": "St John's",
+    "home": "Seton Hall",
+    "pick": "St John's",
+    "conf": 0.527,
+    "pred_margin": -1.4,
+    "margin": -7,
+    "won": true
+   },
+   {
+    "date": "2026-12-24",
+    "away": "Idaho",
+    "home": "Arizona St",
+    "pick": "Arizona St",
+    "conf": 0.838,
+    "pred_margin": 12.7,
+    "margin": 12,
+    "won": true
+   },
+   {
+    "date": "2026-12-24",
+    "away": "WVU Tech",
+    "home": "Marshall",
+    "pick": "Marshall",
+    "conf": 0.755,
+    "pred_margin": 32.3,
+    "margin": 45,
+    "won": true
+   },
+   {
+    "date": "2026-12-24",
+    "away": "SE Louisiana",
+    "home": "Dayton",
+    "pick": "Dayton",
+    "conf": 0.812,
+    "pred_margin": 11.3,
+    "margin": 17,
+    "won": true
+   },
+   {
+    "date": "2026-12-23",
+    "away": "Marquette",
+    "home": "Butler",
+    "pick": "Marquette",
+    "conf": 0.585,
+    "pred_margin": -3.2,
+    "margin": -3,
+    "won": true
+   },
+   {
+    "date": "2026-12-23",
+    "away": "Santa Clara",
+    "home": "Oregon St",
+    "pick": "Oregon St",
+    "conf": 0.504,
+    "pred_margin": 0.1,
+    "margin": -15,
+    "won": false
+   },
+   {
+    "date": "2026-12-23",
+    "away": "New Mexico",
+    "home": "Boise St",
+    "pick": "New Mexico",
+    "conf": 0.588,
+    "pred_margin": -3.1,
+    "margin": -12,
+    "won": true
+   },
+   {
+    "date": "2026-12-23",
+    "away": "Georgetown",
+    "home": "UConn",
+    "pick": "UConn",
+    "conf": 0.884,
+    "pred_margin": 15.8,
+    "margin": 24,
+    "won": true
+   },
+   {
+    "date": "2026-12-23",
+    "away": "Ohio",
+    "home": "Robert Morris",
+    "pick": "Ohio",
+    "conf": 0.636,
+    "pred_margin": -5.2,
+    "margin": -18,
+    "won": true
+   },
+   {
+    "date": "2026-12-23",
+    "away": "NJIT",
+    "home": "Wagner",
+    "pick": "Wagner",
+    "conf": 0.731,
+    "pred_margin": 7.7,
+    "margin": 2,
+    "won": true
+   },
    {
     "date": "2026-12-23",
     "away": "Alabama St",
@@ -168,6 +268,16 @@
    },
    {
     "date": "2026-12-23",
+    "away": "Southern Utah",
+    "home": "Utah",
+    "pick": "Utah",
+    "conf": 0.794,
+    "pred_margin": 10.4,
+    "margin": 10,
+    "won": true
+   },
+   {
+    "date": "2026-12-23",
     "away": "La Salle",
     "home": "BYU",
     "pick": "BYU",
@@ -184,16 +294,6 @@
     "conf": 0.949,
     "pred_margin": 22.1,
     "margin": 15,
-    "won": true
-   },
-   {
-    "date": "2026-12-23",
-    "away": "Southern Utah",
-    "home": "Utah",
-    "pick": "Utah",
-    "conf": 0.794,
-    "pred_margin": 10.4,
-    "margin": 10,
     "won": true
    },
    {
@@ -278,6 +378,16 @@
    },
    {
     "date": "2026-12-23",
+    "away": "Chicago St",
+    "home": "Missouri",
+    "pick": "Missouri",
+    "conf": 0.866,
+    "pred_margin": 14.5,
+    "margin": 23,
+    "won": true
+   },
+   {
+    "date": "2026-12-23",
     "away": "St Thomas",
     "home": "Stanford",
     "pick": "Stanford",
@@ -288,12 +398,12 @@
    },
    {
     "date": "2026-12-23",
-    "away": "Chicago St",
-    "home": "Missouri",
-    "pick": "Missouri",
-    "conf": 0.866,
-    "pred_margin": 14.5,
-    "margin": 23,
+    "away": "UMBC",
+    "home": "Grand Canyon",
+    "pick": "Grand Canyon",
+    "conf": 0.886,
+    "pred_margin": 16.0,
+    "margin": 40,
     "won": true
    },
    {
@@ -318,16 +428,6 @@
    },
    {
     "date": "2026-12-23",
-    "away": "UMBC",
-    "home": "Grand Canyon",
-    "pick": "Grand Canyon",
-    "conf": 0.886,
-    "pred_margin": 16.0,
-    "margin": 40,
-    "won": true
-   },
-   {
-    "date": "2026-12-23",
     "away": "Mercer",
     "home": "Tennessee Tech",
     "pick": "Tennessee Tech",
@@ -348,6 +448,16 @@
    },
    {
     "date": "2026-12-23",
+    "away": "Furman",
+    "home": "ETSU",
+    "pick": "Furman",
+    "conf": 0.566,
+    "pred_margin": -2.6,
+    "margin": 2,
+    "won": false
+   },
+   {
+    "date": "2026-12-23",
     "away": "Marist",
     "home": "Cincinnati",
     "pick": "Cincinnati",
@@ -358,13 +468,13 @@
    },
    {
     "date": "2026-12-23",
-    "away": "Samford",
-    "home": "Chattanooga",
-    "pick": "Chattanooga",
-    "conf": 0.55,
-    "pred_margin": 0.7,
-    "margin": -4,
-    "won": false
+    "away": "Elon",
+    "home": "Radford",
+    "pick": "Radford",
+    "conf": 0.641,
+    "pred_margin": 3.7,
+    "margin": 4,
+    "won": true
    },
    {
     "date": "2026-12-23",
@@ -428,26 +538,6 @@
    },
    {
     "date": "2026-12-23",
-    "away": "Furman",
-    "home": "ETSU",
-    "pick": "Furman",
-    "conf": 0.566,
-    "pred_margin": -2.6,
-    "margin": 2,
-    "won": false
-   },
-   {
-    "date": "2026-12-23",
-    "away": "South Florida",
-    "home": "Charleston",
-    "pick": "South Florida",
-    "conf": 0.504,
-    "pred_margin": -0.7,
-    "margin": -5,
-    "won": true
-   },
-   {
-    "date": "2026-12-23",
     "away": "Saint Joseph's",
     "home": "Penn State",
     "pick": "Saint Joseph's",
@@ -455,6 +545,16 @@
     "pred_margin": -7.4,
     "margin": -11,
     "won": true
+   },
+   {
+    "date": "2026-12-23",
+    "away": "Samford",
+    "home": "Chattanooga",
+    "pick": "Chattanooga",
+    "conf": 0.55,
+    "pred_margin": 0.7,
+    "margin": -4,
+    "won": false
    },
    {
     "date": "2026-12-23",
@@ -498,12 +598,12 @@
    },
    {
     "date": "2026-12-23",
-    "away": "Elon",
-    "home": "Radford",
-    "pick": "Radford",
-    "conf": 0.641,
-    "pred_margin": 3.7,
-    "margin": 4,
+    "away": "South Florida",
+    "home": "Charleston",
+    "pick": "South Florida",
+    "conf": 0.504,
+    "pred_margin": -0.7,
+    "margin": -5,
     "won": true
    },
    {
@@ -514,46 +614,6 @@
     "conf": 0.769,
     "pred_margin": 9.3,
     "margin": 9,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Norfolk St",
-    "home": "Drexel",
-    "pick": "Drexel",
-    "conf": 0.823,
-    "pred_margin": 11.9,
-    "margin": 4,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Bethune",
-    "home": "Florida St",
-    "pick": "Florida St",
-    "conf": 0.886,
-    "pred_margin": 15.3,
-    "margin": 3,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "W Carolina",
-    "home": "Wofford",
-    "pick": "Wofford",
-    "conf": 0.592,
-    "pred_margin": 2.1,
-    "margin": -12,
-    "won": false
-   },
-   {
-    "date": "2026-12-22",
-    "away": "American",
-    "home": "Penn",
-    "pick": "Penn",
-    "conf": 0.804,
-    "pred_margin": 10.6,
-    "margin": 16,
     "won": true
    },
    {
@@ -578,22 +638,12 @@
    },
    {
     "date": "2026-12-22",
-    "away": "Long Island",
-    "home": "San Diego St",
-    "pick": "San Diego St",
-    "conf": 0.948,
-    "pred_margin": 22.6,
-    "margin": 37,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Northeastern",
-    "home": "California",
-    "pick": "California",
-    "conf": 0.888,
-    "pred_margin": 15.8,
-    "margin": 16,
+    "away": "Oakland",
+    "home": "Michigan St",
+    "pick": "Michigan St",
+    "conf": 0.976,
+    "pred_margin": 28.9,
+    "margin": 43,
     "won": true
    },
    {
@@ -608,12 +658,72 @@
    },
    {
     "date": "2026-12-22",
-    "away": "Oakland",
-    "home": "Michigan St",
-    "pick": "Michigan St",
-    "conf": 0.976,
-    "pred_margin": 28.9,
-    "margin": 43,
+    "away": "Norfolk St",
+    "home": "Drexel",
+    "pick": "Drexel",
+    "conf": 0.823,
+    "pred_margin": 11.9,
+    "margin": 4,
+    "won": true
+   },
+   {
+    "date": "2026-12-22",
+    "away": "Long Island",
+    "home": "San Diego St",
+    "pick": "San Diego St",
+    "conf": 0.948,
+    "pred_margin": 22.6,
+    "margin": 37,
+    "won": true
+   },
+   {
+    "date": "2026-12-22",
+    "away": "Bethune",
+    "home": "Florida St",
+    "pick": "Florida St",
+    "conf": 0.886,
+    "pred_margin": 15.3,
+    "margin": 3,
+    "won": true
+   },
+   {
+    "date": "2026-12-22",
+    "away": "American",
+    "home": "Penn",
+    "pick": "Penn",
+    "conf": 0.804,
+    "pred_margin": 10.6,
+    "margin": 16,
+    "won": true
+   },
+   {
+    "date": "2026-12-22",
+    "away": "W Carolina",
+    "home": "Wofford",
+    "pick": "Wofford",
+    "conf": 0.592,
+    "pred_margin": 2.1,
+    "margin": -12,
+    "won": false
+   },
+   {
+    "date": "2026-12-22",
+    "away": "NC A&T",
+    "home": "Charlotte",
+    "pick": "Charlotte",
+    "conf": 0.9,
+    "pred_margin": 16.4,
+    "margin": 19,
+    "won": true
+   },
+   {
+    "date": "2026-12-22",
+    "away": "Northeastern",
+    "home": "California",
+    "pick": "California",
+    "conf": 0.888,
+    "pred_margin": 15.8,
+    "margin": 16,
     "won": true
    },
    {
@@ -624,16 +734,6 @@
     "conf": 0.954,
     "pred_margin": 23.3,
     "margin": 17,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "NC A&T",
-    "home": "Charlotte",
-    "pick": "Charlotte",
-    "conf": 0.9,
-    "pred_margin": 16.4,
-    "margin": 19,
     "won": true
    },
    {
@@ -658,16 +758,6 @@
    },
    {
     "date": "2026-12-22",
-    "away": "Southern Miss",
-    "home": "Ole Miss",
-    "pick": "Ole Miss",
-    "conf": 0.895,
-    "pred_margin": 17.2,
-    "margin": 29,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
     "away": "MD Eastern",
     "home": "Liberty",
     "pick": "Liberty",
@@ -678,12 +768,12 @@
    },
    {
     "date": "2026-12-22",
-    "away": "Bakersfield",
-    "home": "San Diego",
-    "pick": "San Diego",
-    "conf": 0.741,
-    "pred_margin": 7.4,
-    "margin": 4,
+    "away": "Southern Miss",
+    "home": "Ole Miss",
+    "pick": "Ole Miss",
+    "conf": 0.895,
+    "pred_margin": 17.2,
+    "margin": 29,
     "won": true
    },
    {
@@ -698,22 +788,12 @@
    },
    {
     "date": "2026-12-22",
-    "away": "Stony Brook",
-    "home": "Brown",
-    "pick": "Stony Brook",
-    "conf": 0.667,
-    "pred_margin": -6.0,
-    "margin": 7,
-    "won": false
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Binghamton",
-    "home": "Syracuse",
-    "pick": "Syracuse",
-    "conf": 0.904,
-    "pred_margin": 17.5,
-    "margin": 48,
+    "away": "Bakersfield",
+    "home": "San Diego",
+    "pick": "San Diego",
+    "conf": 0.741,
+    "pred_margin": 7.4,
+    "margin": 4,
     "won": true
    },
    {
@@ -728,12 +808,32 @@
    },
    {
     "date": "2026-12-22",
+    "away": "Stony Brook",
+    "home": "Brown",
+    "pick": "Stony Brook",
+    "conf": 0.667,
+    "pred_margin": -6.0,
+    "margin": 7,
+    "won": false
+   },
+   {
+    "date": "2026-12-22",
     "away": "Presbyterian",
     "home": "Wake Forest",
     "pick": "Wake Forest",
     "conf": 0.806,
     "pred_margin": 10.7,
     "margin": 18,
+    "won": true
+   },
+   {
+    "date": "2026-12-22",
+    "away": "Binghamton",
+    "home": "Syracuse",
+    "pick": "Syracuse",
+    "conf": 0.904,
+    "pred_margin": 17.5,
+    "margin": 48,
     "won": true
    },
    {
@@ -795,106 +895,6 @@
     "pred_margin": 16.3,
     "margin": 70,
     "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Colgate",
-    "home": "Clemson",
-    "pick": "Clemson",
-    "conf": 0.677,
-    "pred_margin": 5.3,
-    "margin": 11,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "UT Martin",
-    "home": "Davidson",
-    "pick": "Davidson",
-    "conf": 0.856,
-    "pred_margin": 13.9,
-    "margin": 19,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Cornerstone",
-    "home": "Bowling Green",
-    "pick": "Bowling Green",
-    "conf": 0.952,
-    "pred_margin": 46.9,
-    "margin": 48,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Southwest",
-    "home": "North Texas",
-    "pick": "North Texas",
-    "conf": 0.906,
-    "pred_margin": 41.3,
-    "margin": 62,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Texas Southern",
-    "home": "Rice",
-    "pick": "Rice",
-    "conf": 0.912,
-    "pred_margin": 17.6,
-    "margin": -4,
-    "won": false
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Sacred Heart",
-    "home": "Kentucky",
-    "pick": "Kentucky",
-    "conf": 0.952,
-    "pred_margin": 23.3,
-    "margin": 25,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Coastal GA",
-    "home": "Georgia St",
-    "pick": "Georgia St",
-    "conf": 0.676,
-    "pred_margin": 29.2,
-    "margin": 32,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Alabama A&M",
-    "home": "NC State",
-    "pick": "NC State",
-    "conf": 0.84,
-    "pred_margin": 12.2,
-    "margin": 46,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Fairfield",
-    "home": "New Hampshire",
-    "pick": "Fairfield",
-    "conf": 0.649,
-    "pred_margin": -5.7,
-    "margin": -4,
-    "won": true
-   },
-   {
-    "date": "2026-12-22",
-    "away": "Towson",
-    "home": "UCF",
-    "pick": "UCF",
-    "conf": 0.637,
-    "pred_margin": 3.6,
-    "margin": 35,
-    "won": true
    }
   ]
  },
@@ -905,164 +905,68 @@
  },
  "games": [
   {
-   "date": "2026-12-23",
-   "neutral": false,
-   "mkt_margin": 3.6,
-   "mkt_total": 130.2,
-   "mkt_books": 7,
-   "home": "Wagner",
-   "away": "NJIT",
-   "p_home": 0.7306,
-   "pred_margin": 7.67,
-   "score_home": 69.9,
-   "score_away": 62.2,
-   "pred_total": 132.1,
-   "pick": "Wagner",
-   "confidence": 0.7306
-  },
-  {
-   "date": "2026-12-23",
-   "neutral": false,
-   "mkt_margin": -6.2,
-   "mkt_total": 147.7,
-   "mkt_books": 9,
-   "home": "Robert Morris",
-   "away": "Ohio",
-   "p_home": 0.364,
-   "pred_margin": -5.25,
-   "score_home": 70.3,
-   "score_away": 75.5,
-   "pred_total": 145.8,
-   "pick": "Ohio",
-   "confidence": 0.636
-  },
-  {
-   "date": "2026-12-23",
-   "neutral": false,
-   "mkt_margin": 14.1,
-   "mkt_total": 147.6,
-   "mkt_books": 9,
-   "home": "UConn",
-   "away": "Georgetown",
-   "p_home": 0.8837,
-   "pred_margin": 15.77,
-   "score_home": 82.8,
-   "score_away": 67.1,
-   "pred_total": 149.9,
-   "pick": "UConn",
-   "confidence": 0.8837
-  },
-  {
-   "date": "2026-12-23",
-   "neutral": true,
-   "mkt_margin": -3.2,
-   "mkt_total": 163.4,
-   "mkt_books": 9,
-   "home": "Boise St",
-   "away": "New Mexico",
-   "p_home": 0.4121,
-   "pred_margin": -3.13,
-   "score_home": 80.3,
-   "score_away": 83.4,
-   "pred_total": 163.7,
-   "pick": "New Mexico",
-   "confidence": 0.5879
-  },
-  {
-   "date": "2026-12-23",
-   "neutral": true,
-   "mkt_margin": 2.5,
-   "mkt_total": 167.7,
-   "mkt_books": 9,
-   "home": "Oregon St",
-   "away": "Santa Clara",
-   "p_home": 0.5042,
-   "pred_margin": 0.13,
-   "score_home": 83.8,
-   "score_away": 83.6,
-   "pred_total": 167.4,
-   "pick": "Oregon St",
-   "confidence": 0.5042
-  },
-  {
-   "date": "2026-12-23",
-   "neutral": false,
-   "mkt_margin": -7.9,
-   "mkt_total": 146.4,
-   "mkt_books": 9,
-   "home": "Butler",
-   "away": "Marquette",
-   "p_home": 0.4153,
-   "pred_margin": -3.21,
-   "score_home": 70.8,
-   "score_away": 74.0,
-   "pred_total": 144.7,
-   "pick": "Marquette",
-   "confidence": 0.5847
-  },
-  {
-   "date": "2026-12-23",
-   "neutral": false,
-   "mkt_margin": 16.6,
-   "mkt_total": 142.4,
-   "mkt_books": 7,
-   "home": "Dayton",
-   "away": "SE Louisiana",
-   "p_home": 0.8123,
-   "pred_margin": 11.34,
-   "score_home": 76.4,
-   "score_away": 65.0,
-   "pred_total": 141.4,
-   "pick": "Dayton",
-   "confidence": 0.8123
-  },
-  {
-   "date": "2026-12-23",
+   "date": "2026-12-27",
    "neutral": false,
    "mkt_margin": null,
    "mkt_total": null,
    "mkt_books": null,
-   "home": "Marshall",
-   "away": "WVU Tech",
-   "p_home": 0.7549,
-   "pred_margin": 32.26,
-   "score_home": 94.3,
-   "score_away": 62.0,
-   "pred_total": 156.3,
-   "pick": "Marshall",
-   "confidence": 0.7549
+   "home": "Duquesne",
+   "away": "Cleary",
+   "p_home": 0.8982,
+   "pred_margin": 40.59,
+   "score_home": 91.1,
+   "score_away": 50.6,
+   "pred_total": 141.7,
+   "pick": "Duquesne",
+   "confidence": 0.8982
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-27",
    "neutral": false,
-   "mkt_margin": 21.0,
-   "mkt_total": 145.2,
-   "mkt_books": 8,
-   "home": "Arizona St",
-   "away": "Idaho",
-   "p_home": 0.8375,
-   "pred_margin": 12.72,
-   "score_home": 80.4,
-   "score_away": 67.7,
-   "pred_total": 148.1,
-   "pick": "Arizona St",
-   "confidence": 0.8375
+   "mkt_margin": null,
+   "mkt_total": null,
+   "mkt_books": null,
+   "home": "Saint Louis",
+   "away": "Missouri Bapt",
+   "p_home": 0.9373,
+   "pred_margin": 44.77,
+   "score_home": 100.6,
+   "score_away": 55.9,
+   "pred_total": 156.5,
+   "pick": "Saint Louis",
+   "confidence": 0.9373
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-27",
    "neutral": false,
-   "mkt_margin": -8.1,
-   "mkt_total": 141.3,
-   "mkt_books": 9,
-   "home": "Seton Hall",
-   "away": "St John's",
-   "p_home": 0.4732,
-   "pred_margin": -1.36,
-   "score_home": 67.3,
-   "score_away": 68.7,
-   "pred_total": 136.0,
-   "pick": "St John's",
-   "confidence": 0.5268
+   "mkt_margin": null,
+   "mkt_total": null,
+   "mkt_books": null,
+   "home": "Sam Houston",
+   "away": "Lady of Lake",
+   "p_home": 0.9354,
+   "pred_margin": 44.52,
+   "score_home": 97.7,
+   "score_away": 53.2,
+   "pred_total": 151.0,
+   "pick": "Sam Houston",
+   "confidence": 0.9354
+  },
+  {
+   "date": "2026-12-27",
+   "neutral": false,
+   "mkt_margin": null,
+   "mkt_total": null,
+   "mkt_books": null,
+   "home": "George Mason",
+   "away": "McDaniel",
+   "p_home": 0.933,
+   "pred_margin": 44.21,
+   "score_home": 90.0,
+   "score_away": 45.8,
+   "pred_total": 135.9,
+   "pick": "George Mason",
+   "confidence": 0.933
   }
  ]
 }
