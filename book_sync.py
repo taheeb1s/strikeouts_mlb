@@ -45,6 +45,14 @@ NBA_STAT = {
 NHL_STAT = {"shots": "shots_on_goal", "goals": "goals"}
 
 
+def _norm_player(s):
+    """A player name reduced to something two feeds can agree on."""
+    s = str(s or "").lower().replace(".", "").replace("'", "").replace("-", " ")
+    parts = [w for w in s.split()
+             if w not in ("jr", "sr", "ii", "iii", "iv", "v")]
+    return " ".join(parts)
+
+
 def fetch(name):
     req = urllib.request.Request(f"{REPO}/{name}",
                                  headers={"User-Agent": "book-sync/1.0"})
@@ -158,6 +166,9 @@ def build_slate(max_age_hours=20.0):
     # probability against that line from the residual table below.
     nb = try_fetch("nba_model.json")
     if nb:
+        blend_w = (nb.get("blend") or {}).get("weight")
+        if blend_w:
+            out["blend_w"] = blend_w
         names = {"points": "Points", "rebounds": "Rebounds", "assists": "Assists",
                  "threes": "Threes", "pra": "P+R+A"}
         stat = {"points": "points", "rebounds": "rebounds", "assists": "assists",
@@ -177,7 +188,8 @@ def build_slate(max_age_hours=20.0):
                 if proj is None or proj < floor.get(k, 1):
                     continue
                 tbl = (nb.get("residuals") or {}).get(k)
-                c = call_for(tbl, proj)
+                hits = (p.get("hits") or {}).get(k) or []
+                c = call_for(tbl, proj, 1, hits, p.get("gp", 0), blend_w)
                 if c is None:
                     continue
                 n, q = c
@@ -186,6 +198,7 @@ def build_slate(max_age_hours=20.0):
                     {"t": "prop", "lg": "nba", "date": nb.get("date"),
                      "pid": p.get("athlete_id"), "stat": stat[k],
                      "proj": proj, "resid": f"nba:{k}", "step": 1,
+                     "hits": hits, "gp": p.get("gp", 0),
                      "line": n - 0.5, "side": "over"})
             if p.get("p_first"):
                 add("NBA", "First point", who, "Yes", None, p["p_first"], "",
@@ -252,6 +265,26 @@ def build_slate(max_age_hours=20.0):
                  "resid": f"nfl:{p['market']}", "step": step,
                  "line": n - 0.5, "side": "over"})
 
+    rc = try_fetch("receptions_proj.json")
+    if rc:
+        if rc.get("residuals"):
+            out["residuals"]["nfl:receptions"] = rc["residuals"]
+        for p in rc.get("players", []):
+            who = (f"{p['player']} · {p.get('pos','')} "
+                   f"{p['team']} vs {p.get('opponent','')}")
+            c = call_for(rc.get("residuals"), p.get("proj"))
+            if c is None:
+                continue
+            n, q = c
+            add("NFL", "Receptions", who, f"{n}+", p.get("proj"), q,
+                f"projection {p.get('proj'):g} · season avg "
+                f"{p.get('season_avg')}",
+                {"t": "prop", "lg": "nfl", "season": rc.get("season"),
+                 "week": rc.get("week"), "player": p.get("player"),
+                 "stat": "receptions", "proj": p.get("proj"),
+                 "resid": "nfl:receptions", "step": 1,
+                 "line": n - 0.5, "side": "over"})
+
     qb = try_fetch("qb_model.json")
     if qb:
         for p in qb.get("players", []):
@@ -312,7 +345,22 @@ def _bands(table):
     return []
 
 
-def call_for(table, proj, step=1):
+def blended(q, hits, gp, n, w):
+    """The model's probability pulled toward what the player has done.
+
+    The residual table is built on past seasons, so it is a year stale,
+    and on a held-out half-season it ran nearly four points too confident.
+    The player's own hit rate this season is almost unbiased but noisy.
+    Shrinking one toward the other beats both.
+    """
+    if q is None or not w or not gp or gp < 3:
+        return q
+    if not hits or n < 1 or n > len(hits):
+        return q
+    return (hits[n - 1] + w * q) / (gp + w)
+
+
+def call_for(table, proj, step=1, hits=None, gp=0, w=None):
     """The highest whole number the model still makes more likely than not.
 
     A counting stat reads as "3+", not as a half-point line and a decimal.
@@ -346,6 +394,7 @@ def call_for(table, proj, step=1):
     while n >= step:
         need = n - 0.5 - proj
         q = sum(1 for x in r if x > need) / len(r)
+        q = blended(q, hits, gp, n, w)
         if q >= 0.5:
             return n, round(q, 4)
         n -= step
@@ -461,8 +510,8 @@ def grade_one(k, R):
 
     # ---- player lines -----------------------------------------------------
     if t in ("prop", "atleast", "first"):
-        if k.get("pid") is None:
-            return None, "no player id stored"
+        if k.get("pid") is None and not k.get("player"):
+            return None, "no player id or name stored"
 
         if lg == "nba":
             b = R.nba_box(season_of(k["date"]))
@@ -500,7 +549,16 @@ def grade_one(k, R):
             if st is None:
                 return None, "player stats unavailable"
             wk = st[st.week == k["week"]]
-            d = wk[wk.player_id.astype(str) == str(k["pid"])]
+            if k.get("pid") is not None:
+                d = wk[wk.player_id.astype(str) == str(k["pid"])]
+            else:
+                # The receptions file publishes names, not ids. Both sides
+                # come from the same nflverse feed, so the names agree -
+                # but strip punctuation and suffixes anyway, because every
+                # name match in this project that was trusted raw has
+                # eventually broken on one.
+                want = _norm_player(k.get("player", ""))
+                d = wk[wk.player_display_name.map(_norm_player) == want]
             if not len(d):
                 if len(wk):
                     return "push", "did not play, treated as void"
