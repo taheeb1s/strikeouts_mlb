@@ -1,5 +1,5 @@
 {
- "graded": 251,
+ "graded": 253,
  "weeks": [
   5,
   6,
@@ -11,21 +11,46 @@
   12,
   13,
   14,
-  15
+  15,
+  16
  ],
  "markets": {
   "completions": {
-   "mae": 4.537,
-   "bias": -0.252,
-   "actual_mean": 20.71
+   "mae": 4.533,
+   "bias": -0.219,
+   "actual_mean": 20.66
   },
   "passing_yards": {
-   "mae": 58.426,
-   "bias": -4.126,
-   "actual_mean": 235.58
+   "mae": 58.773,
+   "bias": -3.285,
+   "actual_mean": 234.64
   }
  },
  "recent": [
+  {
+   "week": 16,
+   "player": "C.J. Stroud",
+   "completions": [
+    21.5,
+    16.0
+   ],
+   "passing_yards": [
+    247.8,
+    114.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Tanner McKee",
+   "completions": [
+    16.5,
+    14.0
+   ],
+   "passing_yards": [
+    189.8,
+    119.0
+   ]
+  },
   {
    "week": 15,
    "player": "Patrick Mahomes",
@@ -2401,31 +2426,7 @@
     249.7,
     274.0
    ]
-  },
-  {
-   "week": 7,
-   "player": "Joe Burrow",
-   "completions": [
-    24.0,
-    22.0
-   ],
-   "passing_yards": [
-    246.5,
-    292.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Brock Purdy",
-   "completions": [
-    22.5,
-    27.0
-   ],
-   "passing_yards": [
-    277.0,
-    288.0
-   ]
   }
  ],
- "generated_at": "2026-12-24T15:13:46+00:00"
+ "generated_at": "2026-12-25T15:20:43+00:00"
 }

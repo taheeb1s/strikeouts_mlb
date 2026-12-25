@@ -1,5 +1,5 @@
 {
- "graded": 1429,
+ "graded": 1439,
  "weeks": [
   6,
   7,
@@ -10,45 +10,126 @@
   12,
   13,
   14,
-  15
+  15,
+  16
  ],
- "model_mae": 1.535,
+ "model_mae": 1.534,
  "naive_mae": 1.556,
- "gap": 0.021,
+ "gap": 0.022,
  "se": 1.1,
  "market_mae": 1.43,
- "floor_hit": 0.7096,
- "floor_hit_naive": 0.6382,
- "at_least_2": 0.7068,
+ "floor_hit": 0.7088,
+ "floor_hit_naive": 0.6379,
+ "at_least_2": 0.7067,
  "bet": {
-  "n": 1426,
-  "raw": 0.5372,
-  "floored": 0.5245,
-  "floored_under_share": 0.9748,
-  "always_under": 0.5231,
+  "n": 1436,
+  "raw": 0.5376,
+  "floored": 0.5251,
+  "floored_under_share": 0.9749,
+  "always_under": 0.5237,
   "break_even": 0.524
  },
  "by_pos": [
   {
    "pos": "WR",
-   "n": 767,
+   "n": 772,
    "model": 1.618,
    "naive": 1.574
   },
   {
    "pos": "TE",
-   "n": 364,
+   "n": 368,
    "model": 1.489,
-   "naive": 1.566
+   "naive": 1.571
   },
   {
    "pos": "RB",
-   "n": 298,
-   "model": 1.376,
-   "naive": 1.497
+   "n": 299,
+   "model": 1.371,
+   "naive": 1.492
   }
  ],
  "recent": [
+  {
+   "week": 16,
+   "player": "Dallas Goedert",
+   "pos": "TE",
+   "proj": 2.6,
+   "actual": 3,
+   "err": -0.4
+  },
+  {
+   "week": 16,
+   "player": "Dalton Schultz",
+   "pos": "TE",
+   "proj": 3.6,
+   "actual": 0,
+   "err": 3.6
+  },
+  {
+   "week": 16,
+   "player": "DeVonta Smith",
+   "pos": "WR",
+   "proj": 4.9,
+   "actual": 3,
+   "err": 1.9
+  },
+  {
+   "week": 16,
+   "player": "Eli Stowers",
+   "pos": "TE",
+   "proj": 2.0,
+   "actual": 0,
+   "err": 2.0
+  },
+  {
+   "week": 16,
+   "player": "Foster Moreau",
+   "pos": "TE",
+   "proj": 1.3,
+   "actual": 1,
+   "err": 0.3
+  },
+  {
+   "week": 16,
+   "player": "Makai Lemon",
+   "pos": "WR",
+   "proj": 2.9,
+   "actual": 4,
+   "err": -1.1
+  },
+  {
+   "week": 16,
+   "player": "Marvin Harrison Jr.",
+   "pos": "WR",
+   "proj": 2.9,
+   "actual": 6,
+   "err": -3.1
+  },
+  {
+   "week": 16,
+   "player": "Nico Collins",
+   "pos": "WR",
+   "proj": 4.0,
+   "actual": 3,
+   "err": 1.0
+  },
+  {
+   "week": 16,
+   "player": "Woody Marks",
+   "pos": "RB",
+   "proj": 1.9,
+   "actual": 2,
+   "err": -0.1
+  },
+  {
+   "week": 16,
+   "player": "Xavier Hutchinson",
+   "pos": "WR",
+   "proj": 3.7,
+   "actual": 3,
+   "err": 0.7
+  },
   {
    "week": 15,
    "player": "AJ Barner",
@@ -1568,87 +1649,7 @@
    "proj": 1.5,
    "actual": 0,
    "err": 1.5
-  },
-  {
-   "week": 15,
-   "player": "Ty Johnson",
-   "pos": "RB",
-   "proj": 2.7,
-   "actual": 2,
-   "err": 0.7
-  },
-  {
-   "week": 15,
-   "player": "Tyler Allgeier",
-   "pos": "RB",
-   "proj": 1.6,
-   "actual": 1,
-   "err": 0.6
-  },
-  {
-   "week": 15,
-   "player": "Tyler Higbee",
-   "pos": "TE",
-   "proj": 2.7,
-   "actual": 1,
-   "err": 1.7
-  },
-  {
-   "week": 15,
-   "player": "Tyler Warren",
-   "pos": "TE",
-   "proj": 4.1,
-   "actual": 8,
-   "err": -3.9
-  },
-  {
-   "week": 15,
-   "player": "Woody Marks",
-   "pos": "RB",
-   "proj": 2.3,
-   "actual": 3,
-   "err": -0.7
-  },
-  {
-   "week": 15,
-   "player": "Xavier Hutchinson",
-   "pos": "WR",
-   "proj": 2.8,
-   "actual": 4,
-   "err": -1.2
-  },
-  {
-   "week": 15,
-   "player": "Xavier Restrepo",
-   "pos": "WR",
-   "proj": 2.2,
-   "actual": 8,
-   "err": -5.8
-  },
-  {
-   "week": 15,
-   "player": "Xavier Worthy",
-   "pos": "WR",
-   "proj": 1.9,
-   "actual": 1,
-   "err": 0.9
-  },
-  {
-   "week": 15,
-   "player": "Zachariah Branch",
-   "pos": "WR",
-   "proj": 1.7,
-   "actual": 3,
-   "err": -1.3
-  },
-  {
-   "week": 15,
-   "player": "Zavion Thomas",
-   "pos": "WR",
-   "proj": 1.9,
-   "actual": 1,
-   "err": 0.9
   }
  ],
- "generated_at": "2026-12-24T15:13:06+00:00"
+ "generated_at": "2026-12-25T15:19:48+00:00"
 }
