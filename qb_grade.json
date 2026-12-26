@@ -1,5 +1,5 @@
 {
- "graded": 253,
+ "graded": 259,
  "weeks": [
   5,
   6,
@@ -16,17 +16,29 @@
  ],
  "markets": {
   "completions": {
-   "mae": 4.533,
-   "bias": -0.219,
-   "actual_mean": 20.66
+   "mae": 4.516,
+   "bias": -0.271,
+   "actual_mean": 20.7
   },
   "passing_yards": {
-   "mae": 58.773,
-   "bias": -3.285,
-   "actual_mean": 234.64
+   "mae": 59.034,
+   "bias": -2.877,
+   "actual_mean": 234.44
   }
  },
  "recent": [
+  {
+   "week": 16,
+   "player": "Josh Allen",
+   "completions": [
+    22.1,
+    26.0
+   ],
+   "passing_yards": [
+    253.5,
+    291.0
+   ]
+  },
   {
    "week": 16,
    "player": "C.J. Stroud",
@@ -37,6 +49,66 @@
    "passing_yards": [
     247.8,
     114.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Matthew Stafford",
+   "completions": [
+    21.2,
+    24.0
+   ],
+   "passing_yards": [
+    273.8,
+    191.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Caleb Williams",
+   "completions": [
+    20.9,
+    17.0
+   ],
+   "passing_yards": [
+    237.0,
+    120.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Bo Nix",
+   "completions": [
+    20.2,
+    28.0
+   ],
+   "passing_yards": [
+    222.3,
+    311.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Jordan Love",
+   "completions": [
+    18.9,
+    21.0
+   ],
+   "passing_yards": [
+    229.0,
+    270.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Sam Darnold",
+   "completions": [
+    16.7,
+    19.0
+   ],
+   "passing_yards": [
+    226.3,
+    173.0
    ]
   },
   {
@@ -2354,79 +2426,7 @@
     202.6,
     272.0
    ]
-  },
-  {
-   "week": 7,
-   "player": "Deshaun Watson",
-   "completions": [
-    17.9,
-    25.0
-   ],
-   "passing_yards": [
-    203.8,
-    308.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Patrick Mahomes",
-   "completions": [
-    19.0,
-    19.0
-   ],
-   "passing_yards": [
-    243.2,
-    165.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Sam Darnold",
-   "completions": [
-    20.8,
-    20.0
-   ],
-   "passing_yards": [
-    235.6,
-    257.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Kyler Murray",
-   "completions": [
-    19.3,
-    14.0
-   ],
-   "passing_yards": [
-    229.5,
-    150.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Daniel Jones",
-   "completions": [
-    19.8,
-    13.0
-   ],
-   "passing_yards": [
-    228.8,
-    108.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Jordan Love",
-   "completions": [
-    23.7,
-    27.0
-   ],
-   "passing_yards": [
-    249.7,
-    274.0
-   ]
   }
  ],
- "generated_at": "2026-12-25T15:20:43+00:00"
+ "generated_at": "2026-12-26T13:54:04+00:00"
 }

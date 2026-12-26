@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-25T15:19:19+00:00",
+ "generated_at": "2026-12-26T13:52:39+00:00",
  "backtest": {
-  "games": 1643,
-  "accuracy": 0.6348,
-  "home_baseline": 0.5423,
+  "games": 1646,
+  "accuracy": 0.6355,
+  "home_baseline": 0.5425,
   "seasons": "2021-2026"
  },
  "ratings": {
-  "BUF": 1731.8,
+  "BUF": 1745.3,
   "SF": 1722.8,
-  "SEA": 1678.1,
-  "CHI": 1665.3,
+  "SEA": 1691.1,
+  "CHI": 1670.9,
   "DET": 1645.9,
   "JAX": 1642.4,
-  "DEN": 1633.8,
+  "DEN": 1620.3,
   "MIN": 1615.7,
-  "LA": 1603.2,
+  "LA": 1590.2,
   "NE": 1586.7,
   "KC": 1576.9,
   "PIT": 1553.8,
   "CIN": 1549.8,
-  "GB": 1546.5,
+  "GB": 1540.9,
   "CAR": 1521.0,
   "HOU": 1518.9,
   "OAK": 1490.3,
@@ -42,25 +42,25 @@
   "MIA": 1294.5
  },
  "results": {
-  "graded": 223,
-  "won": 141,
+  "graded": 226,
+  "won": 144,
   "lost": 82,
   "ats": {
-   "graded": 216,
-   "won": 116,
-   "lost": 100,
+   "graded": 219,
+   "won": 117,
+   "lost": 102,
    "push": 7,
-   "win_pct": 0.537,
-   "avg_disagreement": 2.5,
+   "win_pct": 0.5342,
+   "avg_disagreement": 2.49,
    "bands": [
     {
      "band": "under 2",
-     "n": 110,
-     "won": 64
+     "n": 112,
+     "won": 65
     },
     {
      "band": "2 to 4",
-     "n": 61,
+     "n": 62,
      "won": 31
     },
     {
@@ -76,38 +76,38 @@
    ]
   },
   "totals": {
-   "graded": 223,
-   "won": 110,
-   "lost": 113,
+   "graded": 226,
+   "won": 111,
+   "lost": 115,
    "push": 0,
-   "win_pct": 0.4933,
-   "over_rate": 0.5471,
+   "win_pct": 0.4912,
+   "over_rate": 0.5487,
    "avg_disagreement": 2.87
   },
-  "win_pct": 0.6323,
-  "home_baseline": 0.5157,
-  "margin_mae": 9.64,
+  "win_pct": 0.6372,
+  "home_baseline": 0.5177,
+  "margin_mae": 9.55,
   "bands": [
    {
     "band": "50-60%",
-    "n": 66,
-    "won": 35,
+    "n": 67,
+    "won": 36,
     "said": 0.553,
-    "happened": 0.53
+    "happened": 0.537
    },
    {
     "band": "60-70%",
-    "n": 77,
-    "won": 40,
-    "said": 0.65,
-    "happened": 0.519
+    "n": 78,
+    "won": 41,
+    "said": 0.651,
+    "happened": 0.526
    },
    {
     "band": "70-80%",
-    "n": 49,
-    "won": 37,
+    "n": 50,
+    "won": 38,
     "said": 0.748,
-    "happened": 0.755
+    "happened": 0.76
    },
    {
     "band": "80-90%",
@@ -120,12 +120,52 @@
   "recent": [
    {
     "week": 16,
+    "away": "BUF",
+    "home": "DEN",
+    "pick": "BUF",
+    "conf": 0.571,
+    "pred_margin": -2.0,
+    "margin": -4,
+    "won": true
+   },
+   {
+    "week": 16,
+    "away": "LA",
+    "home": "SEA",
+    "pick": "SEA",
+    "conf": 0.67,
+    "pred_margin": 4.9,
+    "margin": 7,
+    "won": true
+   },
+   {
+    "week": 16,
     "away": "HOU",
     "home": "PHI",
     "pick": "HOU",
     "conf": 0.632,
     "pred_margin": -3.8,
     "margin": -4,
+    "won": true
+   },
+   {
+    "week": 16,
+    "away": "GB",
+    "home": "CHI",
+    "pick": "CHI",
+    "conf": 0.723,
+    "pred_margin": 6.7,
+    "margin": 2,
+    "won": true
+   },
+   {
+    "week": 15,
+    "away": "SF",
+    "home": "LAC",
+    "pick": "SF",
+    "conf": 0.838,
+    "pred_margin": -11.4,
+    "margin": -10,
     "won": true
    },
    {
@@ -140,12 +180,52 @@
    },
    {
     "week": 15,
+    "away": "NE",
+    "home": "KC",
+    "pick": "KC",
+    "conf": 0.603,
+    "pred_margin": 2.9,
+    "margin": -3,
+    "won": false
+   },
+   {
+    "week": 15,
+    "away": "SEA",
+    "home": "PHI",
+    "pick": "SEA",
+    "conf": 0.808,
+    "pred_margin": -10.0,
+    "margin": -8,
+    "won": true
+   },
+   {
+    "week": 15,
+    "away": "IND",
+    "home": "TEN",
+    "pick": "IND",
+    "conf": 0.598,
+    "pred_margin": -2.8,
+    "margin": 6,
+    "won": false
+   },
+   {
+    "week": 15,
     "away": "NO",
     "home": "TB",
     "pick": "TB",
     "conf": 0.723,
     "pred_margin": 6.7,
     "margin": -12,
+    "won": false
+   },
+   {
+    "week": 15,
+    "away": "CIN",
+    "home": "CAR",
+    "pick": "CIN",
+    "conf": 0.584,
+    "pred_margin": -2.4,
+    "margin": 25,
     "won": false
    },
    {
@@ -180,36 +260,6 @@
    },
    {
     "week": 15,
-    "away": "SF",
-    "home": "LAC",
-    "pick": "SF",
-    "conf": 0.838,
-    "pred_margin": -11.4,
-    "margin": -10,
-    "won": true
-   },
-   {
-    "week": 15,
-    "away": "DET",
-    "home": "MIN",
-    "pick": "MIN",
-    "conf": 0.572,
-    "pred_margin": 2.0,
-    "margin": -3,
-    "won": false
-   },
-   {
-    "week": 15,
-    "away": "IND",
-    "home": "TEN",
-    "pick": "IND",
-    "conf": 0.598,
-    "pred_margin": -2.8,
-    "margin": 6,
-    "won": false
-   },
-   {
-    "week": 15,
     "away": "NYJ",
     "home": "ARI",
     "pick": "ARI",
@@ -230,42 +280,12 @@
    },
    {
     "week": 15,
-    "away": "NE",
-    "home": "KC",
-    "pick": "KC",
-    "conf": 0.603,
-    "pred_margin": 2.9,
-    "margin": -3,
-    "won": false
-   },
-   {
-    "week": 15,
     "away": "DEN",
     "home": "LV",
     "pick": "DEN",
     "conf": 0.791,
     "pred_margin": -9.2,
     "margin": -1,
-    "won": true
-   },
-   {
-    "week": 15,
-    "away": "CIN",
-    "home": "CAR",
-    "pick": "CIN",
-    "conf": 0.584,
-    "pred_margin": -2.4,
-    "margin": 25,
-    "won": false
-   },
-   {
-    "week": 15,
-    "away": "SEA",
-    "home": "PHI",
-    "pick": "SEA",
-    "conf": 0.808,
-    "pred_margin": -10.0,
-    "margin": -8,
     "won": true
    },
    {
@@ -279,73 +299,13 @@
     "won": true
    },
    {
-    "week": 14,
-    "away": "NYG",
-    "home": "SEA",
-    "pick": "SEA",
-    "conf": 0.785,
-    "pred_margin": 9.0,
-    "margin": 28,
-    "won": true
-   },
-   {
-    "week": 14,
-    "away": "NO",
-    "home": "CAR",
-    "pick": "CAR",
-    "conf": 0.714,
-    "pred_margin": 6.3,
-    "margin": 17,
-    "won": true
-   },
-   {
-    "week": 14,
-    "away": "MIN",
-    "home": "NE",
+    "week": 15,
+    "away": "DET",
+    "home": "MIN",
     "pick": "MIN",
-    "conf": 0.501,
-    "pred_margin": -0.0,
-    "margin": -1,
-    "won": true
-   },
-   {
-    "week": 14,
-    "away": "CHI",
-    "home": "MIA",
-    "pick": "CHI",
-    "conf": 0.862,
-    "pred_margin": -12.7,
-    "margin": -6,
-    "won": true
-   },
-   {
-    "week": 14,
-    "away": "TEN",
-    "home": "DET",
-    "pick": "DET",
-    "conf": 0.899,
-    "pred_margin": 15.2,
-    "margin": 7,
-    "won": true
-   },
-   {
-    "week": 14,
-    "away": "DEN",
-    "home": "NYJ",
-    "pick": "DEN",
-    "conf": 0.779,
-    "pred_margin": -8.8,
-    "margin": -2,
-    "won": true
-   },
-   {
-    "week": 14,
-    "away": "TB",
-    "home": "BAL",
-    "pick": "BAL",
-    "conf": 0.552,
-    "pred_margin": 1.4,
-    "margin": -1,
+    "conf": 0.572,
+    "pred_margin": 2.0,
+    "margin": -3,
     "won": false
    },
    {
@@ -360,42 +320,32 @@
    },
    {
     "week": 14,
-    "away": "HOU",
-    "home": "WAS",
-    "pick": "HOU",
-    "conf": 0.571,
-    "pred_margin": -2.0,
-    "margin": 3,
-    "won": false
+    "away": "NYG",
+    "home": "SEA",
+    "pick": "SEA",
+    "conf": 0.785,
+    "pred_margin": 9.0,
+    "margin": 28,
+    "won": true
    },
    {
     "week": 14,
-    "away": "LAC",
-    "home": "LV",
-    "pick": "LV",
-    "conf": 0.646,
-    "pred_margin": 4.2,
-    "margin": -23,
-    "won": false
+    "away": "MIN",
+    "home": "NE",
+    "pick": "MIN",
+    "conf": 0.501,
+    "pred_margin": -0.0,
+    "margin": -1,
+    "won": true
    },
    {
     "week": 14,
-    "away": "KC",
-    "home": "CIN",
-    "pick": "KC",
-    "conf": 0.509,
-    "pred_margin": -0.3,
-    "margin": 10,
-    "won": false
-   },
-   {
-    "week": 14,
-    "away": "PIT",
-    "home": "JAX",
-    "pick": "JAX",
-    "conf": 0.6,
-    "pred_margin": 2.8,
-    "margin": 18,
+    "away": "DEN",
+    "home": "NYJ",
+    "pick": "DEN",
+    "conf": 0.779,
+    "pred_margin": -8.8,
+    "margin": -2,
     "won": true
    },
    {
@@ -420,6 +370,26 @@
    },
    {
     "week": 14,
+    "away": "NO",
+    "home": "CAR",
+    "pick": "CAR",
+    "conf": 0.714,
+    "pred_margin": 6.3,
+    "margin": 17,
+    "won": true
+   },
+   {
+    "week": 14,
+    "away": "PIT",
+    "home": "JAX",
+    "pick": "JAX",
+    "conf": 0.6,
+    "pred_margin": 2.8,
+    "margin": 18,
+    "won": true
+   },
+   {
+    "week": 14,
     "away": "ATL",
     "home": "CLE",
     "pick": "CLE",
@@ -429,13 +399,83 @@
     "won": true
    },
    {
+    "week": 14,
+    "away": "TEN",
+    "home": "DET",
+    "pick": "DET",
+    "conf": 0.899,
+    "pred_margin": 15.2,
+    "margin": 7,
+    "won": true
+   },
+   {
+    "week": 14,
+    "away": "KC",
+    "home": "CIN",
+    "pick": "KC",
+    "conf": 0.509,
+    "pred_margin": -0.3,
+    "margin": 10,
+    "won": false
+   },
+   {
+    "week": 14,
+    "away": "CHI",
+    "home": "MIA",
+    "pick": "CHI",
+    "conf": 0.862,
+    "pred_margin": -12.7,
+    "margin": -6,
+    "won": true
+   },
+   {
+    "week": 14,
+    "away": "TB",
+    "home": "BAL",
+    "pick": "BAL",
+    "conf": 0.552,
+    "pred_margin": 1.4,
+    "margin": -1,
+    "won": false
+   },
+   {
+    "week": 14,
+    "away": "HOU",
+    "home": "WAS",
+    "pick": "HOU",
+    "conf": 0.571,
+    "pred_margin": -2.0,
+    "margin": 3,
+    "won": false
+   },
+   {
+    "week": 14,
+    "away": "LAC",
+    "home": "LV",
+    "pick": "LV",
+    "conf": 0.646,
+    "pred_margin": 4.2,
+    "margin": -23,
+    "won": false
+   },
+   {
     "week": 13,
-    "away": "SF",
-    "home": "NYG",
-    "pick": "SF",
-    "conf": 0.696,
-    "pred_margin": -5.8,
-    "margin": -10,
+    "away": "BUF",
+    "home": "NE",
+    "pick": "BUF",
+    "conf": 0.659,
+    "pred_margin": -4.6,
+    "margin": 2,
+    "won": false
+   },
+   {
+    "week": 13,
+    "away": "CAR",
+    "home": "MIN",
+    "pick": "MIN",
+    "conf": 0.739,
+    "pred_margin": 7.2,
+    "margin": 13,
     "won": true
    },
    {
@@ -460,16 +500,6 @@
    },
    {
     "week": 13,
-    "away": "MIA",
-    "home": "DEN",
-    "pick": "DEN",
-    "conf": 0.884,
-    "pred_margin": 14.1,
-    "margin": 31,
-    "won": true
-   },
-   {
-    "week": 13,
     "away": "GB",
     "home": "NO",
     "pick": "GB",
@@ -480,23 +510,13 @@
    },
    {
     "week": 13,
-    "away": "CAR",
-    "home": "MIN",
-    "pick": "MIN",
-    "conf": 0.739,
-    "pred_margin": 7.2,
-    "margin": 13,
+    "away": "SF",
+    "home": "NYG",
+    "pick": "SF",
+    "conf": 0.696,
+    "pred_margin": -5.8,
+    "margin": -10,
     "won": true
-   },
-   {
-    "week": 13,
-    "away": "BUF",
-    "home": "NE",
-    "pick": "BUF",
-    "conf": 0.659,
-    "pred_margin": -4.6,
-    "margin": 2,
-    "won": false
    },
    {
     "week": 13,
@@ -510,32 +530,32 @@
    },
    {
     "week": 13,
+    "away": "DET",
+    "home": "ATL",
+    "pick": "DET",
+    "conf": 0.723,
+    "pred_margin": -6.7,
+    "margin": -8,
+    "won": true
+   },
+   {
+    "week": 13,
+    "away": "DAL",
+    "home": "SEA",
+    "pick": "SEA",
+    "conf": 0.802,
+    "pred_margin": 9.7,
+    "margin": 26,
+    "won": true
+   },
+   {
+    "week": 13,
     "away": "HOU",
     "home": "PIT",
     "pick": "PIT",
     "conf": 0.596,
     "pred_margin": 2.7,
     "margin": 3,
-    "won": true
-   },
-   {
-    "week": 13,
-    "away": "CIN",
-    "home": "CLE",
-    "pick": "CIN",
-    "conf": 0.681,
-    "pred_margin": -5.3,
-    "margin": 17,
-    "won": false
-   },
-   {
-    "week": 13,
-    "away": "JAX",
-    "home": "CHI",
-    "pick": "CHI",
-    "conf": 0.605,
-    "pred_margin": 3.0,
-    "margin": 18,
     "won": true
    },
    {
@@ -550,23 +570,73 @@
    },
    {
     "week": 13,
-    "away": "DAL",
-    "home": "SEA",
-    "pick": "SEA",
-    "conf": 0.802,
-    "pred_margin": 9.7,
-    "margin": 26,
+    "away": "MIA",
+    "home": "DEN",
+    "pick": "DEN",
+    "conf": 0.884,
+    "pred_margin": 14.1,
+    "margin": 31,
     "won": true
    },
    {
     "week": 13,
-    "away": "DET",
-    "home": "ATL",
-    "pick": "DET",
-    "conf": 0.723,
-    "pred_margin": -6.7,
-    "margin": -8,
+    "away": "JAX",
+    "home": "CHI",
+    "pick": "CHI",
+    "conf": 0.605,
+    "pred_margin": 3.0,
+    "margin": 18,
     "won": true
+   },
+   {
+    "week": 13,
+    "away": "CIN",
+    "home": "CLE",
+    "pick": "CIN",
+    "conf": 0.681,
+    "pred_margin": -5.3,
+    "margin": 17,
+    "won": false
+   },
+   {
+    "week": 12,
+    "away": "LV",
+    "home": "CLE",
+    "pick": "CLE",
+    "conf": 0.663,
+    "pred_margin": 4.7,
+    "margin": -3,
+    "won": false
+   },
+   {
+    "week": 12,
+    "away": "CAR",
+    "home": "TB",
+    "pick": "TB",
+    "conf": 0.616,
+    "pred_margin": 3.3,
+    "margin": -18,
+    "won": false
+   },
+   {
+    "week": 12,
+    "away": "GB",
+    "home": "LA",
+    "pick": "LA",
+    "conf": 0.672,
+    "pred_margin": 5.0,
+    "margin": 13,
+    "won": true
+   },
+   {
+    "week": 12,
+    "away": "CHI",
+    "home": "DET",
+    "pick": "DET",
+    "conf": 0.569,
+    "pred_margin": 1.9,
+    "margin": -4,
+    "won": false
    },
    {
     "week": 12,
@@ -590,22 +660,22 @@
    },
    {
     "week": 12,
-    "away": "GB",
-    "home": "LA",
-    "pick": "LA",
-    "conf": 0.672,
-    "pred_margin": 5.0,
-    "margin": 13,
-    "won": true
+    "away": "DEN",
+    "home": "PIT",
+    "pick": "DEN",
+    "conf": 0.615,
+    "pred_margin": -3.3,
+    "margin": 22,
+    "won": false
    },
    {
     "week": 12,
-    "away": "NYG",
-    "home": "IND",
-    "pick": "NYG",
-    "conf": 0.581,
-    "pred_margin": -2.3,
-    "margin": -4,
+    "away": "NO",
+    "home": "CIN",
+    "pick": "CIN",
+    "conf": 0.822,
+    "pred_margin": 10.6,
+    "margin": 10,
     "won": true
    },
    {
@@ -620,22 +690,32 @@
    },
    {
     "week": 12,
+    "away": "NYG",
+    "home": "IND",
+    "pick": "NYG",
+    "conf": 0.581,
+    "pred_margin": -2.3,
+    "margin": -4,
+    "won": true
+   },
+   {
+    "week": 12,
+    "away": "TEN",
+    "home": "JAX",
+    "pick": "JAX",
+    "conf": 0.91,
+    "pred_margin": 16.1,
+    "margin": 17,
+    "won": true
+   },
+   {
+    "week": 12,
     "away": "NYJ",
     "home": "MIA",
     "pick": "MIA",
     "conf": 0.591,
     "pred_margin": 2.6,
     "margin": -11,
-    "won": false
-   },
-   {
-    "week": 12,
-    "away": "DEN",
-    "home": "PIT",
-    "pick": "DEN",
-    "conf": 0.615,
-    "pred_margin": -3.3,
-    "margin": 22,
     "won": false
    },
    {
@@ -660,16 +740,6 @@
    },
    {
     "week": 12,
-    "away": "SEA",
-    "home": "SF",
-    "pick": "SF",
-    "conf": 0.595,
-    "pred_margin": 2.7,
-    "margin": 3,
-    "won": true
-   },
-   {
-    "week": 12,
     "away": "WAS",
     "home": "ARI",
     "pick": "WAS",
@@ -680,82 +750,12 @@
    },
    {
     "week": 12,
-    "away": "CAR",
-    "home": "TB",
-    "pick": "TB",
-    "conf": 0.616,
-    "pred_margin": 3.3,
-    "margin": -18,
-    "won": false
-   },
-   {
-    "week": 12,
-    "away": "LV",
-    "home": "CLE",
-    "pick": "CLE",
-    "conf": 0.663,
-    "pred_margin": 4.7,
-    "margin": -3,
-    "won": false
-   },
-   {
-    "week": 12,
-    "away": "TEN",
-    "home": "JAX",
-    "pick": "JAX",
-    "conf": 0.91,
-    "pred_margin": 16.1,
-    "margin": 17,
-    "won": true
-   },
-   {
-    "week": 12,
-    "away": "NO",
-    "home": "CIN",
-    "pick": "CIN",
-    "conf": 0.822,
-    "pred_margin": 10.6,
-    "margin": 10,
-    "won": true
-   },
-   {
-    "week": 12,
-    "away": "CHI",
-    "home": "DET",
-    "pick": "DET",
-    "conf": 0.569,
-    "pred_margin": 1.9,
-    "margin": -4,
-    "won": false
-   },
-   {
-    "week": 11,
-    "away": "NYJ",
-    "home": "LAC",
-    "pick": "LAC",
-    "conf": 0.681,
-    "pred_margin": 5.3,
-    "margin": -3,
-    "won": false
-   },
-   {
-    "week": 11,
-    "away": "PIT",
-    "home": "PHI",
-    "pick": "PIT",
-    "conf": 0.644,
-    "pred_margin": -4.1,
+    "away": "SEA",
+    "home": "SF",
+    "pick": "SF",
+    "conf": 0.595,
+    "pred_margin": 2.7,
     "margin": 3,
-    "won": false
-   },
-   {
-    "week": 11,
-    "away": "LV",
-    "home": "DEN",
-    "pick": "DEN",
-    "conf": 0.862,
-    "pred_margin": 12.7,
-    "margin": 14,
     "won": true
    },
    {
@@ -770,12 +770,32 @@
    },
    {
     "week": 11,
+    "away": "MIA",
+    "home": "BUF",
+    "pick": "BUF",
+    "conf": 0.914,
+    "pred_margin": 16.4,
+    "margin": 17,
+    "won": true
+   },
+   {
+    "week": 11,
     "away": "CIN",
     "home": "WAS",
     "pick": "CIN",
     "conf": 0.676,
     "pred_margin": -5.1,
     "margin": 2,
+    "won": false
+   },
+   {
+    "week": 11,
+    "away": "PIT",
+    "home": "PHI",
+    "pick": "PIT",
+    "conf": 0.644,
+    "pred_margin": -4.1,
+    "margin": 3,
     "won": false
    },
    {
@@ -790,12 +810,12 @@
    },
    {
     "week": 11,
-    "away": "TB",
-    "home": "DET",
-    "pick": "DET",
-    "conf": 0.742,
-    "pred_margin": 7.3,
-    "margin": 10,
+    "away": "LV",
+    "home": "DEN",
+    "pick": "DEN",
+    "conf": 0.862,
+    "pred_margin": 12.7,
+    "margin": 14,
     "won": true
    },
    {
@@ -810,16 +830,6 @@
    },
    {
     "week": 11,
-    "away": "MIN",
-    "home": "SF",
-    "pick": "SF",
-    "conf": 0.599,
-    "pred_margin": 2.8,
-    "margin": 25,
-    "won": true
-   },
-   {
-    "week": 11,
     "away": "JAX",
     "home": "NYG",
     "pick": "JAX",
@@ -830,22 +840,12 @@
    },
    {
     "week": 11,
-    "away": "NO",
-    "home": "CHI",
-    "pick": "CHI",
-    "conf": 0.84,
-    "pred_margin": 11.5,
-    "margin": 8,
-    "won": true
-   },
-   {
-    "week": 11,
-    "away": "MIA",
-    "home": "BUF",
-    "pick": "BUF",
-    "conf": 0.914,
-    "pred_margin": 16.4,
-    "margin": 17,
+    "away": "MIN",
+    "home": "SF",
+    "pick": "SF",
+    "conf": 0.599,
+    "pred_margin": 2.8,
+    "margin": 25,
     "won": true
    },
    {
@@ -859,13 +859,53 @@
     "won": true
    },
    {
+    "week": 11,
+    "away": "TB",
+    "home": "DET",
+    "pick": "DET",
+    "conf": 0.742,
+    "pred_margin": 7.3,
+    "margin": 10,
+    "won": true
+   },
+   {
+    "week": 11,
+    "away": "NO",
+    "home": "CHI",
+    "pick": "CHI",
+    "conf": 0.84,
+    "pred_margin": 11.5,
+    "margin": 8,
+    "won": true
+   },
+   {
+    "week": 11,
+    "away": "NYJ",
+    "home": "LAC",
+    "pick": "LAC",
+    "conf": 0.681,
+    "pred_margin": 5.3,
+    "margin": -3,
+    "won": false
+   },
+   {
     "week": 10,
-    "away": "BUF",
-    "home": "NYJ",
-    "pick": "BUF",
-    "conf": 0.878,
-    "pred_margin": -13.7,
-    "margin": -19,
+    "away": "WAS",
+    "home": "NYG",
+    "pick": "NYG",
+    "conf": 0.641,
+    "pred_margin": 4.0,
+    "margin": -3,
+    "won": false
+   },
+   {
+    "week": 10,
+    "away": "NE",
+    "home": "DET",
+    "pick": "DET",
+    "conf": 0.615,
+    "pred_margin": 3.3,
+    "margin": 25,
     "won": true
    },
    {
@@ -877,101 +917,10 @@
     "pred_margin": -3.4,
     "margin": -22,
     "won": true
-   },
-   {
-    "week": 10,
-    "away": "HOU",
-    "home": "CLE",
-    "pick": "HOU",
-    "conf": 0.597,
-    "pred_margin": -2.7,
-    "margin": 3,
-    "won": false
-   },
-   {
-    "week": 10,
-    "away": "MIN",
-    "home": "GB",
-    "pick": "GB",
-    "conf": 0.548,
-    "pred_margin": 1.3,
-    "margin": -20,
-    "won": false
-   },
-   {
-    "week": 10,
-    "away": "MIA",
-    "home": "IND",
-    "pick": "IND",
-    "conf": 0.603,
-    "pred_margin": 2.9,
-    "margin": 2,
-    "won": true
-   },
-   {
-    "week": 10,
-    "away": "CAR",
-    "home": "NO",
-    "pick": "NO",
-    "conf": 0.55,
-    "pred_margin": 1.4,
-    "margin": -3,
-    "won": false
    }
   ]
  },
  "games": [
-  {
-   "season": 2026,
-   "week": 16,
-   "kickoff": "2026-12-25",
-   "home": "CHI",
-   "away": "GB",
-   "p_home": 0.7231,
-   "pred_margin": 6.67,
-   "score_home": 27.2,
-   "score_away": 20.5,
-   "pred_total": 47.6,
-   "pick": "CHI",
-   "confidence": 0.7231,
-   "vegas_spread": 3.5,
-   "elo_home": 1665.3,
-   "elo_away": 1546.5
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "kickoff": "2026-12-25",
-   "home": "DEN",
-   "away": "BUF",
-   "p_home": 0.4286,
-   "pred_margin": -2.0,
-   "score_home": 23.1,
-   "score_away": 25.1,
-   "pred_total": 48.2,
-   "pick": "BUF",
-   "confidence": 0.5714,
-   "vegas_spread": -3.0,
-   "elo_home": 1633.8,
-   "elo_away": 1731.8
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "kickoff": "2026-12-25",
-   "home": "SEA",
-   "away": "LA",
-   "p_home": 0.6698,
-   "pred_margin": 4.91,
-   "score_home": 23.2,
-   "score_away": 18.3,
-   "pred_total": 41.5,
-   "pick": "SEA",
-   "confidence": 0.6698,
-   "vegas_spread": 3.5,
-   "elo_home": 1678.1,
-   "elo_away": 1603.2
-  },
   {
    "season": 2026,
    "week": 16,
@@ -985,7 +934,7 @@
    "pred_total": 47.8,
    "pick": "CIN",
    "confidence": 0.6631,
-   "vegas_spread": -8.5,
+   "vegas_spread": -9.5,
    "elo_home": 1384.2,
    "elo_away": 1549.8
   },
@@ -1138,7 +1087,7 @@
    "pred_total": 45.0,
    "pick": "SF",
    "confidence": 0.6372,
-   "vegas_spread": -3.0,
+   "vegas_spread": -2.5,
    "elo_home": 1576.9,
    "elo_away": 1722.8
   },
@@ -1250,16 +1199,16 @@
    "kickoff": "2027-01-03",
    "home": "CAR",
    "away": "SEA",
-   "p_home": 0.3479,
-   "pred_margin": -4.37,
-   "score_home": 21.3,
-   "score_away": 25.7,
-   "pred_total": 46.9,
+   "p_home": 0.3311,
+   "pred_margin": -4.89,
+   "score_home": 20.9,
+   "score_away": 25.8,
+   "pred_total": 46.7,
    "pick": "SEA",
-   "confidence": 0.6521,
+   "confidence": 0.6689,
    "vegas_spread": -3.5,
    "elo_home": 1521.0,
-   "elo_away": 1678.1
+   "elo_away": 1691.1
   },
   {
    "season": 2026,
@@ -1301,16 +1250,16 @@
    "kickoff": "2027-01-03",
    "home": "MIA",
    "away": "BUF",
-   "p_home": 0.0962,
-   "pred_margin": -15.57,
-   "score_home": 15.4,
-   "score_away": 31.0,
-   "pred_total": 46.4,
+   "p_home": 0.0896,
+   "pred_margin": -16.11,
+   "score_home": 15.0,
+   "score_away": 31.1,
+   "pred_total": 46.1,
    "pick": "BUF",
-   "confidence": 0.9038,
+   "confidence": 0.9104,
    "vegas_spread": -15.5,
    "elo_home": 1294.5,
-   "elo_away": 1731.8
+   "elo_away": 1745.3
   },
   {
    "season": 2026,
@@ -1318,16 +1267,16 @@
    "kickoff": "2027-01-03",
    "home": "NE",
    "away": "DEN",
-   "p_home": 0.5013,
-   "pred_margin": 0.03,
-   "score_home": 22.6,
-   "score_away": 22.5,
-   "pred_total": 45.1,
+   "p_home": 0.5207,
+   "pred_margin": 0.57,
+   "score_home": 22.7,
+   "score_away": 22.1,
+   "pred_total": 44.8,
    "pick": "NE",
-   "confidence": 0.5013,
-   "vegas_spread": -3.5,
+   "confidence": 0.5207,
+   "vegas_spread": -3.0,
    "elo_home": 1586.7,
-   "elo_away": 1633.8
+   "elo_away": 1620.3
   },
   {
    "season": 2026,
@@ -1352,16 +1301,16 @@
    "kickoff": "2027-01-03",
    "home": "TB",
    "away": "LA",
-   "p_home": 0.3128,
-   "pred_margin": -5.47,
-   "score_home": 19.3,
-   "score_away": 24.8,
-   "pred_total": 44.1,
+   "p_home": 0.3291,
+   "pred_margin": -4.95,
+   "score_home": 19.5,
+   "score_away": 24.4,
+   "pred_total": 43.9,
    "pick": "LA",
-   "confidence": 0.6872,
-   "vegas_spread": -4.5,
+   "confidence": 0.6709,
+   "vegas_spread": -3.5,
    "elo_home": 1418.5,
-   "elo_away": 1603.2
+   "elo_away": 1590.2
   },
   {
    "season": 2026,
@@ -1403,15 +1352,15 @@
    "kickoff": "2027-01-03",
    "home": "CHI",
    "away": "DET",
-   "p_home": 0.5957,
-   "pred_margin": 2.69,
-   "score_home": 26.2,
-   "score_away": 23.5,
-   "pred_total": 49.6,
+   "p_home": 0.6035,
+   "pred_margin": 2.92,
+   "score_home": 26.1,
+   "score_away": 23.1,
+   "pred_total": 49.2,
    "pick": "CHI",
-   "confidence": 0.5957,
+   "confidence": 0.6035,
    "vegas_spread": 3.5,
-   "elo_home": 1665.3,
+   "elo_home": 1670.9,
    "elo_away": 1645.9
   },
   {
@@ -1437,15 +1386,15 @@
    "kickoff": "2027-01-04",
    "home": "GB",
    "away": "HOU",
-   "p_home": 0.6071,
-   "pred_margin": 3.02,
-   "score_home": 23.6,
-   "score_away": 20.6,
-   "pred_total": 44.2,
+   "p_home": 0.5994,
+   "pred_margin": 2.8,
+   "score_home": 23.3,
+   "score_away": 20.5,
+   "pred_total": 43.8,
    "pick": "GB",
-   "confidence": 0.6071,
+   "confidence": 0.5994,
    "vegas_spread": 4.5,
-   "elo_home": 1546.5,
+   "elo_home": 1540.9,
    "elo_away": 1518.9
   },
   {
@@ -1488,15 +1437,15 @@
    "kickoff": "2027-01-10",
    "home": "BUF",
    "away": "NYJ",
-   "p_home": 0.9043,
-   "pred_margin": 15.6,
-   "score_home": 32.0,
-   "score_away": 16.4,
-   "pred_total": 48.4,
+   "p_home": 0.9108,
+   "pred_margin": 16.14,
+   "score_home": 32.1,
+   "score_away": 16.0,
+   "pred_total": 48.1,
    "pick": "BUF",
-   "confidence": 0.9043,
+   "confidence": 0.9108,
    "vegas_spread": null,
-   "elo_home": 1731.8,
+   "elo_home": 1745.3,
    "elo_away": 1389.7
   },
   {
@@ -1539,15 +1488,15 @@
    "kickoff": "2027-01-10",
    "home": "DEN",
    "away": "LAC",
-   "p_home": 0.8539,
-   "pred_margin": 12.27,
-   "score_home": 28.3,
-   "score_away": 16.0,
-   "pred_total": 44.3,
+   "p_home": 0.8439,
+   "pred_margin": 11.73,
+   "score_home": 27.9,
+   "score_away": 16.1,
+   "pred_total": 44.0,
    "pick": "DEN",
-   "confidence": 0.8539,
+   "confidence": 0.8439,
    "vegas_spread": null,
-   "elo_home": 1633.8,
+   "elo_home": 1620.3,
    "elo_away": 1375.1
   },
   {
@@ -1556,15 +1505,15 @@
    "kickoff": "2027-01-10",
    "home": "GB",
    "away": "DET",
-   "p_home": 0.4266,
-   "pred_margin": -2.05,
-   "score_home": 23.4,
-   "score_away": 25.5,
-   "pred_total": 48.9,
+   "p_home": 0.4187,
+   "pred_margin": -2.28,
+   "score_home": 23.1,
+   "score_away": 25.4,
+   "pred_total": 48.5,
    "pick": "DET",
-   "confidence": 0.5734,
+   "confidence": 0.5813,
    "vegas_spread": null,
-   "elo_home": 1546.5,
+   "elo_home": 1540.9,
    "elo_away": 1645.9
   },
   {
@@ -1624,16 +1573,16 @@
    "kickoff": "2027-01-10",
    "home": "LA",
    "away": "SEA",
-   "p_home": 0.4614,
-   "pred_margin": -1.07,
-   "score_home": 20.2,
-   "score_away": 21.3,
-   "pred_total": 41.5,
+   "p_home": 0.4245,
+   "pred_margin": -2.12,
+   "score_home": 19.5,
+   "score_away": 21.6,
+   "pred_total": 41.1,
    "pick": "SEA",
-   "confidence": 0.5386,
+   "confidence": 0.5755,
    "vegas_spread": null,
-   "elo_home": 1603.2,
-   "elo_away": 1678.1
+   "elo_home": 1590.2,
+   "elo_away": 1691.1
   },
   {
    "season": 2026,
@@ -1641,16 +1590,16 @@
    "kickoff": "2027-01-10",
    "home": "MIN",
    "away": "CHI",
-   "p_home": 0.4977,
-   "pred_margin": -0.06,
-   "score_home": 20.9,
-   "score_away": 21.0,
-   "pred_total": 41.9,
+   "p_home": 0.4896,
+   "pred_margin": -0.29,
+   "score_home": 20.6,
+   "score_away": 20.9,
+   "pred_total": 41.4,
    "pick": "CHI",
-   "confidence": 0.5023,
+   "confidence": 0.5104,
    "vegas_spread": null,
    "elo_home": 1615.7,
-   "elo_away": 1665.3
+   "elo_away": 1670.9
   },
   {
    "season": 2026,
