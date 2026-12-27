@@ -1,5 +1,5 @@
 {
- "graded": 259,
+ "graded": 262,
  "weeks": [
   5,
   6,
@@ -16,17 +16,41 @@
  ],
  "markets": {
   "completions": {
-   "mae": 4.516,
-   "bias": -0.271,
-   "actual_mean": 20.7
+   "mae": 4.517,
+   "bias": -0.236,
+   "actual_mean": 20.68
   },
   "passing_yards": {
-   "mae": 59.034,
-   "bias": -2.877,
-   "actual_mean": 234.44
+   "mae": 59.18,
+   "bias": -2.186,
+   "actual_mean": 233.91
   }
  },
  "recent": [
+  {
+   "week": 16,
+   "player": "Kirk Cousins",
+   "completions": [
+    24.3,
+    27.0
+   ],
+   "passing_yards": [
+    257.0,
+    231.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Joe Burrow",
+   "completions": [
+    23.2,
+    17.0
+   ],
+   "passing_yards": [
+    284.8,
+    117.0
+   ]
+  },
   {
    "week": 16,
    "player": "Josh Allen",
@@ -97,6 +121,18 @@
    "passing_yards": [
     229.0,
     270.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Jayden Daniels",
+   "completions": [
+    17.9,
+    13.0
+   ],
+   "passing_yards": [
+    196.6,
+    218.0
    ]
   },
   {
@@ -2390,43 +2426,7 @@
     209.0,
     287.0
    ]
-  },
-  {
-   "week": 7,
-   "player": "Dak Prescott",
-   "completions": [
-    23.4,
-    15.0
-   ],
-   "passing_yards": [
-    275.3,
-    212.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Jared Goff",
-   "completions": [
-    22.1,
-    22.0
-   ],
-   "passing_yards": [
-    280.4,
-    303.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Jacoby Brissett",
-   "completions": [
-    19.3,
-    27.0
-   ],
-   "passing_yards": [
-    202.6,
-    272.0
-   ]
   }
  ],
- "generated_at": "2026-12-26T13:54:04+00:00"
+ "generated_at": "2026-12-27T16:45:44+00:00"
 }

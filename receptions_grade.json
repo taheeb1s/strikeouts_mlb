@@ -1,5 +1,5 @@
 {
- "graded": 1479,
+ "graded": 1505,
  "weeks": [
   6,
   7,
@@ -13,40 +13,40 @@
   15,
   16
  ],
- "model_mae": 1.533,
- "naive_mae": 1.555,
- "gap": 0.022,
+ "model_mae": 1.528,
+ "naive_mae": 1.55,
+ "gap": 0.023,
  "se": 1.2,
  "market_mae": 1.43,
- "floor_hit": 0.7106,
- "floor_hit_naive": 0.6383,
- "at_least_2": 0.7079,
+ "floor_hit": 0.7123,
+ "floor_hit_naive": 0.6405,
+ "at_least_2": 0.7056,
  "bet": {
-  "n": 1476,
-  "raw": 0.5346,
-  "floored": 0.5237,
-  "floored_under_share": 0.9736,
-  "always_under": 0.5217,
+  "n": 1502,
+  "raw": 0.5353,
+  "floored": 0.5226,
+  "floored_under_share": 0.9734,
+  "always_under": 0.52,
   "break_even": 0.524
  },
  "by_pos": [
   {
    "pos": "WR",
-   "n": 794,
-   "model": 1.617,
-   "naive": 1.573
-  },
-  {
-   "pos": "TE",
-   "n": 376,
-   "model": 1.487,
+   "n": 808,
+   "model": 1.611,
    "naive": 1.572
   },
   {
+   "pos": "TE",
+   "n": 382,
+   "model": 1.484,
+   "naive": 1.56
+  },
+  {
    "pos": "RB",
-   "n": 309,
-   "model": 1.372,
-   "naive": 1.489
+   "n": 315,
+   "model": 1.365,
+   "naive": 1.483
   }
  ],
  "recent": [
@@ -60,11 +60,51 @@
   },
   {
    "week": 16,
+   "player": "Aaron Jones",
+   "pos": "RB",
+   "proj": 1.9,
+   "actual": 3,
+   "err": -1.1
+  },
+  {
+   "week": 16,
    "player": "Adam Trautman",
    "pos": "TE",
    "proj": 1.5,
    "actual": 0,
    "err": 1.5
+  },
+  {
+   "week": 16,
+   "player": "Anthony Gould",
+   "pos": "WR",
+   "proj": 1.6,
+   "actual": 5,
+   "err": -3.4
+  },
+  {
+   "week": 16,
+   "player": "Antonio Williams",
+   "pos": "WR",
+   "proj": 2.7,
+   "actual": 5,
+   "err": -2.3
+  },
+  {
+   "week": 16,
+   "player": "Ashton Dulin",
+   "pos": "WR",
+   "proj": 0.9,
+   "actual": 2,
+   "err": -1.1
+  },
+  {
+   "week": 16,
+   "player": "Austin Ekeler",
+   "pos": "RB",
+   "proj": 0.9,
+   "actual": 1,
+   "err": -0.1
   },
   {
    "week": 16,
@@ -84,6 +124,14 @@
   },
   {
    "week": 16,
+   "player": "Chig Okonkwo",
+   "pos": "TE",
+   "proj": 3.1,
+   "actual": 2,
+   "err": 1.1
+  },
+  {
+   "week": 16,
    "player": "Chris Brooks",
    "pos": "RB",
    "proj": 1.6,
@@ -97,6 +145,14 @@
    "proj": 4.6,
    "actual": 4,
    "err": 0.6
+  },
+  {
+   "week": 16,
+   "player": "Cody White",
+   "pos": "WR",
+   "proj": 0.9,
+   "actual": 2,
+   "err": -1.1
   },
   {
    "week": 16,
@@ -180,6 +236,30 @@
   },
   {
    "week": 16,
+   "player": "Deion Burks",
+   "pos": "WR",
+   "proj": 1.1,
+   "actual": 1,
+   "err": 0.1
+  },
+  {
+   "week": 16,
+   "player": "Dohnte Meyers",
+   "pos": "WR",
+   "proj": 1.2,
+   "actual": 1,
+   "err": 0.2
+  },
+  {
+   "week": 16,
+   "player": "Drew Sample",
+   "pos": "TE",
+   "proj": 1.3,
+   "actual": 2,
+   "err": -0.7
+  },
+  {
+   "week": 16,
    "player": "Eli Stowers",
    "pos": "TE",
    "proj": 2.0,
@@ -209,6 +289,30 @@
    "proj": 1.3,
    "actual": 1,
    "err": 0.3
+  },
+  {
+   "week": 16,
+   "player": "Ja'Marr Chase",
+   "pos": "WR",
+   "proj": 5.5,
+   "actual": 5,
+   "err": 0.5
+  },
+  {
+   "week": 16,
+   "player": "Jack Endries",
+   "pos": "TE",
+   "proj": 1.0,
+   "actual": 2,
+   "err": -1.0
+  },
+  {
+   "week": 16,
+   "player": "Jacory Croskey-Merritt",
+   "pos": "RB",
+   "proj": 0.5,
+   "actual": 1,
+   "err": -0.5
   },
   {
    "week": 16,
@@ -244,11 +348,35 @@
   },
   {
    "week": 16,
+   "player": "Jonathan Taylor",
+   "pos": "RB",
+   "proj": 2.9,
+   "actual": 1,
+   "err": 1.9
+  },
+  {
+   "week": 16,
+   "player": "Jordan Addison",
+   "pos": "WR",
+   "proj": 3.3,
+   "actual": 5,
+   "err": -1.7
+  },
+  {
+   "week": 16,
    "player": "Josh Jacobs",
    "pos": "RB",
    "proj": 2.0,
    "actual": 2,
    "err": 0.0
+  },
+  {
+   "week": 16,
+   "player": "Justin Jefferson",
+   "pos": "WR",
+   "proj": 5.9,
+   "actual": 6,
+   "err": -0.1
   },
   {
    "week": 16,
@@ -292,6 +420,14 @@
   },
   {
    "week": 16,
+   "player": "Laquon Treadwell",
+   "pos": "WR",
+   "proj": 3.0,
+   "actual": 2,
+   "err": 1.0
+  },
+  {
+   "week": 16,
    "player": "Luther Burden III",
    "pos": "WR",
    "proj": 4.3,
@@ -332,6 +468,22 @@
   },
   {
    "week": 16,
+   "player": "Mike Gesicki",
+   "pos": "TE",
+   "proj": 1.8,
+   "actual": 1,
+   "err": 0.8
+  },
+  {
+   "week": 16,
+   "player": "Myles Price",
+   "pos": "WR",
+   "proj": 2.0,
+   "actual": 1,
+   "err": 1.0
+  },
+  {
+   "week": 16,
    "player": "Nico Collins",
    "pos": "WR",
    "proj": 4.0,
@@ -353,6 +505,14 @@
    "proj": 4.7,
    "actual": 5,
    "err": -0.3
+  },
+  {
+   "week": 16,
+   "player": "Rachaad White",
+   "pos": "RB",
+   "proj": 1.0,
+   "actual": 1,
+   "err": 0.0
   },
   {
    "week": 16,
@@ -380,6 +540,14 @@
   },
   {
    "week": 16,
+   "player": "Samaje Perine",
+   "pos": "RB",
+   "proj": 0.8,
+   "actual": 3,
+   "err": -2.2
+  },
+  {
+   "week": 16,
    "player": "Savion Williams",
    "pos": "WR",
    "proj": 2.5,
@@ -393,6 +561,38 @@
    "proj": 0.5,
    "actual": 1,
    "err": -0.5
+  },
+  {
+   "week": 16,
+   "player": "Stefon Diggs",
+   "pos": "WR",
+   "proj": 3.7,
+   "actual": 1,
+   "err": 2.7
+  },
+  {
+   "week": 16,
+   "player": "T.J. Hockenson",
+   "pos": "TE",
+   "proj": 4.3,
+   "actual": 6,
+   "err": -1.7
+  },
+  {
+   "week": 16,
+   "player": "Tai Felton",
+   "pos": "WR",
+   "proj": 1.3,
+   "actual": 1,
+   "err": 0.3
+  },
+  {
+   "week": 16,
+   "player": "Tee Higgins",
+   "pos": "WR",
+   "proj": 4.1,
+   "actual": 1,
+   "err": 3.1
   },
   {
    "week": 16,
@@ -425,6 +625,14 @@
    "proj": 2.7,
    "actual": 2,
    "err": 0.7
+  },
+  {
+   "week": 16,
+   "player": "Tyler Warren",
+   "pos": "TE",
+   "proj": 5.0,
+   "actual": 7,
+   "err": -2.0
   },
   {
    "week": 16,
@@ -1441,215 +1649,7 @@
    "proj": 0.9,
    "actual": 1,
    "err": -0.1
-  },
-  {
-   "week": 15,
-   "player": "Kyren Williams",
-   "pos": "RB",
-   "proj": 2.4,
-   "actual": 3,
-   "err": -0.6
-  },
-  {
-   "week": 15,
-   "player": "Ladd McConkey",
-   "pos": "WR",
-   "proj": 3.5,
-   "actual": 3,
-   "err": 0.5
-  },
-  {
-   "week": 15,
-   "player": "Laquon Treadwell",
-   "pos": "WR",
-   "proj": 2.1,
-   "actual": 1,
-   "err": 1.1
-  },
-  {
-   "week": 15,
-   "player": "Luther Burden III",
-   "pos": "WR",
-   "proj": 4.0,
-   "actual": 6,
-   "err": -2.0
-  },
-  {
-   "week": 15,
-   "player": "Mack Hollins",
-   "pos": "WR",
-   "proj": 3.3,
-   "actual": 5,
-   "err": -1.7
-  },
-  {
-   "week": 15,
-   "player": "Makai Lemon",
-   "pos": "WR",
-   "proj": 3.0,
-   "actual": 4,
-   "err": -1.0
-  },
-  {
-   "week": 15,
-   "player": "Malachi Fields",
-   "pos": "WR",
-   "proj": 2.7,
-   "actual": 1,
-   "err": 1.7
-  },
-  {
-   "week": 15,
-   "player": "Malik Nabers",
-   "pos": "WR",
-   "proj": 4.6,
-   "actual": 6,
-   "err": -1.4
-  },
-  {
-   "week": 15,
-   "player": "Mark Andrews",
-   "pos": "TE",
-   "proj": 3.2,
-   "actual": 3,
-   "err": 0.2
-  },
-  {
-   "week": 15,
-   "player": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "proj": 2.4,
-   "actual": 4,
-   "err": -1.6
-  },
-  {
-   "week": 15,
-   "player": "Marvin Mims Jr.",
-   "pos": "WR",
-   "proj": 0.7,
-   "actual": 0,
-   "err": 0.7
-  },
-  {
-   "week": 15,
-   "player": "Mason Taylor",
-   "pos": "TE",
-   "proj": 2.8,
-   "actual": 3,
-   "err": -0.2
-  },
-  {
-   "week": 15,
-   "player": "Matthew Golden",
-   "pos": "WR",
-   "proj": 4.3,
-   "actual": 4,
-   "err": 0.3
-  },
-  {
-   "week": 15,
-   "player": "Matthew Hibner",
-   "pos": "TE",
-   "proj": 1.9,
-   "actual": 1,
-   "err": 0.9
-  },
-  {
-   "week": 15,
-   "player": "Michael Mayer",
-   "pos": "TE",
-   "proj": 3.4,
-   "actual": 2,
-   "err": 1.4
-  },
-  {
-   "week": 15,
-   "player": "Michael Pittman",
-   "pos": "WR",
-   "proj": 1.7,
-   "actual": 1,
-   "err": 0.7
-  },
-  {
-   "week": 15,
-   "player": "Mike Evans",
-   "pos": "WR",
-   "proj": 3.1,
-   "actual": 5,
-   "err": -1.9
-  },
-  {
-   "week": 15,
-   "player": "Mike Gesicki",
-   "pos": "TE",
-   "proj": 2.0,
-   "actual": 0,
-   "err": 2.0
-  },
-  {
-   "week": 15,
-   "player": "Mitchell Evans",
-   "pos": "TE",
-   "proj": 2.2,
-   "actual": 3,
-   "err": -0.8
-  },
-  {
-   "week": 15,
-   "player": "Myles Price",
-   "pos": "WR",
-   "proj": 2.1,
-   "actual": 5,
-   "err": -2.9
-  },
-  {
-   "week": 15,
-   "player": "Nate Boerkircher",
-   "pos": "TE",
-   "proj": 1.4,
-   "actual": 0,
-   "err": 1.4
-  },
-  {
-   "week": 15,
-   "player": "Nico Collins",
-   "pos": "WR",
-   "proj": 4.1,
-   "actual": 5,
-   "err": -0.9
-  },
-  {
-   "week": 15,
-   "player": "Noah Fant",
-   "pos": "TE",
-   "proj": 1.9,
-   "actual": 2,
-   "err": -0.1
-  },
-  {
-   "week": 15,
-   "player": "Noah Gray",
-   "pos": "TE",
-   "proj": 2.0,
-   "actual": 2,
-   "err": 0.0
-  },
-  {
-   "week": 15,
-   "player": "Omar Cooper Jr.",
-   "pos": "WR",
-   "proj": 3.8,
-   "actual": 1,
-   "err": 2.8
-  },
-  {
-   "week": 15,
-   "player": "Omarion Hampton",
-   "pos": "RB",
-   "proj": 0.9,
-   "actual": 4,
-   "err": -3.1
   }
  ],
- "generated_at": "2026-12-26T13:53:08+00:00"
+ "generated_at": "2026-12-27T16:44:32+00:00"
 }
