@@ -185,6 +185,7 @@
     font-family: var(--sans); background: none; border: 0; cursor: pointer;
     color: var(--debit); font-size: 0.8rem; padding: 0 0.2rem;
   }
+  .legnum .thin, .thin { color: var(--loss, #a22); font-weight: 600; }
   .legnum { display: flex; gap: 0.3rem; align-items: baseline; margin-top: 0.3rem; }
   .legnum input { width: 5rem; text-align: right; padding: 0.15rem 0.3rem; }
   .legnum .plus { font-weight: 700; margin-right: 0.3rem; }
@@ -287,6 +288,7 @@
   <div>
     <h1>The Book</h1>
     <p class="sub" id="built">Loading the slate…</p>
+    <p class="sub" id="stamp"></p>
     <p class="storednote" id="stored">Checking storage…</p>
     <p class="pagenote" id="note"></p>
   </div>
@@ -324,6 +326,7 @@ let S = {
 };
 let SLATE = { built: "", markets: [] };
 let BLEND_W = null;
+const TRUST = {};
 let nextId = 1;
 
 // ---------------------------------------------------------------------------
@@ -561,10 +564,29 @@ function setLegNumber(i, n) {
   l.sel = n + "+";
 }
 
+// Is this leg's probability outside the range that survived testing?
+//
+// Quarterback markets are built on roughly 700 training rows against tens
+// of thousands for the NBA ones, and the tails give way: on a held-out
+// season the 5-15% band actually came in near 20%. The slate's own calls
+// sit in the safe middle, but moving the number in the slip can walk
+// straight out of it, so say so rather than printing a confident price.
+function thinData(l) {
+  const t = (SLATE.trust || {})[l.k && l.k.resid];
+  return t && l.q != null && (l.q < t[0] || l.q > t[1]);
+}
+
 function fairOdds(q) {
-  if (q == null || q <= 0 || q >= 1) return -110;
-  return q < 0.5 ? Math.round(100 * (1 - q) / q)
-                 : -Math.round(100 * q / (1 - q));
+  // No model opinion at all - a hand-written leg - starts at the usual
+  // price and the person types over it.
+  if (q == null) return -110;
+  // A probability of 0 or 1 is the band running out of residuals, not a
+  // certainty. Returning -110 there made a hopeless bet read as an
+  // ordinary one, which is the worst direction to be wrong in. Clamp
+  // instead, so the price stays absurd when the chance is absurd.
+  const c = Math.min(Math.max(q, 0.005), 0.995);
+  return c < 0.5 ? Math.round(100 * (1 - c) / c)
+                 : -Math.round(100 * c / (1 - c));
 }
 
 function oddsLabel(a) { const n = Number(a); return n > 0 ? "+" + n : "−" + Math.abs(n); }
@@ -986,6 +1008,7 @@ function drawSlip() {
         <div><span class="sel">${esc(l.sel)}</span>
           ${l.label ? `<span class="meta">${esc(l.label)}</span>` : ""}
           ${l.q != null ? `<span class="meta">model ${pct(l.q)}</span>` : ""}
+          ${thinData(l) ? `<span class="meta thin">thin data — treat this price as rough</span>` : ""}
           ${l.k && l.k.proj != null && l.k.resid ? `
             <div class="legnum">
               <input type="number" step="${l.k.step || 1}" min="0"
@@ -1219,13 +1242,30 @@ const GRADES = ["nba_grade.json", "nhl_grade.json", "td_grade.json",
                 "skill_grade.json", "receptions_grade.json"];
 let RAW = {};
 
+// Where the model files come from.
+//
+// Reading them from alongside this page means waiting on a GitHub Pages
+// deploy, which is a separate step from the commit and can lag or fail
+// without saying so - the page then shows yesterday's card while the
+// repo has today's. Raw serves straight off the branch, allows
+// cross-origin reads and only caches for five minutes, so the data is
+// current as soon as the workflow commits it. Falls back to the local
+// copy if raw cannot be reached.
+const RAW_BASE =
+  "https://raw.githubusercontent.com/taheeb1s/strikeouts_mlb/main/";
+
 async function grab(name) {
-  try {
-    const r = await fetch(name + "?t=" + Date.now());
-    if (!r.ok) return null;
-    return await r.json();
-  } catch (_) { return null; }
+  for (const url of [RAW_BASE + name, name]) {
+    try {
+      const r = await fetch(url + "?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) continue;
+      const j = await r.json();
+      if (j) { LOADED_FROM[name] = url === name ? "page" : "repo"; return j; }
+    } catch (_) { /* try the next one */ }
+  }
+  return null;
 }
+const LOADED_FROM = {};
 
 function buildResiduals() {
   const out = {};
@@ -1380,6 +1420,10 @@ function buildSlate() {
   }
 
 
+  const qbm = RAW["qb_model.json"];
+  if (qbm && qbm.residuals)
+    for (const k of Object.keys(qbm.residuals))
+      TRUST["nfl:" + k] = qbm.trusted_band || [0, 1];
   const qb = RAW["qb_model.json"];
   if (qb) for (const p of (qb.players || [])) {
     const who = p.player + " (" + p.team + " vs " + p.opponent + ")";
@@ -1512,7 +1556,7 @@ async function start() {
   BLEND_W = ((RAW["nba_model.json"] || {}).blend || {}).weight || null;
   SLATE = { built: (RAW["mbb_games.json"] || {}).generated_at || "",
             markets: buildSlate(), residuals: buildResiduals(),
-            blend_w: BLEND_W };
+            blend_w: BLEND_W, trust: TRUST };
   const n = SLATE.markets.length;
   const missing = FILES.filter(f => !RAW[f]).length;
   document.getElementById("built").textContent = n
@@ -1521,6 +1565,27 @@ async function start() {
                    + " unavailable)" : "") + ". Prices are yours to enter."
     : "No model selections could be loaded. You can still write bets by hand.";
   document.getElementById("c-slate").textContent = n ? " " + n.toLocaleString() : "";
+
+  // Say outright how old this card is. A slate silently stuck a day
+  // behind looks exactly like a fresh one, and reading yesterday's games
+  // as tonight's is the worst failure this page has.
+  const gen = (RAW["nba_model.json"] || {}).generated_at
+            || (RAW["mbb_games.json"] || {}).generated_at || "";
+  const st = document.getElementById("stamp");
+  if (gen) {
+    const age = (Date.now() - new Date(gen)) / 36e5;
+    const src = Object.values(LOADED_FROM).includes("repo") ? "repo" : "this site";
+    const when = new Date(gen).toLocaleString([], {
+      month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+    st.textContent = "Model files built " + when + " (" + age.toFixed(1)
+      + "h ago), read from " + src + ".";
+    st.style.color = age > 20 ? "var(--loss, #a22)" : "";
+    st.style.fontWeight = age > 20 ? "600" : "";
+    if (age > 20) st.textContent += "  These are stale - the daily run has"
+      + " not landed yet, so this is likely yesterday's card.";
+  } else {
+    st.textContent = "";
+  }
   if (!sports().includes(S.sport)) S.sport = sports()[0] || "CBB";
 
   const settledNow = autoGrade();
