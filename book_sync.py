@@ -287,16 +287,30 @@ def build_slate(max_age_hours=20.0):
 
     qb = try_fetch("qb_model.json")
     if qb:
+        trust = qb.get("trusted_band") or [0.0, 1.0]
+        for k in (qb.get("residuals") or {}):
+            out["residuals"][f"nfl:{k}"] = qb["residuals"][k]
+            # Quarterbacks give about 700 training rows against tens of
+            # thousands for the NBA markets, and the tails show it: on a
+            # held-out season the 5-15% band came in at 20%. Carry the
+            # range that survived the check so the book can say when a
+            # price is standing on thin data.
+            out.setdefault("trust", {})[f"nfl:{k}"] = trust
         for p in qb.get("players", []):
             who = f"{p['player']} ({p['team']} vs {p['opponent']})"
-            for k, nm in (("completions", "Completions"),
-                          ("passing_yards", "Passing yards")):
-                ln = round(p[k] * 2) / 2
-                add("NFL", nm, who, f"Over {ln}", p[k], None,
-                    "model projection, no probability",
+            for k, nm, step in (("completions", "Completions", 1),
+                                ("passing_yards", "Passing yards", 25)):
+                tbl = (qb.get("residuals") or {}).get(k)
+                c = call_for(tbl, p[k], step)
+                if c is None:
+                    continue
+                n, q = c
+                add("NFL", nm, who, f"{n}+", p[k], q,
+                    f"projection {p[k]:g}",
                     {"t": "prop", "lg": "nfl", "season": qb.get("season"),
                      "week": qb.get("week"), "pid": p.get("player_id"),
-                     "stat": k, "line": ln, "side": "over"})
+                     "stat": k, "proj": p[k], "resid": f"nfl:{k}",
+                     "step": step, "line": n - 0.5, "side": "over"})
 
     json.dump(out, open("slate.json", "w"), separators=(",", ":"))
     n = len(out["markets"])
