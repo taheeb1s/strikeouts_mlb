@@ -142,15 +142,41 @@ def fit_all(tr):
     return out
 
 
-def residual_table(models, tr, nbins=4):
+def residual_table(models, tr, nbins=8):
+    """How far this model's forecasts have actually missed, by forecast size.
+
+    A projection is one number; a bet needs a distribution. This records
+    the misses so a probability can be counted off them rather than
+    assumed from a bell curve.
+
+    Eight bands, with any under-filled one merged into its neighbour.
+    The count was swept against a held-out season rather than chosen:
+    three through twelve bands all landed between 5.2 and 5.7 points of
+    calibration error, which is noise on 270 test rows, and eight was
+    the best at the probability the book actually prints.
+
+    Be careful what weight this carries. Quarterbacks give roughly 700
+    training rows where the NBA markets give tens of thousands, and it
+    shows in the tails: on held-out 2026 the 5-15% band came in at 20%,
+    and the 85-95% band at 82%. The middle is usable, the extremes are
+    not, which is what trusted_band in the published file is for.
+    """
     out = {}
     for c in MARKETS:
         p = models[c].predict(tr[FEATURES])
         a = tr[c + "_act"].values
-        edges = np.quantile(p, np.linspace(0, 1, nbins + 1))[1:-1]
+        edges = list(np.quantile(p, np.linspace(0, 1, nbins + 1))[1:-1])
+        while edges:
+            sizes = [int((np.digitize(p, edges) == b).sum())
+                     for b in range(len(edges) + 1)]
+            small = [b for b, n in enumerate(sizes) if n <= 60]
+            if not small:
+                break
+            edges.pop(min(small[0], len(edges) - 1))
+        edges = np.array(edges)
         bins = np.digitize(p, edges)
         per = []
-        for b in range(nbins):
+        for b in range(len(edges) + 1):
             r = np.sort(a[bins == b] - p[bins == b])
             per.append([round(float(x), 2) for x in
                         (np.quantile(r, np.linspace(0.01, 0.99, 99))
@@ -349,7 +375,10 @@ def main():
         print(f"Only {len(tr)} training rows.")
         return 1
     models = fit_all(tr)
+    resid = residual_table(models, tr)
     print(f"  fitted on {len(tr)} quarterback-weeks")
+    for c in MARKETS:
+        print(f"    {c}: {len(resid[c]['resid'])} residual bands")
 
     sched = nfl.load_schedules(seasons=[args.season]).to_pandas()
 
@@ -443,6 +472,14 @@ def main():
                          "failed to beat a season average three separate "
                          "ways. No odds are collected for these markets."),
             },
+            # Without this the book has a projection and no way to turn
+            # it into a probability, so completions and passing yards sat
+            # on the slate with no percentage and no fair price.
+            "residuals": resid,
+            # Only the middle of this range survived the held-out check.
+            # Outside it the table is estimated off too few quarterback
+            # games to put a price on.
+            "trusted_band": [0.25, 0.75],
             "players": qb_rows(P[P.team.isin(live_teams)]),
         }
         json.dump(out, open("qb_model.json", "w"), indent=1)
