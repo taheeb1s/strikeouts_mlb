@@ -1,5 +1,5 @@
 {
- "graded": 2688,
+ "graded": 2849,
  "weeks": [
   5,
   6,
@@ -14,43 +14,43 @@
   15,
   16
  ],
- "base_rate": 0.2132,
- "brier": 0.1448,
- "brier_base": 0.1677,
- "brier_two": 0.0311,
- "brier_two_base": 0.0334,
- "brier_first": 0.0465,
- "brier_first_base": 0.048,
+ "base_rate": 0.2106,
+ "brier": 0.1434,
+ "brier_base": 0.1662,
+ "brier_two": 0.0301,
+ "brier_two_base": 0.0322,
+ "brier_first": 0.0466,
+ "brier_first_base": 0.0483,
  "bands": [
   {
    "band": "under 10%",
-   "n": 714,
+   "n": 760,
    "said": 0.06,
-   "happened": 0.055
+   "happened": 0.054
   },
   {
    "band": "10-20%",
-   "n": 712,
+   "n": 749,
    "said": 0.146,
-   "happened": 0.145
+   "happened": 0.142
   },
   {
    "band": "20-30%",
-   "n": 575,
+   "n": 613,
    "said": 0.249,
-   "happened": 0.25
+   "happened": 0.248
   },
   {
    "band": "30-45%",
-   "n": 511,
+   "n": 543,
    "said": 0.363,
-   "happened": 0.356
+   "happened": 0.352
   },
   {
    "band": "over 45%",
-   "n": 176,
+   "n": 184,
    "said": 0.525,
-   "happened": 0.597
+   "happened": 0.598
   }
  ],
  "first_top10": [
@@ -106,16 +106,23 @@
   },
   {
    "week": 15,
-   "hit": 2,
+   "hit": 3,
    "of": 10
   },
   {
    "week": 16,
-   "hit": 1,
+   "hit": 2,
    "of": 10
   }
  ],
  "recent": [
+  {
+   "week": 16,
+   "player": "Kenneth Walker III",
+   "p_any": 0.587,
+   "tds": 1,
+   "first": false
+  },
   {
    "week": 16,
    "player": "D'Andre Swift",
@@ -125,9 +132,30 @@
   },
   {
    "week": 16,
+   "player": "Bhayshul Tuten",
+   "p_any": 0.564,
+   "tds": 1,
+   "first": true
+  },
+  {
+   "week": 16,
+   "player": "Chuba Hubbard",
+   "p_any": 0.559,
+   "tds": 1,
+   "first": true
+  },
+  {
+   "week": 16,
    "player": "Josh Jacobs",
    "p_any": 0.542,
    "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Tony Pollard",
+   "p_any": 0.526,
+   "tds": 1,
    "first": false
   },
   {
@@ -153,8 +181,64 @@
   },
   {
    "week": 16,
+   "player": "Christian McCaffrey",
+   "p_any": 0.478,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Ashton Jeanty",
+   "p_any": 0.474,
+   "tds": 1,
+   "first": true
+  },
+  {
+   "week": 16,
+   "player": "Trey McBride",
+   "p_any": 0.468,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Parker Washington",
+   "p_any": 0.466,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Jonah Coleman",
    "p_any": 0.465,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Omarion Hampton",
+   "p_any": 0.448,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Brock Bowers",
+   "p_any": 0.443,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Audric Estime",
+   "p_any": 0.43,
+   "tds": 2,
+   "first": true
+  },
+  {
+   "week": 16,
+   "player": "Javonte Williams",
+   "p_any": 0.415,
    "tds": 0,
    "first": false
   },
@@ -167,8 +251,43 @@
   },
   {
    "week": 16,
+   "player": "Rhamondre Stevenson",
+   "p_any": 0.411,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Tyler Allgeier",
+   "p_any": 0.409,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Christian Watson",
    "p_any": 0.404,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Jeremiyah Love",
+   "p_any": 0.395,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Chris Olave",
+   "p_any": 0.392,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Jaylen Warren",
+   "p_any": 0.389,
    "tds": 0,
    "first": false
   },
@@ -181,6 +300,27 @@
   },
   {
    "week": 16,
+   "player": "Braelon Allen",
+   "p_any": 0.384,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Reggie Virgil",
+   "p_any": 0.382,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Derrick Henry",
+   "p_any": 0.381,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Jacory Croskey-Merritt",
    "p_any": 0.381,
    "tds": 1,
@@ -188,8 +328,64 @@
   },
   {
    "week": 16,
+   "player": "Travis Etienne",
+   "p_any": 0.377,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Tre Tucker",
+   "p_any": 0.375,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Chris Rodriguez Jr.",
+   "p_any": 0.373,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Ja'Marr Chase",
    "p_any": 0.369,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "CeeDee Lamb",
+   "p_any": 0.368,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Juwan Johnson",
+   "p_any": 0.365,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Breece Hall",
+   "p_any": 0.358,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Quinshon Judkins",
+   "p_any": 0.357,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Jakobi Meyers",
+   "p_any": 0.356,
    "tds": 1,
    "first": false
   },
@@ -209,9 +405,30 @@
   },
   {
    "week": 16,
+   "player": "George Pickens",
+   "p_any": 0.348,
+   "tds": 2,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Ollie Gordon II",
+   "p_any": 0.346,
+   "tds": 1,
+   "first": true
+  },
+  {
+   "week": 16,
    "player": "Pat Bryant",
    "p_any": 0.344,
    "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "J.K. Dobbins",
+   "p_any": 0.343,
+   "tds": 0,
    "first": false
   },
   {
@@ -230,9 +447,23 @@
   },
   {
    "week": 16,
+   "player": "Dylan Sampson",
+   "p_any": 0.333,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Jaxon Smith-Njigba",
    "p_any": 0.333,
    "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Tetairoa McMillan",
+   "p_any": 0.332,
+   "tds": 0,
    "first": false
   },
   {
@@ -244,8 +475,29 @@
   },
   {
    "week": 16,
+   "player": "Justice Hill",
+   "p_any": 0.329,
+   "tds": 1,
+   "first": true
+  },
+  {
+   "week": 16,
+   "player": "Travis Kelce",
+   "p_any": 0.329,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Justin Jefferson",
    "p_any": 0.326,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Mike Washington Jr.",
+   "p_any": 0.32,
    "tds": 0,
    "first": false
   },
@@ -254,6 +506,13 @@
    "player": "DJ Moore",
    "p_any": 0.32,
    "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Ladd McConkey",
+   "p_any": 0.316,
+   "tds": 0,
    "first": false
   },
   {
@@ -279,9 +538,23 @@
   },
   {
    "week": 16,
+   "player": "George Kittle",
+   "p_any": 0.308,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Marvin Harrison Jr.",
    "p_any": 0.305,
    "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Tommy Tremble",
+   "p_any": 0.304,
+   "tds": 0,
    "first": false
   },
   {
@@ -300,9 +573,30 @@
   },
   {
    "week": 16,
+   "player": "Zay Flowers",
+   "p_any": 0.3,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Emeka Egbuka",
+   "p_any": 0.293,
+   "tds": 1,
+   "first": true
+  },
+  {
+   "week": 16,
    "player": "Tyler Warren",
    "p_any": 0.292,
    "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Devaughn Vele",
+   "p_any": 0.287,
+   "tds": 0,
    "first": false
   },
   {
@@ -314,7 +608,56 @@
   },
   {
    "week": 16,
+   "player": "Omar Cooper Jr.",
+   "p_any": 0.285,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Elic Ayomanor",
+   "p_any": 0.285,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Garrett Wilson",
+   "p_any": 0.284,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Ted Hurst III",
+   "p_any": 0.273,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Brian Robinson",
+   "p_any": 0.272,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Kyle Pitts",
+   "p_any": 0.27,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Jaylen Waddle",
+   "p_any": 0.269,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Germie Bernard",
    "p_any": 0.269,
    "tds": 0,
    "first": false
@@ -335,6 +678,13 @@
   },
   {
    "week": 16,
+   "player": "Sean Tucker",
+   "p_any": 0.266,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Courtland Sutton",
    "p_any": 0.265,
    "tds": 0,
@@ -342,8 +692,64 @@
   },
   {
    "week": 16,
+   "player": "Jahan Dotson",
+   "p_any": 0.263,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Ryan Flournoy",
+   "p_any": 0.261,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Gunnar Helm",
+   "p_any": 0.26,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Jalen Coker",
+   "p_any": 0.259,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Kaelon Black",
+   "p_any": 0.258,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Harold Fannin Jr.",
+   "p_any": 0.258,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Colston Loveland",
    "p_any": 0.255,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Harrison Wallace III",
+   "p_any": 0.252,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Cade Otton",
+   "p_any": 0.251,
    "tds": 0,
    "first": false
   },
@@ -363,9 +769,51 @@
   },
   {
    "week": 16,
+   "player": "Tyler Goodson",
+   "p_any": 0.246,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "AJ Barner",
    "p_any": 0.244,
    "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Hunter Henry",
+   "p_any": 0.244,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Adonai Mitchell",
+   "p_any": 0.241,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Alvin Kamara",
+   "p_any": 0.24,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "DK Metcalf",
+   "p_any": 0.24,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Noah Fant",
+   "p_any": 0.239,
+   "tds": 0,
    "first": false
   },
   {
@@ -384,9 +832,44 @@
   },
   {
    "week": 16,
+   "player": "Mason Taylor",
+   "p_any": 0.23,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Romeo Doubs",
+   "p_any": 0.229,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Savion Williams",
    "p_any": 0.227,
    "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Brenton Strange",
+   "p_any": 0.226,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Rashee Rice",
+   "p_any": 0.225,
+   "tds": 1,
+   "first": true
+  },
+  {
+   "week": 16,
+   "player": "Jordyn Tyson",
+   "p_any": 0.224,
+   "tds": 0,
    "first": false
   },
   {
@@ -395,6 +878,13 @@
    "p_any": 0.223,
    "tds": 1,
    "first": true
+  },
+  {
+   "week": 16,
+   "player": "DeMario Douglas",
+   "p_any": 0.217,
+   "tds": 0,
+   "first": false
   },
   {
    "week": 16,
@@ -412,6 +902,41 @@
   },
   {
    "week": 16,
+   "player": "David Njoku",
+   "p_any": 0.216,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Rico Dowdle",
+   "p_any": 0.216,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Xavier Restrepo",
+   "p_any": 0.213,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Jalen Nailor",
+   "p_any": 0.213,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Keenan Allen",
+   "p_any": 0.21,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Colby Parkinson",
    "p_any": 0.209,
    "tds": 0,
@@ -421,6 +946,20 @@
    "week": 16,
    "player": "Cooper Kupp",
    "p_any": 0.209,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Denzel Boston",
+   "p_any": 0.208,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Raheim Sanders",
+   "p_any": 0.206,
    "tds": 0,
    "first": false
   },
@@ -447,9 +986,44 @@
   },
   {
    "week": 16,
+   "player": "Chris Godwin Jr.",
+   "p_any": 0.2,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "KC Concepcion",
+   "p_any": 0.2,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Caleb Douglas",
+   "p_any": 0.199,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Laquon Treadwell",
    "p_any": 0.198,
    "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "KaVontae Turpin",
+   "p_any": 0.196,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Ameer Abdullah",
+   "p_any": 0.194,
+   "tds": 1,
    "first": false
   },
   {
@@ -461,7 +1035,21 @@
   },
   {
    "week": 16,
+   "player": "Brian Thomas Jr.",
+   "p_any": 0.193,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "CJ Daniels",
+   "p_any": 0.19,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Bam Knight",
    "p_any": 0.19,
    "tds": 0,
    "first": false
@@ -475,6 +1063,34 @@
   },
   {
    "week": 16,
+   "player": "Josh Downs",
+   "p_any": 0.186,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Quentin Johnston",
+   "p_any": 0.182,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Ja'Kobi Lane",
+   "p_any": 0.18,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Josh Cameron",
+   "p_any": 0.178,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Makai Lemon",
    "p_any": 0.17,
    "tds": 0,
@@ -483,6 +1099,13 @@
   {
    "week": 16,
    "player": "Seth McGowan",
+   "p_any": 0.169,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Mark Andrews",
    "p_any": 0.169,
    "tds": 0,
    "first": false
@@ -503,8 +1126,64 @@
   },
   {
    "week": 16,
+   "player": "Emmett Johnson",
+   "p_any": 0.165,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Keaton Mitchell",
+   "p_any": 0.163,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Zachariah Branch",
+   "p_any": 0.158,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Jaylen Wright",
+   "p_any": 0.158,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Xavier Worthy",
+   "p_any": 0.157,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Jonathon Brooks",
+   "p_any": 0.146,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Chris Brooks",
    "p_any": 0.146,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Corey Kiner",
+   "p_any": 0.146,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Daniel Bellinger",
+   "p_any": 0.145,
    "tds": 0,
    "first": false
   },
@@ -513,6 +1192,13 @@
    "player": "Tank Bigsby",
    "p_any": 0.143,
    "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Chris Blair",
+   "p_any": 0.143,
+   "tds": 0,
    "first": false
   },
   {
@@ -533,6 +1219,41 @@
    "week": 16,
    "player": "Anthony Gould",
    "p_any": 0.14,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Greg Dulcich",
+   "p_any": 0.139,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Kenyon Sadiq",
+   "p_any": 0.138,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Simi Fehoko",
+   "p_any": 0.13,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Kevin Coleman Jr.",
+   "p_any": 0.127,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Charlie Kolar",
+   "p_any": 0.126,
    "tds": 0,
    "first": false
   },
@@ -559,6 +1280,27 @@
   },
   {
    "week": 16,
+   "player": "Darnell Washington",
+   "p_any": 0.122,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Roman Wilson",
+   "p_any": 0.119,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Oscar Delp",
+   "p_any": 0.118,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Evan Engram",
    "p_any": 0.118,
    "tds": 0,
@@ -580,6 +1322,20 @@
   },
   {
    "week": 16,
+   "player": "Efton Chism III",
+   "p_any": 0.115,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Jerry Jeudy",
+   "p_any": 0.113,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Xavier Smith",
    "p_any": 0.113,
    "tds": 0,
@@ -589,6 +1345,20 @@
    "week": 16,
    "player": "AJ Dillon",
    "p_any": 0.111,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Kaytron Allen",
+   "p_any": 0.11,
+   "tds": 1,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Noah Gray",
+   "p_any": 0.107,
    "tds": 0,
    "first": false
   },
@@ -615,8 +1385,29 @@
   },
   {
    "week": 16,
+   "player": "Oronde Gadsden II",
+   "p_any": 0.104,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Matthew Hibner",
+   "p_any": 0.103,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Velus Jones Jr.",
    "p_any": 0.102,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "John Metchie III",
+   "p_any": 0.101,
    "tds": 0,
    "first": false
   },
@@ -636,8 +1427,22 @@
   },
   {
    "week": 16,
+   "player": "Kyle Williams",
+   "p_any": 0.101,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Tyrell Shavers",
    "p_any": 0.101,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Nate Boerkircher",
+   "p_any": 0.1,
    "tds": 0,
    "first": false
   },
@@ -650,6 +1455,20 @@
   },
   {
    "week": 16,
+   "player": "Dylan Laube",
+   "p_any": 0.1,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
+   "player": "Demarcus Robinson",
+   "p_any": 0.099,
+   "tds": 0,
+   "first": false
+  },
+  {
+   "week": 16,
    "player": "Eli Stowers",
    "p_any": 0.097,
    "tds": 0,
@@ -657,865 +1476,46 @@
   },
   {
    "week": 16,
-   "player": "Myles Price",
-   "p_any": 0.091,
+   "player": "Ian Thomas",
+   "p_any": 0.096,
    "tds": 0,
    "first": false
   },
   {
    "week": 16,
-   "player": "Zavion Thomas",
-   "p_any": 0.087,
+   "player": "Cyrus Allen",
+   "p_any": 0.096,
    "tds": 0,
    "first": false
   },
   {
    "week": 16,
-   "player": "Adam Trautman",
-   "p_any": 0.083,
+   "player": "Jordan Watkins",
+   "p_any": 0.094,
    "tds": 0,
    "first": false
   },
   {
    "week": 16,
-   "player": "Jonnu Smith",
-   "p_any": 0.082,
+   "player": "Michael Pittman",
+   "p_any": 0.094,
    "tds": 0,
    "first": false
   },
   {
    "week": 16,
-   "player": "Tai Felton",
-   "p_any": 0.078,
+   "player": "Derius Davis",
+   "p_any": 0.093,
    "tds": 0,
    "first": false
   },
   {
    "week": 16,
-   "player": "Ray Davis",
-   "p_any": 0.078,
+   "player": "Josh Cuevas",
+   "p_any": 0.092,
    "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Skyy Moore",
-   "p_any": 0.073,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Elijah Moore",
-   "p_any": 0.073,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Jahdae Walker",
-   "p_any": 0.071,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Marvin Mims Jr.",
-   "p_any": 0.067,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Ben Sinnott",
-   "p_any": 0.065,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Bo Melton",
-   "p_any": 0.064,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Roschon Johnson",
-   "p_any": 0.063,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Ben Yurosek",
-   "p_any": 0.063,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Mark Redman",
-   "p_any": 0.062,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Tutu Atwell",
-   "p_any": 0.062,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Dohnte Meyers",
-   "p_any": 0.06,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Sam Roush",
-   "p_any": 0.059,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Tahj Brooks",
-   "p_any": 0.057,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Andrew Ogletree",
-   "p_any": 0.052,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Max Bredeson",
-   "p_any": 0.049,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "DeeJay Dallas",
-   "p_any": 0.048,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Deion Burks",
-   "p_any": 0.047,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Brevin Jordan",
-   "p_any": 0.045,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Britain Covey",
-   "p_any": 0.037,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Cade Stover",
-   "p_any": 0.035,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Greg Dortch",
-   "p_any": 0.029,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Ronnie Rivers",
-   "p_any": 0.027,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Nikko Remigio",
-   "p_any": 0.026,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Colson Yankoff",
-   "p_any": 0.022,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 16,
-   "player": "Brady Russell",
-   "p_any": 0.013,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Chuba Hubbard",
-   "p_any": 0.633,
-   "tds": 2,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "D'Andre Swift",
-   "p_any": 0.601,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "James Cook",
-   "p_any": 0.592,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Christian McCaffrey",
-   "p_any": 0.589,
-   "tds": 1,
-   "first": true
-  },
-  {
-   "week": 15,
-   "player": "Josh Jacobs",
-   "p_any": 0.563,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Jacory Croskey-Merritt",
-   "p_any": 0.562,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Jahmyr Gibbs",
-   "p_any": 0.559,
-   "tds": 2,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Kyle Monangai",
-   "p_any": 0.559,
-   "tds": 1,
-   "first": true
-  },
-  {
-   "week": 15,
-   "player": "Bhayshul Tuten",
-   "p_any": 0.541,
-   "tds": 1,
-   "first": true
-  },
-  {
-   "week": 15,
-   "player": "Tony Pollard",
-   "p_any": 0.512,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Kyren Williams",
-   "p_any": 0.505,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Jonathan Taylor",
-   "p_any": 0.489,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Breece Hall",
-   "p_any": 0.472,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Kenneth Walker III",
-   "p_any": 0.47,
-   "tds": 2,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "CeeDee Lamb",
-   "p_any": 0.469,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Blake Corum",
-   "p_any": 0.469,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Jonah Coleman",
-   "p_any": 0.465,
-   "tds": 1,
-   "first": true
-  },
-  {
-   "week": 15,
-   "player": "Derrick Henry",
-   "p_any": 0.46,
-   "tds": 1,
-   "first": true
-  },
-  {
-   "week": 15,
-   "player": "Zach Charbonnet",
-   "p_any": 0.457,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Javonte Williams",
-   "p_any": 0.451,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Omarion Hampton",
-   "p_any": 0.449,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Rhamondre Stevenson",
-   "p_any": 0.439,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Amon-Ra St. Brown",
-   "p_any": 0.438,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Bijan Robinson",
-   "p_any": 0.435,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Ja'Marr Chase",
-   "p_any": 0.434,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Chase Brown",
-   "p_any": 0.428,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Matthew Golden",
-   "p_any": 0.428,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Emanuel Wilson",
-   "p_any": 0.42,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Deebo Samuel Sr.",
-   "p_any": 0.418,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Luther Burden III",
-   "p_any": 0.418,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Tee Higgins",
-   "p_any": 0.414,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Travis Etienne",
-   "p_any": 0.413,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Christian Watson",
-   "p_any": 0.409,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "George Kittle",
-   "p_any": 0.401,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Samaje Perine",
-   "p_any": 0.396,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Rome Odunze",
-   "p_any": 0.396,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Emeka Egbuka",
-   "p_any": 0.392,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Jordan Mason",
-   "p_any": 0.389,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Trey McBride",
-   "p_any": 0.387,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Pat Bryant",
-   "p_any": 0.387,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Parker Washington",
-   "p_any": 0.385,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Aaron Jones",
-   "p_any": 0.377,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Chris Olave",
-   "p_any": 0.377,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Audric Estime",
-   "p_any": 0.374,
-   "tds": 2,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Ashton Jeanty",
-   "p_any": 0.372,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Justin Jefferson",
-   "p_any": 0.365,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Jaxon Smith-Njigba",
-   "p_any": 0.357,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Braelon Allen",
-   "p_any": 0.355,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Mike Evans",
-   "p_any": 0.353,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Jaylen Warren",
-   "p_any": 0.353,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "George Pickens",
-   "p_any": 0.348,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Travis Kelce",
-   "p_any": 0.344,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Tetairoa McMillan",
-   "p_any": 0.343,
-   "tds": 2,
-   "first": true
-  },
-  {
-   "week": 15,
-   "player": "Jameson Williams",
-   "p_any": 0.342,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Zay Flowers",
-   "p_any": 0.341,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "DJ Moore",
-   "p_any": 0.34,
-   "tds": 2,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Cam Skattebo",
-   "p_any": 0.34,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Tyler Allgeier",
-   "p_any": 0.339,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Garrett Wilson",
-   "p_any": 0.333,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Adonai Mitchell",
-   "p_any": 0.331,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Drake London",
-   "p_any": 0.329,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Cade Otton",
-   "p_any": 0.324,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Tyler Warren",
-   "p_any": 0.323,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "RJ Harvey",
-   "p_any": 0.322,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Jakobi Meyers",
-   "p_any": 0.317,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Mike Gesicki",
-   "p_any": 0.316,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Ted Hurst III",
-   "p_any": 0.313,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Brock Bowers",
-   "p_any": 0.312,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Tre Tucker",
-   "p_any": 0.311,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Nico Collins",
-   "p_any": 0.31,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Omar Cooper Jr.",
-   "p_any": 0.309,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Chris Rodriguez Jr.",
-   "p_any": 0.306,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Devaughn Vele",
-   "p_any": 0.306,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Woody Marks",
-   "p_any": 0.302,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Isaiah Likely",
-   "p_any": 0.3,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Carnell Tate",
-   "p_any": 0.299,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Dylan Sampson",
-   "p_any": 0.298,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Tyler Higbee",
-   "p_any": 0.297,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Ryan Flournoy",
-   "p_any": 0.296,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Dalton Kincaid",
-   "p_any": 0.295,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Saquon Barkley",
-   "p_any": 0.293,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Stefon Diggs",
-   "p_any": 0.291,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Emmett Johnson",
-   "p_any": 0.287,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "DeVonta Smith",
-   "p_any": 0.285,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Jalen Coker",
-   "p_any": 0.284,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Tommy Tremble",
-   "p_any": 0.281,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Cooper Kupp",
-   "p_any": 0.277,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Courtland Sutton",
-   "p_any": 0.275,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Brian Robinson",
-   "p_any": 0.275,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Reggie Virgil",
-   "p_any": 0.271,
-   "tds": 1,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "J.K. Dobbins",
-   "p_any": 0.269,
-   "tds": 0,
-   "first": false
-  },
-  {
-   "week": 15,
-   "player": "Marvin Harrison Jr.",
-   "p_any": 0.269,
-   "tds": 1,
    "first": false
   }
  ],
- "generated_at": "2026-12-27T16:44:56+00:00"
+ "generated_at": "2026-12-28T19:45:45+00:00"
 }

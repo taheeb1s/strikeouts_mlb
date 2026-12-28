@@ -1,5 +1,5 @@
 {
- "graded": 209,
+ "graded": 210,
  "dates": [
   "2026-11-29",
   "2026-12-04",
@@ -9,11 +9,11 @@
   "2026-12-21",
   "2026-12-23"
  ],
- "moved": 197,
+ "moved": 198,
  "toward_model": 107,
- "clv_rate": 0.5431,
- "avg_move_toward": 0.082,
- "avg_edge": 4.14,
+ "clv_rate": 0.5404,
+ "avg_move_toward": 0.08,
+ "avg_edge": 4.19,
  "name_rate": 0.997,
  "by_edge": [
   {
@@ -36,9 +36,9 @@
   },
   {
    "band": "over 7 pts",
-   "n": 36,
+   "n": 37,
    "toward": 18,
-   "rate": 0.5
+   "rate": 0.486
   }
  ],
  "recent": [
@@ -451,6 +451,16 @@
    "close": -1.5,
    "side": "home",
    "toward": null
+  },
+  {
+   "date": "2026-12-21",
+   "away": "Prairie View",
+   "home": "Texas",
+   "model": 23.8,
+   "open": 38.8,
+   "close": 39.2,
+   "side": "away",
+   "toward": false
   },
   {
    "date": "2026-12-21",
@@ -1231,17 +1241,7 @@
    "close": 7.5,
    "side": "home",
    "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Old Dominion",
-   "home": "South Alabama",
-   "model": 3.0,
-   "open": -1.5,
-   "close": -1.3,
-   "side": "home",
-   "toward": true
   }
  ],
- "generated_at": "2026-12-27T16:45:46+00:00"
+ "generated_at": "2026-12-28T19:46:11+00:00"
 }

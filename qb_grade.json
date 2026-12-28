@@ -1,5 +1,5 @@
 {
- "graded": 262,
+ "graded": 276,
  "weeks": [
   5,
   6,
@@ -16,17 +16,29 @@
  ],
  "markets": {
   "completions": {
-   "mae": 4.517,
-   "bias": -0.236,
-   "actual_mean": 20.68
+   "mae": 4.484,
+   "bias": -0.272,
+   "actual_mean": 20.66
   },
   "passing_yards": {
-   "mae": 59.18,
-   "bias": -2.186,
-   "actual_mean": 233.91
+   "mae": 58.224,
+   "bias": -1.32,
+   "actual_mean": 232.26
   }
  },
  "recent": [
+  {
+   "week": 16,
+   "player": "Bryce Young",
+   "completions": [
+    25.1,
+    18.0
+   ],
+   "passing_yards": [
+    282.1,
+    172.0
+   ]
+  },
   {
    "week": 16,
    "player": "Kirk Cousins",
@@ -37,6 +49,18 @@
    "passing_yards": [
     257.0,
     231.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Dak Prescott",
+   "completions": [
+    23.9,
+    26.0
+   ],
+   "passing_yards": [
+    280.9,
+    287.0
    ]
   },
   {
@@ -53,6 +77,30 @@
   },
   {
    "week": 16,
+   "player": "Brock Purdy",
+   "completions": [
+    22.5,
+    20.0
+   ],
+   "passing_yards": [
+    275.8,
+    206.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Baker Mayfield",
+   "completions": [
+    22.3,
+    23.0
+   ],
+   "passing_yards": [
+    243.6,
+    212.0
+   ]
+  },
+  {
+   "week": 16,
    "player": "Josh Allen",
    "completions": [
     22.1,
@@ -61,6 +109,18 @@
    "passing_yards": [
     253.5,
     291.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Cam Ward",
+   "completions": [
+    21.8,
+    20.0
+   ],
+   "passing_yards": [
+    232.6,
+    225.0
    ]
   },
   {
@@ -113,6 +173,18 @@
   },
   {
    "week": 16,
+   "player": "Shedeur Sanders",
+   "completions": [
+    19.9,
+    23.0
+   ],
+   "passing_yards": [
+    233.7,
+    232.0
+   ]
+  },
+  {
+   "week": 16,
    "player": "Jordan Love",
    "completions": [
     18.9,
@@ -125,6 +197,42 @@
   },
   {
    "week": 16,
+   "player": "Justin Herbert",
+   "completions": [
+    18.8,
+    21.0
+   ],
+   "passing_yards": [
+    199.6,
+    213.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Jacoby Brissett",
+   "completions": [
+    18.7,
+    22.0
+   ],
+   "passing_yards": [
+    206.7,
+    217.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Daniel Jones",
+   "completions": [
+    18.5,
+    20.0
+   ],
+   "passing_yards": [
+    202.3,
+    196.0
+   ]
+  },
+  {
+   "week": 16,
    "player": "Jayden Daniels",
    "completions": [
     17.9,
@@ -133,6 +241,18 @@
    "passing_yards": [
     196.6,
     218.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Patrick Mahomes",
+   "completions": [
+    17.8,
+    23.0
+   ],
+   "passing_yards": [
+    203.4,
+    196.0
    ]
   },
   {
@@ -157,6 +277,54 @@
    "passing_yards": [
     189.8,
     119.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Fernando Mendoza",
+   "completions": [
+    16.3,
+    29.0
+   ],
+   "passing_yards": [
+    187.1,
+    241.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Trevor Lawrence",
+   "completions": [
+    15.4,
+    12.0
+   ],
+   "passing_yards": [
+    201.3,
+    141.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Tommy DeVito",
+   "completions": [
+    14.7,
+    9.0
+   ],
+   "passing_yards": [
+    140.8,
+    49.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "Malik Willis",
+   "completions": [
+    14.1,
+    17.0
+   ],
+   "passing_yards": [
+    138.5,
+    233.0
    ]
   },
   {
@@ -2258,175 +2426,7 @@
     196.2,
     257.0
    ]
-  },
-  {
-   "week": 8,
-   "player": "Joe Burrow",
-   "completions": [
-    20.8,
-    38.0
-   ],
-   "passing_yards": [
-    251.1,
-    462.0
-   ]
-  },
-  {
-   "week": 8,
-   "player": "Trevor Lawrence",
-   "completions": [
-    19.8,
-    10.0
-   ],
-   "passing_yards": [
-    230.6,
-    210.0
-   ]
-  },
-  {
-   "week": 8,
-   "player": "Malik Willis",
-   "completions": [
-    17.7,
-    21.0
-   ],
-   "passing_yards": [
-    180.6,
-    211.0
-   ]
-  },
-  {
-   "week": 8,
-   "player": "Bryce Young",
-   "completions": [
-    18.9,
-    23.0
-   ],
-   "passing_yards": [
-    224.8,
-    209.0
-   ]
-  },
-  {
-   "week": 8,
-   "player": "Bo Nix",
-   "completions": [
-    20.3,
-    20.0
-   ],
-   "passing_yards": [
-    215.6,
-    222.0
-   ]
-  },
-  {
-   "week": 8,
-   "player": "Drake Maye",
-   "completions": [
-    22.4,
-    16.0
-   ],
-   "passing_yards": [
-    246.0,
-    199.0
-   ]
-  },
-  {
-   "week": 8,
-   "player": "Jayden Daniels",
-   "completions": [
-    20.9,
-    16.0
-   ],
-   "passing_yards": [
-    232.2,
-    217.0
-   ]
-  },
-  {
-   "week": 8,
-   "player": "Michael Penix Jr.",
-   "completions": [
-    20.9,
-    8.0
-   ],
-   "passing_yards": [
-    239.0,
-    125.0
-   ]
-  },
-  {
-   "week": 8,
-   "player": "Caleb Williams",
-   "completions": [
-    20.5,
-    24.0
-   ],
-   "passing_yards": [
-    256.4,
-    247.0
-   ]
-  },
-  {
-   "week": 8,
-   "player": "Cam Ward",
-   "completions": [
-    16.7,
-    26.0
-   ],
-   "passing_yards": [
-    195.9,
-    304.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Aaron Rodgers",
-   "completions": [
-    20.0,
-    19.0
-   ],
-   "passing_yards": [
-    218.0,
-    212.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Matthew Stafford",
-   "completions": [
-    25.3,
-    23.0
-   ],
-   "passing_yards": [
-    282.4,
-    195.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Kirk Cousins",
-   "completions": [
-    23.1,
-    26.0
-   ],
-   "passing_yards": [
-    262.4,
-    295.0
-   ]
-  },
-  {
-   "week": 7,
-   "player": "Geno Smith",
-   "completions": [
-    19.7,
-    23.0
-   ],
-   "passing_yards": [
-    209.0,
-    287.0
-   ]
   }
  ],
- "generated_at": "2026-12-27T16:45:44+00:00"
+ "generated_at": "2026-12-28T19:46:10+00:00"
 }
