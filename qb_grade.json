@@ -1,5 +1,5 @@
 {
- "graded": 276,
+ "graded": 278,
  "weeks": [
   5,
   6,
@@ -16,14 +16,14 @@
  ],
  "markets": {
   "completions": {
-   "mae": 4.484,
-   "bias": -0.272,
-   "actual_mean": 20.66
+   "mae": 4.473,
+   "bias": -0.279,
+   "actual_mean": 20.65
   },
   "passing_yards": {
-   "mae": 58.224,
-   "bias": -1.32,
-   "actual_mean": 232.26
+   "mae": 58.01,
+   "bias": -1.386,
+   "actual_mean": 232.24
   }
  },
  "recent": [
@@ -185,6 +185,18 @@
   },
   {
    "week": 16,
+   "player": "Jared Goff",
+   "completions": [
+    19.8,
+    24.0
+   ],
+   "passing_yards": [
+    236.0,
+    275.0
+   ]
+  },
+  {
+   "week": 16,
    "player": "Jordan Love",
    "completions": [
     18.9,
@@ -253,6 +265,18 @@
    "passing_yards": [
     203.4,
     196.0
+   ]
+  },
+  {
+   "week": 16,
+   "player": "J.J. McCarthy",
+   "completions": [
+    17.7,
+    16.0
+   ],
+   "passing_yards": [
+    199.9,
+    182.0
    ]
   },
   {
@@ -2402,31 +2426,7 @@
     200.6,
     144.0
    ]
-  },
-  {
-   "week": 8,
-   "player": "Jordan Love",
-   "completions": [
-    20.5,
-    30.0
-   ],
-   "passing_yards": [
-    242.0,
-    288.0
-   ]
-  },
-  {
-   "week": 8,
-   "player": "Justin Herbert",
-   "completions": [
-    20.6,
-    24.0
-   ],
-   "passing_yards": [
-    196.2,
-    257.0
-   ]
   }
  ],
- "generated_at": "2026-12-28T19:46:10+00:00"
+ "generated_at": "2026-12-29T18:25:36+00:00"
 }

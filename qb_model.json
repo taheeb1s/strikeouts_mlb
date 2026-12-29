@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T19:45:50+00:00",
+ "generated_at": "2026-12-29T18:25:15+00:00",
  "season": 2026,
- "week": 16,
+ "week": 17,
  "trained_on": [
   2021,
   2022,
@@ -1670,31 +1670,400 @@
  ],
  "players": [
   {
+   "player": "Joe Burrow",
+   "player_id": "00-0036442",
+   "team": "CIN",
+   "opponent": "BAL",
+   "games": 15,
+   "completions": 23.3,
+   "passing_yards": 297.4
+  },
+  {
+   "player": "Dak Prescott",
+   "player_id": "00-0033077",
+   "team": "DAL",
+   "opponent": "NYG",
+   "games": 15,
+   "completions": 23.2,
+   "passing_yards": 264.1
+  },
+  {
+   "player": "Cam Ward",
+   "player_id": "00-0040676",
+   "team": "TEN",
+   "opponent": "PIT",
+   "games": 15,
+   "completions": 23.2,
+   "passing_yards": 248.1
+  },
+  {
+   "player": "Caleb Williams",
+   "player_id": "00-0039918",
+   "team": "CHI",
+   "opponent": "DET",
+   "games": 12,
+   "completions": 22.7,
+   "passing_yards": 262.8
+  },
+  {
+   "player": "Josh Allen",
+   "player_id": "00-0034857",
+   "team": "BUF",
+   "opponent": "MIA",
+   "games": 15,
+   "completions": 22.5,
+   "passing_yards": 261.1
+  },
+  {
+   "player": "Tyler Shough",
+   "player_id": "00-0040743",
+   "team": "NO",
+   "opponent": "ATL",
+   "games": 11,
+   "completions": 22.3,
+   "passing_yards": 219.6
+  },
+  {
    "player": "Jared Goff",
    "player_id": "00-0033106",
    "team": "DET",
-   "opponent": "NYG",
+   "opponent": "CHI",
+   "games": 15,
+   "completions": 21.9,
+   "passing_yards": 267.9
+  },
+  {
+   "player": "Spencer Rattler",
+   "player_id": "00-0039376",
+   "team": "NO",
+   "opponent": "ATL",
+   "games": 4,
+   "completions": 21.4,
+   "passing_yards": 246.9
+  },
+  {
+   "player": "Trevor Lawrence",
+   "player_id": "00-0036971",
+   "team": "JAX",
+   "opponent": "WAS",
    "games": 14,
+   "completions": 21.3,
+   "passing_yards": 251.9
+  },
+  {
+   "player": "Brock Purdy",
+   "player_id": "00-0037834",
+   "team": "SF",
+   "opponent": "PHI",
+   "games": 14,
+   "completions": 21.2,
+   "passing_yards": 249.1
+  },
+  {
+   "player": "Matthew Stafford",
+   "player_id": "00-0026498",
+   "team": "LA",
+   "opponent": "TB",
+   "games": 15,
+   "completions": 21.0,
+   "passing_yards": 216.0
+  },
+  {
+   "player": "Kirk Cousins",
+   "player_id": "00-0029604",
+   "team": "MIN",
+   "opponent": "NYJ",
+   "games": 16,
+   "completions": 20.6,
+   "passing_yards": 215.7
+  },
+  {
+   "player": "Tyler Huntley",
+   "player_id": "00-0035993",
+   "team": "BAL",
+   "opponent": "CIN",
+   "games": 4,
+   "completions": 20.5,
+   "passing_yards": 220.7
+  },
+  {
+   "player": "Geno Smith",
+   "player_id": "00-0030565",
+   "team": "NYJ",
+   "opponent": "MIN",
+   "games": 14,
+   "completions": 20.4,
+   "passing_yards": 221.9
+  },
+  {
+   "player": "Justin Herbert",
+   "player_id": "00-0036355",
+   "team": "LAC",
+   "opponent": "KC",
+   "games": 14,
+   "completions": 20.3,
+   "passing_yards": 220.2
+  },
+  {
+   "player": "Jacoby Brissett",
+   "player_id": "00-0033119",
+   "team": "BAL",
+   "opponent": "CIN",
+   "games": 14,
+   "completions": 20.3,
+   "passing_yards": 215.9
+  },
+  {
+   "player": "Mason Rudolph",
+   "player_id": "00-0034771",
+   "team": "PIT",
+   "opponent": "TEN",
+   "games": 4,
+   "completions": 20.2,
+   "passing_yards": 244.4
+  },
+  {
+   "player": "Shedeur Sanders",
+   "player_id": "00-0040668",
+   "team": "CLE",
+   "opponent": "IND",
+   "games": 5,
+   "completions": 19.9,
+   "passing_yards": 205.5
+  },
+  {
+   "player": "Jordan Love",
+   "player_id": "00-0036264",
+   "team": "GB",
+   "opponent": "HOU",
+   "games": 15,
    "completions": 19.8,
-   "passing_yards": 236.0
+   "passing_yards": 217.9
+  },
+  {
+   "player": "Bo Nix",
+   "player_id": "00-0039732",
+   "team": "DEN",
+   "opponent": "NE",
+   "games": 15,
+   "completions": 19.6,
+   "passing_yards": 222.6
+  },
+  {
+   "player": "Kyler Murray",
+   "player_id": "00-0035228",
+   "team": "MIN",
+   "opponent": "NYJ",
+   "games": 6,
+   "completions": 19.4,
+   "passing_yards": 186.5
+  },
+  {
+   "player": "Jalen Hurts",
+   "player_id": "00-0036389",
+   "team": "PHI",
+   "opponent": "SF",
+   "games": 5,
+   "completions": 19.4,
+   "passing_yards": 194.6
+  },
+  {
+   "player": "Drake Maye",
+   "player_id": "00-0039851",
+   "team": "NE",
+   "opponent": "DEN",
+   "games": 9,
+   "completions": 19.2,
+   "passing_yards": 235.8
+  },
+  {
+   "player": "Patrick Mahomes",
+   "player_id": "00-0033873",
+   "team": "KC",
+   "opponent": "LAC",
+   "games": 15,
+   "completions": 19.0,
+   "passing_yards": 226.7
+  },
+  {
+   "player": "Fernando Mendoza",
+   "player_id": "00-0041562",
+   "team": "LV",
+   "opponent": "ARI",
+   "games": 7,
+   "completions": 19.0,
+   "passing_yards": 232.1
+  },
+  {
+   "player": "Daniel Jones",
+   "player_id": "00-0035710",
+   "team": "ATL",
+   "opponent": "NO",
+   "games": 12,
+   "completions": 18.8,
+   "passing_yards": 200.2
+  },
+  {
+   "player": "Drew Lock",
+   "player_id": "00-0035704",
+   "team": "SEA",
+   "opponent": "CAR",
+   "games": 4,
+   "completions": 18.8,
+   "passing_yards": 215.3
+  },
+  {
+   "player": "Aaron Rodgers",
+   "player_id": "00-0023459",
+   "team": "PIT",
+   "opponent": "TEN",
+   "games": 10,
+   "completions": 18.6,
+   "passing_yards": 199.0
+  },
+  {
+   "player": "Baker Mayfield",
+   "player_id": "00-0034855",
+   "team": "TB",
+   "opponent": "LA",
+   "games": 11,
+   "completions": 18.5,
+   "passing_yards": 210.0
+  },
+  {
+   "player": "Anthony Richardson",
+   "player_id": "00-0039164",
+   "team": "IND",
+   "opponent": "CLE",
+   "games": 4,
+   "completions": 18.5,
+   "passing_yards": 185.7
   },
   {
    "player": "Jameis Winston",
    "player_id": "00-0031503",
    "team": "NYG",
-   "opponent": "DET",
+   "opponent": "DAL",
    "games": 6,
-   "completions": 19.8,
-   "passing_yards": 217.5
+   "completions": 18.4,
+   "passing_yards": 201.1
+  },
+  {
+   "player": "Lamar Jackson",
+   "player_id": "00-0034796",
+   "team": "BAL",
+   "opponent": "CIN",
+   "games": 4,
+   "completions": 18.2,
+   "passing_yards": 233.4
+  },
+  {
+   "player": "Sam Darnold",
+   "player_id": "00-0034869",
+   "team": "SEA",
+   "opponent": "CAR",
+   "games": 11,
+   "completions": 18.2,
+   "passing_yards": 200.3
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "player_id": "00-0039917",
+   "team": "ATL",
+   "opponent": "NO",
+   "games": 9,
+   "completions": 18.1,
+   "passing_yards": 187.3
+  },
+  {
+   "player": "Tommy DeVito",
+   "player_id": "00-0038476",
+   "team": "NE",
+   "opponent": "DEN",
+   "games": 7,
+   "completions": 18.1,
+   "passing_yards": 203.1
+  },
+  {
+   "player": "Deshaun Watson",
+   "player_id": "00-0033537",
+   "team": "CLE",
+   "opponent": "IND",
+   "games": 10,
+   "completions": 17.8,
+   "passing_yards": 183.1
+  },
+  {
+   "player": "Bryce Young",
+   "player_id": "00-0039150",
+   "team": "CAR",
+   "opponent": "SEA",
+   "games": 15,
+   "completions": 17.6,
+   "passing_yards": 217.4
+  },
+  {
+   "player": "Jayden Daniels",
+   "player_id": "00-0039910",
+   "team": "WAS",
+   "opponent": "JAX",
+   "games": 12,
+   "completions": 17.3,
+   "passing_yards": 189.7
+  },
+  {
+   "player": "Kyle McCord",
+   "player_id": "00-0040014",
+   "team": "MIA",
+   "opponent": "BUF",
+   "games": 5,
+   "completions": 16.8,
+   "passing_yards": 193.5
+  },
+  {
+   "player": "Malik Willis",
+   "player_id": "00-0038128",
+   "team": "MIA",
+   "opponent": "BUF",
+   "games": 10,
+   "completions": 16.4,
+   "passing_yards": 171.8
+  },
+  {
+   "player": "Tanner McKee",
+   "player_id": "00-0038400",
+   "team": "PHI",
+   "opponent": "SF",
+   "games": 6,
+   "completions": 14.9,
+   "passing_yards": 188.0
+  },
+  {
+   "player": "Joe Milton III",
+   "player_id": "00-0039398",
+   "team": "PHI",
+   "opponent": "SF",
+   "games": 6,
+   "completions": 14.9,
+   "passing_yards": 159.8
   },
   {
    "player": "J.J. McCarthy",
    "player_id": "00-0039923",
    "team": "NYG",
-   "opponent": "DET",
-   "games": 9,
-   "completions": 17.7,
-   "passing_yards": 199.9
+   "opponent": "DAL",
+   "games": 10,
+   "completions": 14.4,
+   "passing_yards": 126.5
+  },
+  {
+   "player": "C.J. Stroud",
+   "player_id": "00-0039163",
+   "team": "HOU",
+   "opponent": "GB",
+   "games": 15,
+   "completions": 14.2,
+   "passing_yards": 190.0
   }
  ]
 }

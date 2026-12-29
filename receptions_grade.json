@@ -1,5 +1,5 @@
 {
- "graded": 1614,
+ "graded": 1624,
  "weeks": [
   6,
   7,
@@ -13,40 +13,40 @@
   15,
   16
  ],
- "model_mae": 1.529,
- "naive_mae": 1.557,
+ "model_mae": 1.528,
+ "naive_mae": 1.556,
  "gap": 0.028,
  "se": 1.5,
  "market_mae": 1.43,
- "floor_hit": 0.7113,
- "floor_hit_naive": 0.6406,
- "at_least_2": 0.6989,
+ "floor_hit": 0.7112,
+ "floor_hit_naive": 0.6404,
+ "at_least_2": 0.6995,
  "bet": {
-  "n": 1611,
-  "raw": 0.5357,
-  "floored": 0.522,
-  "floored_under_share": 0.9752,
-  "always_under": 0.5196,
+  "n": 1621,
+  "raw": 0.5342,
+  "floored": 0.5219,
+  "floored_under_share": 0.9753,
+  "always_under": 0.5194,
   "break_even": 0.524
  },
  "by_pos": [
   {
    "pos": "WR",
-   "n": 867,
-   "model": 1.616,
-   "naive": 1.585
+   "n": 871,
+   "model": 1.619,
+   "naive": 1.587
   },
   {
    "pos": "TE",
-   "n": 409,
-   "model": 1.494,
-   "naive": 1.565
+   "n": 411,
+   "model": 1.491,
+   "naive": 1.564
   },
   {
    "pos": "RB",
-   "n": 338,
-   "model": 1.349,
-   "naive": 1.476
+   "n": 342,
+   "model": 1.342,
+   "naive": 1.468
   }
  ],
  "recent": [
@@ -89,6 +89,14 @@
    "proj": 1.7,
    "actual": 1,
    "err": 0.7
+  },
+  {
+   "week": 16,
+   "player": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "proj": 6.0,
+   "actual": 5,
+   "err": 1.0
   },
   {
    "week": 16,
@@ -233,6 +241,14 @@
    "proj": 0.8,
    "actual": 6,
    "err": -5.2
+  },
+  {
+   "week": 16,
+   "player": "Cam Skattebo",
+   "pos": "RB",
+   "proj": 1.6,
+   "actual": 2,
+   "err": -0.4
   },
   {
    "week": 16,
@@ -492,6 +508,14 @@
   },
   {
    "week": 16,
+   "player": "Devin Singletary",
+   "pos": "RB",
+   "proj": 0.6,
+   "actual": 0,
+   "err": 0.6
+  },
+  {
+   "week": 16,
    "player": "Dohnte Meyers",
    "pos": "WR",
    "proj": 1.2,
@@ -652,6 +676,14 @@
   },
   {
    "week": 16,
+   "player": "Isaiah Likely",
+   "pos": "TE",
+   "proj": 5.4,
+   "actual": 7,
+   "err": -1.6
+  },
+  {
+   "week": 16,
    "player": "Isaiah Williams",
    "pos": "WR",
    "proj": 0.7,
@@ -700,6 +732,14 @@
   },
   {
    "week": 16,
+   "player": "Jahmyr Gibbs",
+   "pos": "RB",
+   "proj": 3.5,
+   "actual": 4,
+   "err": -0.5
+  },
+  {
+   "week": 16,
    "player": "Jakobi Meyers",
    "pos": "WR",
    "proj": 3.7,
@@ -728,6 +768,14 @@
    "pos": "RB",
    "proj": 1.4,
    "actual": 4,
+   "err": -2.6
+  },
+  {
+   "week": 16,
+   "player": "Jameson Williams",
+   "pos": "WR",
+   "proj": 3.4,
+   "actual": 6,
    "err": -2.6
   },
   {
@@ -1020,6 +1068,22 @@
   },
   {
    "week": 16,
+   "player": "Malachi Fields",
+   "pos": "WR",
+   "proj": 2.6,
+   "actual": 1,
+   "err": 1.6
+  },
+  {
+   "week": 16,
+   "player": "Malik Nabers",
+   "pos": "WR",
+   "proj": 5.6,
+   "actual": 3,
+   "err": 2.6
+  },
+  {
+   "week": 16,
    "player": "Mark Andrews",
    "pos": "TE",
    "proj": 3.6,
@@ -1284,6 +1348,14 @@
   },
   {
    "week": 16,
+   "player": "Sam LaPorta",
+   "pos": "TE",
+   "proj": 3.4,
+   "actual": 3,
+   "err": 0.4
+  },
+  {
+   "week": 16,
    "player": "Sam Roush",
    "pos": "TE",
    "proj": 1.4,
@@ -1313,6 +1385,14 @@
    "proj": 1.6,
    "actual": 2,
    "err": -0.4
+  },
+  {
+   "week": 16,
+   "player": "Sione Vaki",
+   "pos": "RB",
+   "proj": 1.4,
+   "actual": 3,
+   "err": -1.6
   },
   {
    "week": 16,
@@ -1569,87 +1649,7 @@
    "proj": 1.8,
    "actual": 1,
    "err": 0.8
-  },
-  {
-   "week": 15,
-   "player": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "proj": 7.2,
-   "actual": 3,
-   "err": 4.2
-  },
-  {
-   "week": 15,
-   "player": "Anthony Gould",
-   "pos": "WR",
-   "proj": 1.8,
-   "actual": 2,
-   "err": -0.2
-  },
-  {
-   "week": 15,
-   "player": "Antonio Williams",
-   "pos": "WR",
-   "proj": 3.3,
-   "actual": 4,
-   "err": -0.7
-  },
-  {
-   "week": 15,
-   "player": "Ashton Dulin",
-   "pos": "WR",
-   "proj": 2.1,
-   "actual": 1,
-   "err": 1.1
-  },
-  {
-   "week": 15,
-   "player": "Ashton Jeanty",
-   "pos": "RB",
-   "proj": 4.2,
-   "actual": 4,
-   "err": 0.2
-  },
-  {
-   "week": 15,
-   "player": "Austin Ekeler",
-   "pos": "RB",
-   "proj": 2.0,
-   "actual": 0,
-   "err": 2.0
-  },
-  {
-   "week": 15,
-   "player": "Austin Hooper",
-   "pos": "TE",
-   "proj": 1.0,
-   "actual": 1,
-   "err": 0.0
-  },
-  {
-   "week": 15,
-   "player": "Bhayshul Tuten",
-   "pos": "RB",
-   "proj": 1.9,
-   "actual": 1,
-   "err": 0.9
-  },
-  {
-   "week": 15,
-   "player": "Bijan Robinson",
-   "pos": "RB",
-   "proj": 3.2,
-   "actual": 3,
-   "err": 0.2
-  },
-  {
-   "week": 15,
-   "player": "Blake Corum",
-   "pos": "RB",
-   "proj": 1.8,
-   "actual": 2,
-   "err": -0.2
   }
  ],
- "generated_at": "2026-12-28T19:45:31+00:00"
+ "generated_at": "2026-12-29T18:24:54+00:00"
 }
