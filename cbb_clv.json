@@ -1,5 +1,5 @@
 {
- "graded": 209,
+ "graded": 251,
  "dates": [
   "2026-11-29",
   "2026-12-04",
@@ -7,41 +7,452 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-30"
  ],
- "moved": 197,
- "toward_model": 107,
- "clv_rate": 0.5431,
- "avg_move_toward": 0.082,
- "avg_edge": 4.14,
- "name_rate": 0.997,
+ "moved": 234,
+ "toward_model": 124,
+ "clv_rate": 0.5299,
+ "avg_move_toward": 0.063,
+ "avg_edge": 4.13,
+ "name_rate": 0.996,
  "by_edge": [
   {
    "band": "0-2 pts",
-   "n": 66,
-   "toward": 33,
-   "rate": 0.5
+   "n": 77,
+   "toward": 38,
+   "rate": 0.494
   },
   {
    "band": "2-4 pts",
-   "n": 42,
-   "toward": 27,
-   "rate": 0.643
+   "n": 52,
+   "toward": 33,
+   "rate": 0.635
   },
   {
    "band": "4-7 pts",
-   "n": 53,
-   "toward": 29,
-   "rate": 0.547
+   "n": 63,
+   "toward": 32,
+   "rate": 0.508
   },
   {
    "band": "over 7 pts",
-   "n": 36,
-   "toward": 18,
+   "n": 42,
+   "toward": 21,
    "rate": 0.5
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-30",
+   "away": "Toledo",
+   "home": "Michigan",
+   "model": 16.1,
+   "open": 24.1,
+   "close": 23.5,
+   "side": "away",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Chattanooga",
+   "home": "W Carolina",
+   "model": 8.8,
+   "open": 2.5,
+   "close": 2.9,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Stanford",
+   "home": "Notre Dame",
+   "model": 2.6,
+   "open": 5.5,
+   "close": 5.5,
+   "side": "away",
+   "toward": null
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Army",
+   "home": "Holy Cross",
+   "model": 0.6,
+   "open": -2.4,
+   "close": -3.7,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Temple",
+   "home": "Rice",
+   "model": 1.2,
+   "open": -1.6,
+   "close": -1.5,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "New Haven",
+   "home": "Nebraska",
+   "model": 27.4,
+   "open": 37.4,
+   "close": 38.1,
+   "side": "away",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "California",
+   "home": "North Carolina",
+   "model": 6.3,
+   "open": 5.6,
+   "close": 5.7,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Seton Hall",
+   "home": "DePaul",
+   "model": -1.7,
+   "open": 4.9,
+   "close": 5.0,
+   "side": "away",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Lafayette",
+   "home": "Navy",
+   "model": 9.7,
+   "open": -1.1,
+   "close": -0.7,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Oregon",
+   "home": "Ohio State",
+   "model": 9.5,
+   "open": 9.5,
+   "close": 9.5,
+   "side": "away",
+   "toward": null
+  },
+  {
+   "date": "2026-12-30",
+   "away": "American",
+   "home": "Lehigh",
+   "model": 2.6,
+   "open": -2.5,
+   "close": -3.1,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "USC",
+   "home": "Purdue",
+   "model": 5.9,
+   "open": 2.5,
+   "close": 2.5,
+   "side": "home",
+   "toward": null
+  },
+  {
+   "date": "2026-12-30",
+   "away": "St John's",
+   "home": "Providence",
+   "model": -10.7,
+   "open": -3.6,
+   "close": -3.7,
+   "side": "away",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "N Illinois",
+   "home": "Youngstown St",
+   "model": 5.1,
+   "open": -1.4,
+   "close": -1.5,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Tennessee Tech",
+   "home": "Wofford",
+   "model": -6.8,
+   "open": -10.3,
+   "close": -9.5,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Furman",
+   "home": "VMI",
+   "model": -9.8,
+   "open": -6.9,
+   "close": -6.7,
+   "side": "away",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "ETSU",
+   "home": "Mercer",
+   "model": 2.1,
+   "open": 0.2,
+   "close": -0.0,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Akron",
+   "home": "UMass",
+   "model": -7.0,
+   "open": -3.7,
+   "close": -4.3,
+   "side": "away",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Saint Louis",
+   "home": "Fordham",
+   "model": -0.2,
+   "open": -5.5,
+   "close": -5.5,
+   "side": "home",
+   "toward": null
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Rhode Island",
+   "home": "Saint Joseph's",
+   "model": 8.2,
+   "open": 6.7,
+   "close": 6.5,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "La Salle",
+   "home": "Dayton",
+   "model": 9.1,
+   "open": 10.8,
+   "close": 10.7,
+   "side": "away",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Davidson",
+   "home": "Duquesne",
+   "model": -7.2,
+   "open": -3.2,
+   "close": -3.1,
+   "side": "away",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Richmond",
+   "home": "George Mason",
+   "model": 12.6,
+   "open": 8.4,
+   "close": 8.5,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Robert Morris",
+   "home": "Purdue FW",
+   "model": 7.3,
+   "open": 1.5,
+   "close": 1.9,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Wright St",
+   "home": "Cleveland St",
+   "model": -7.8,
+   "open": -11.4,
+   "close": -10.7,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "IU Indy",
+   "home": "N Kentucky",
+   "model": 7.8,
+   "open": 2.4,
+   "close": 2.3,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Milwaukee",
+   "home": "Detroit Mercy",
+   "model": 7.8,
+   "open": -3.7,
+   "close": -4.3,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Colgate",
+   "home": "Bucknell",
+   "model": -3.1,
+   "open": -3.4,
+   "close": -3.5,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Green Bay",
+   "home": "Oakland",
+   "model": -0.9,
+   "open": 2.8,
+   "close": 2.5,
+   "side": "away",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "The Citadel",
+   "home": "UNC Greensboro",
+   "model": 6.0,
+   "open": 6.6,
+   "close": 6.7,
+   "side": "away",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Tulane",
+   "home": "UAB",
+   "model": 5.6,
+   "open": 4.7,
+   "close": 4.7,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Duke",
+   "home": "Georgia Tech",
+   "model": -23.1,
+   "open": -19.9,
+   "close": -19.5,
+   "side": "away",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Louisville",
+   "home": "Virginia Tech",
+   "model": -1.7,
+   "open": -1.5,
+   "close": -1.5,
+   "side": "away",
+   "toward": null
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Xavier",
+   "home": "Georgetown",
+   "model": 1.7,
+   "open": -1.6,
+   "close": -2.7,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Colorado St",
+   "home": "Wisconsin",
+   "model": 7.3,
+   "open": 10.4,
+   "close": 9.5,
+   "side": "away",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "G Washington",
+   "home": "Loyola Chicago",
+   "model": -3.7,
+   "open": -4.1,
+   "close": -3.5,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "VCU",
+   "home": "St Bonaventure",
+   "model": -5.3,
+   "open": -6.2,
+   "close": -6.3,
+   "side": "home",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "South Florida",
+   "home": "Tulsa",
+   "model": 4.0,
+   "open": 3.6,
+   "close": 3.9,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Lindenwood",
+   "home": "SIUE",
+   "model": 6.3,
+   "open": 6.0,
+   "close": 6.1,
+   "side": "home",
+   "toward": true
+  },
+  {
+   "date": "2026-12-30",
+   "away": "Morehead St",
+   "home": "UT Martin",
+   "model": 4.2,
+   "open": 10.2,
+   "close": 10.7,
+   "side": "away",
+   "toward": false
+  },
+  {
+   "date": "2026-12-30",
+   "away": "East Carolina",
+   "home": "Memphis",
+   "model": 13.7,
+   "open": 18.2,
+   "close": 19.1,
+   "side": "away",
+   "toward": false
+  },
   {
    "date": "2026-12-23",
    "away": "NJIT",
@@ -454,6 +865,16 @@
   },
   {
    "date": "2026-12-21",
+   "away": "Prairie View",
+   "home": "Texas",
+   "model": 23.8,
+   "open": 38.8,
+   "close": 39.2,
+   "side": "away",
+   "toward": false
+  },
+  {
+   "date": "2026-12-21",
    "away": "SF Austin",
    "home": "Texas A&M-CC",
    "model": -0.7,
@@ -821,427 +1242,7 @@
    "close": 2.5,
    "side": "away",
    "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Mercyhurst",
-   "home": "St Bonaventure",
-   "model": 13.0,
-   "open": 15.1,
-   "close": 15.8,
-   "side": "away",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Chicago St",
-   "home": "South Dakota",
-   "model": 6.0,
-   "open": 8.5,
-   "close": 8.5,
-   "side": "away",
-   "toward": null
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Seton Hall",
-   "home": "Georgetown",
-   "model": -2.0,
-   "open": 2.5,
-   "close": 2.5,
-   "side": "away",
-   "toward": null
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Murray St",
-   "home": "Indiana St",
-   "model": -12.1,
-   "open": -16.6,
-   "close": -16.1,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Monmouth",
-   "home": "Penn",
-   "model": 15.7,
-   "open": 8.3,
-   "close": 9.1,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Rhode Island",
-   "home": "Northeastern",
-   "model": -2.5,
-   "open": -3.2,
-   "close": -4.1,
-   "side": "home",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Stonehill",
-   "home": "UMass",
-   "model": 6.9,
-   "open": 13.4,
-   "close": 12.8,
-   "side": "away",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Tennessee Tech",
-   "home": "The Citadel",
-   "model": -7.2,
-   "open": -14.7,
-   "close": -11.6,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Ball State",
-   "home": "Miami OH",
-   "model": 22.0,
-   "open": 12.5,
-   "close": 12.2,
-   "side": "home",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "South Carolina",
-   "home": "Maryland",
-   "model": -4.3,
-   "open": 4.8,
-   "close": 5.6,
-   "side": "away",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "E Michigan",
-   "home": "Louisville",
-   "model": 20.4,
-   "open": 23.6,
-   "close": 23.7,
-   "side": "away",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Radford",
-   "home": "UNC Wilmington",
-   "model": 16.6,
-   "open": 10.2,
-   "close": 9.5,
-   "side": "home",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Wright St",
-   "home": "Temple",
-   "model": -3.5,
-   "open": 0.2,
-   "close": -1.0,
-   "side": "away",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Presbyterian",
-   "home": "Navy",
-   "model": 3.9,
-   "open": -4.3,
-   "close": -5.8,
-   "side": "home",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Buffalo",
-   "home": "Ohio",
-   "model": 9.3,
-   "open": 5.4,
-   "close": 5.5,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Kennesaw St",
-   "home": "South Florida",
-   "model": 9.6,
-   "open": 9.4,
-   "close": 9.5,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Bowling Green",
-   "home": "Akron",
-   "model": 17.4,
-   "open": 8.6,
-   "close": 8.7,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Mercer",
-   "home": "Chattanooga",
-   "model": 4.8,
-   "open": 3.9,
-   "close": 3.7,
-   "side": "home",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Coppin St",
-   "home": "Saint Joseph's",
-   "model": 24.2,
-   "open": 23.3,
-   "close": 24.0,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Abilene Chrstn",
-   "home": "Stetson",
-   "model": 2.1,
-   "open": -1.7,
-   "close": -2.0,
-   "side": "home",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "West Florida",
-   "home": "West Georgia",
-   "model": 5.5,
-   "open": 4.5,
-   "close": 3.0,
-   "side": "home",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "North Carolina",
-   "home": "Kentucky",
-   "model": -0.5,
-   "open": 1.3,
-   "close": 0.0,
-   "side": "away",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Lafayette",
-   "home": "Penn State",
-   "model": 14.8,
-   "open": 14.0,
-   "close": 17.0,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Texas Southern",
-   "home": "Texas St",
-   "model": 25.4,
-   "open": 19.7,
-   "close": 22.5,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "E Illinois",
-   "home": "N Illinois",
-   "model": 12.6,
-   "open": 13.8,
-   "close": 14.3,
-   "side": "away",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "VCU",
-   "home": "Mississippi St",
-   "model": -11.3,
-   "open": -0.9,
-   "close": -1.3,
-   "side": "away",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Rice",
-   "home": "Denver",
-   "model": -1.6,
-   "open": -1.2,
-   "close": -1.3,
-   "side": "away",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "James Madison",
-   "home": "Southern Miss",
-   "model": -2.2,
-   "open": -3.4,
-   "close": -4.5,
-   "side": "home",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Butler",
-   "home": "Georgia Tech",
-   "model": -5.3,
-   "open": -7.9,
-   "close": -9.7,
-   "side": "home",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Lindenwood",
-   "home": "Kansas City",
-   "model": 0.8,
-   "open": 5.7,
-   "close": 5.5,
-   "side": "away",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "SMU",
-   "home": "UNLV",
-   "model": -4.8,
-   "open": -6.8,
-   "close": -7.0,
-   "side": "home",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Towson",
-   "home": "George Mason",
-   "model": 0.9,
-   "open": 5.7,
-   "close": 5.5,
-   "side": "away",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "West Virginia",
-   "home": "Wake Forest",
-   "model": -6.8,
-   "open": -6.7,
-   "close": -6.7,
-   "side": "away",
-   "toward": false
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Wisconsin",
-   "home": "Auburn",
-   "model": 6.1,
-   "open": 6.8,
-   "close": 6.7,
-   "side": "away",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Marshall",
-   "home": "Louisiana",
-   "model": -3.8,
-   "open": -2.9,
-   "close": -3.5,
-   "side": "away",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "W Carolina",
-   "home": "Furman",
-   "model": 12.5,
-   "open": 5.1,
-   "close": 6.7,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "UNC Greensboro",
-   "home": "ETSU",
-   "model": 12.1,
-   "open": 9.0,
-   "close": 9.3,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "App State",
-   "home": "Louisiana Tech",
-   "model": 4.5,
-   "open": 3.5,
-   "close": 3.5,
-   "side": "home",
-   "toward": null
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Quinnipiac",
-   "home": "UCLA",
-   "model": 25.0,
-   "open": 33.5,
-   "close": 33.5,
-   "side": "away",
-   "toward": null
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Virginia Tech",
-   "home": "UCF",
-   "model": -0.7,
-   "open": -2.0,
-   "close": -1.9,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Sacramento St",
-   "home": "Fresno St",
-   "model": 15.1,
-   "open": 6.0,
-   "close": 7.5,
-   "side": "home",
-   "toward": true
-  },
-  {
-   "date": "2026-12-19",
-   "away": "Old Dominion",
-   "home": "South Alabama",
-   "model": 3.0,
-   "open": -1.5,
-   "close": -1.3,
-   "side": "home",
-   "toward": true
   }
  ],
- "generated_at": "2026-12-29T18:25:37+00:00"
+ "generated_at": "2026-12-30T13:21:18+00:00"
 }
