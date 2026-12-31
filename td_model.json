@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:18:58+00:00",
+ "generated_at": "2026-12-31T16:53:33+00:00",
  "season": 2026,
  "week": 17,
  "trained_on": [
@@ -23,24 +23,10 @@
    "pos": "RB",
    "p_any": 0.6184,
    "p_two": 0.1022,
-   "p_first": 0.1409,
+   "p_first": 0.1426,
    "i5pg": 1.93,
    "rzpg": 5.79,
    "td_rate": 1.643
-  },
-  {
-   "player": "D'Andre Swift",
-   "player_id": "00-0036275",
-   "team": "CHI",
-   "opponent": "DET",
-   "game": "DET@CHI",
-   "pos": "RB",
-   "p_any": 0.6132,
-   "p_two": 0.1685,
-   "p_first": 0.1389,
-   "i5pg": 1.57,
-   "rzpg": 3.57,
-   "td_rate": 1.071
   },
   {
    "player": "James Cook",
@@ -51,10 +37,24 @@
    "pos": "RB",
    "p_any": 0.6035,
    "p_two": 0.1685,
-   "p_first": 0.162,
+   "p_first": 0.1606,
    "i5pg": 1.2,
    "rzpg": 4.53,
    "td_rate": 0.933
+  },
+  {
+   "player": "D'Andre Swift",
+   "player_id": "00-0036275",
+   "team": "CHI",
+   "opponent": "DET",
+   "game": "DET@CHI",
+   "pos": "RB",
+   "p_any": 0.5783,
+   "p_two": 0.1685,
+   "p_first": 0.1278,
+   "i5pg": 1.64,
+   "rzpg": 3.64,
+   "td_rate": 1.071
   },
   {
    "player": "Chuba Hubbard",
@@ -79,7 +79,7 @@
    "pos": "RB",
    "p_any": 0.5387,
    "p_two": 0.1685,
-   "p_first": 0.1438,
+   "p_first": 0.1435,
    "i5pg": 1.47,
    "rzpg": 3.93,
    "td_rate": 1.133
@@ -93,7 +93,7 @@
    "pos": "RB",
    "p_any": 0.5373,
    "p_two": 0.0993,
-   "p_first": 0.1127,
+   "p_first": 0.1141,
    "i5pg": 1.3,
    "rzpg": 2.8,
    "td_rate": 0.7
@@ -204,10 +204,10 @@
    "game": "LV@ARI",
    "pos": "TE",
    "p_any": 0.481,
-   "p_two": 0.1062,
+   "p_two": 0.1059,
    "p_first": 0.0847,
    "i5pg": 0.36,
-   "rzpg": 1.27,
+   "rzpg": 1.36,
    "td_rate": 0.545
   },
   {
@@ -247,7 +247,7 @@
    "pos": "RB",
    "p_any": 0.4643,
    "p_two": 0.1685,
-   "p_first": 0.0933,
+   "p_first": 0.0932,
    "i5pg": 2.07,
    "rzpg": 4.53,
    "td_rate": 1.0
@@ -331,7 +331,7 @@
    "pos": "WR",
    "p_any": 0.437,
    "p_two": 0.061,
-   "p_first": 0.1006,
+   "p_first": 0.0997,
    "i5pg": 0.23,
    "rzpg": 1.15,
    "td_rate": 0.615
@@ -513,7 +513,7 @@
    "pos": "TE",
    "p_any": 0.3933,
    "p_two": 0.0307,
-   "p_first": 0.0875,
+   "p_first": 0.0867,
    "i5pg": 0.21,
    "rzpg": 1.07,
    "td_rate": 0.286
@@ -541,7 +541,7 @@
    "pos": "TE",
    "p_any": 0.3902,
    "p_two": 0.0456,
-   "p_first": 0.0983,
+   "p_first": 0.098,
    "i5pg": 0.36,
    "rzpg": 0.86,
    "td_rate": 0.5
@@ -555,7 +555,7 @@
    "pos": "RB",
    "p_any": 0.3885,
    "p_two": 0.0356,
-   "p_first": 0.0978,
+   "p_first": 0.0974,
    "i5pg": 1.13,
    "rzpg": 3.27,
    "td_rate": 0.667
@@ -569,7 +569,7 @@
    "pos": "WR",
    "p_any": 0.3881,
    "p_two": 0.0351,
-   "p_first": 0.0718,
+   "p_first": 0.0727,
    "i5pg": 0.2,
    "rzpg": 1.13,
    "td_rate": 0.4
@@ -611,7 +611,7 @@
    "pos": "WR",
    "p_any": 0.3794,
    "p_two": 0.0589,
-   "p_first": 0.0835,
+   "p_first": 0.0828,
    "i5pg": 0.13,
    "rzpg": 0.93,
    "td_rate": 0.333
@@ -639,7 +639,7 @@
    "pos": "WR",
    "p_any": 0.3755,
    "p_two": 0.0286,
-   "p_first": 0.0688,
+   "p_first": 0.0697,
    "i5pg": 0.2,
    "rzpg": 0.8,
    "td_rate": 0.4
@@ -695,7 +695,7 @@
    "pos": "WR",
    "p_any": 0.3682,
    "p_two": 0.0628,
-   "p_first": 0.0671,
+   "p_first": 0.068,
    "i5pg": 0.47,
    "rzpg": 1.67,
    "td_rate": 0.6
@@ -793,7 +793,7 @@
    "pos": "WR",
    "p_any": 0.3521,
    "p_two": 0.0627,
-   "p_first": 0.0806,
+   "p_first": 0.0805,
    "i5pg": 0.2,
    "rzpg": 1.1,
    "td_rate": 0.5
@@ -821,7 +821,7 @@
    "pos": "RB",
    "p_any": 0.3495,
    "p_two": 0.103,
-   "p_first": 0.0753,
+   "p_first": 0.0746,
    "i5pg": 0.83,
    "rzpg": 2.67,
    "td_rate": 0.417
@@ -849,7 +849,7 @@
    "pos": "TE",
    "p_any": 0.3447,
    "p_two": 0.0201,
-   "p_first": 0.0618,
+   "p_first": 0.0626,
    "i5pg": 0.17,
    "rzpg": 1.0,
    "td_rate": 0.25
@@ -919,7 +919,7 @@
    "pos": "WR",
    "p_any": 0.3369,
    "p_two": 0.0307,
-   "p_first": 0.0719,
+   "p_first": 0.0713,
    "i5pg": 0.14,
    "rzpg": 0.5,
    "td_rate": 0.286
@@ -1003,7 +1003,7 @@
    "pos": "WR",
    "p_any": 0.3266,
    "p_two": 0.0559,
-   "p_first": 0.0578,
+   "p_first": 0.0585,
    "i5pg": 0.13,
    "rzpg": 1.07,
    "td_rate": 0.533
@@ -1031,7 +1031,7 @@
    "pos": "RB",
    "p_any": 0.3263,
    "p_two": 0.1036,
-   "p_first": 0.0785,
+   "p_first": 0.0782,
    "i5pg": 0.27,
    "rzpg": 1.53,
    "td_rate": 0.2
@@ -1101,7 +1101,7 @@
    "pos": "WR",
    "p_any": 0.3154,
    "p_two": 0.0668,
-   "p_first": 0.0753,
+   "p_first": 0.0751,
    "i5pg": 0.2,
    "rzpg": 0.6,
    "td_rate": 0.2
@@ -1129,7 +1129,7 @@
    "pos": "TE",
    "p_any": 0.3094,
    "p_two": 0.0576,
-   "p_first": 0.0688,
+   "p_first": 0.0686,
    "i5pg": 0.33,
    "rzpg": 1.4,
    "td_rate": 0.733
@@ -1143,7 +1143,7 @@
    "pos": "WR",
    "p_any": 0.3085,
    "p_two": 0.0351,
-   "p_first": 0.0685,
+   "p_first": 0.0684,
    "i5pg": 0.45,
    "rzpg": 1.09,
    "td_rate": 0.364
@@ -1213,7 +1213,7 @@
    "pos": "RB",
    "p_any": 0.3032,
    "p_two": 0.0588,
-   "p_first": 0.0671,
+   "p_first": 0.067,
    "i5pg": 0.58,
    "rzpg": 1.42,
    "td_rate": 0.5
@@ -1297,7 +1297,7 @@
    "pos": "WR",
    "p_any": 0.2977,
    "p_two": 0.0333,
-   "p_first": 0.0657,
+   "p_first": 0.0655,
    "i5pg": 0.0,
    "rzpg": 0.7,
    "td_rate": 0.6
@@ -1535,7 +1535,7 @@
    "pos": "RB",
    "p_any": 0.2657,
    "p_two": 0.0668,
-   "p_first": 0.0614,
+   "p_first": 0.0612,
    "i5pg": 0.17,
    "rzpg": 1.5,
    "td_rate": 0.083
@@ -1591,7 +1591,7 @@
    "pos": "WR",
    "p_any": 0.2522,
    "p_two": 0.0329,
-   "p_first": 0.0578,
+   "p_first": 0.0576,
    "i5pg": 0.08,
    "rzpg": 0.5,
    "td_rate": 0.333
@@ -1647,7 +1647,7 @@
    "pos": "TE",
    "p_any": 0.2479,
    "p_two": 0.0283,
-   "p_first": 0.0417,
+   "p_first": 0.0422,
    "i5pg": 0.2,
    "rzpg": 1.0,
    "td_rate": 0.267
@@ -1675,7 +1675,7 @@
    "pos": "RB",
    "p_any": 0.2445,
    "p_two": 0.0444,
-   "p_first": 0.0521,
+   "p_first": 0.052,
    "i5pg": 0.4,
    "rzpg": 1.27,
    "td_rate": 0.267
@@ -1689,7 +1689,7 @@
    "pos": "WR",
    "p_any": 0.2439,
    "p_two": 0.0197,
-   "p_first": 0.0556,
+   "p_first": 0.0554,
    "i5pg": 0.0,
    "rzpg": 0.79,
    "td_rate": 0.071
@@ -1759,7 +1759,7 @@
    "pos": "WR",
    "p_any": 0.2377,
    "p_two": 0.0149,
-   "p_first": 0.054,
+   "p_first": 0.0538,
    "i5pg": 0.12,
    "rzpg": 0.62,
    "td_rate": 0.0
@@ -1899,7 +1899,7 @@
    "pos": "WR",
    "p_any": 0.224,
    "p_two": 0.0242,
-   "p_first": 0.0504,
+   "p_first": 0.0502,
    "i5pg": 0.22,
    "rzpg": 1.11,
    "td_rate": 0.333
@@ -1969,7 +1969,7 @@
    "pos": "TE",
    "p_any": 0.2194,
    "p_two": 0.0241,
-   "p_first": 0.0492,
+   "p_first": 0.0491,
    "i5pg": 0.29,
    "rzpg": 0.71,
    "td_rate": 0.214
@@ -1983,7 +1983,7 @@
    "pos": "WR",
    "p_any": 0.2194,
    "p_two": 0.0366,
-   "p_first": 0.0434,
+   "p_first": 0.043,
    "i5pg": 0.0,
    "rzpg": 0.67,
    "td_rate": 0.25
@@ -2221,7 +2221,7 @@
    "pos": "TE",
    "p_any": 0.2033,
    "p_two": 0.0184,
-   "p_first": 0.0398,
+   "p_first": 0.0394,
    "i5pg": 0.21,
    "rzpg": 0.79,
    "td_rate": 0.071
@@ -2235,7 +2235,7 @@
    "pos": "TE",
    "p_any": 0.199,
    "p_two": 0.0272,
-   "p_first": 0.0441,
+   "p_first": 0.044,
    "i5pg": 0.21,
    "rzpg": 0.71,
    "td_rate": 0.071
@@ -2347,7 +2347,7 @@
    "pos": "WR",
    "p_any": 0.1917,
    "p_two": 0.0242,
-   "p_first": 0.0423,
+   "p_first": 0.0422,
    "i5pg": 0.13,
    "rzpg": 0.87,
    "td_rate": 0.267
@@ -2501,7 +2501,7 @@
    "pos": "WR",
    "p_any": 0.1831,
    "p_two": 0.0175,
-   "p_first": 0.0296,
+   "p_first": 0.03,
    "i5pg": 0.0,
    "rzpg": 0.53,
    "td_rate": 0.133
@@ -2529,7 +2529,7 @@
    "pos": "RB",
    "p_any": 0.1798,
    "p_two": 0.0259,
-   "p_first": 0.0347,
+   "p_first": 0.0344,
    "i5pg": 0.23,
    "rzpg": 0.85,
    "td_rate": 0.0
@@ -2557,7 +2557,7 @@
    "pos": "WR",
    "p_any": 0.1764,
    "p_two": 0.016,
-   "p_first": 0.0361,
+   "p_first": 0.036,
    "i5pg": 0.07,
    "rzpg": 0.27,
    "td_rate": 0.133
@@ -2613,7 +2613,7 @@
    "pos": "WR",
    "p_any": 0.1735,
    "p_two": 0.0249,
-   "p_first": 0.0354,
+   "p_first": 0.0353,
    "i5pg": 0.17,
    "rzpg": 0.67,
    "td_rate": 0.167
@@ -2641,7 +2641,7 @@
    "pos": "WR",
    "p_any": 0.1694,
    "p_two": 0.0257,
-   "p_first": 0.0325,
+   "p_first": 0.0322,
    "i5pg": 0.09,
    "rzpg": 0.64,
    "td_rate": 0.091
@@ -2669,7 +2669,7 @@
    "pos": "WR",
    "p_any": 0.1684,
    "p_two": 0.0192,
-   "p_first": 0.0343,
+   "p_first": 0.0342,
    "i5pg": 0.15,
    "rzpg": 0.31,
    "td_rate": 0.385
@@ -2725,7 +2725,7 @@
    "pos": "RB",
    "p_any": 0.1613,
    "p_two": 0.0182,
-   "p_first": 0.0257,
+   "p_first": 0.026,
    "i5pg": 0.07,
    "rzpg": 0.43,
    "td_rate": 0.0
@@ -2753,7 +2753,7 @@
    "pos": "TE",
    "p_any": 0.1573,
    "p_two": 0.0149,
-   "p_first": 0.03,
+   "p_first": 0.0297,
    "i5pg": 0.14,
    "rzpg": 0.5,
    "td_rate": 0.071
@@ -2781,7 +2781,7 @@
    "pos": "WR",
    "p_any": 0.1555,
    "p_two": 0.0195,
-   "p_first": 0.0296,
+   "p_first": 0.0293,
    "i5pg": 0.14,
    "rzpg": 0.36,
    "td_rate": 0.214
@@ -2809,7 +2809,7 @@
    "pos": "WR",
    "p_any": 0.1497,
    "p_two": 0.0198,
-   "p_first": 0.0237,
+   "p_first": 0.024,
    "i5pg": 0.08,
    "rzpg": 0.77,
    "td_rate": 0.154
@@ -2855,6 +2855,20 @@
    "i5pg": 0.0,
    "rzpg": 0.4,
    "td_rate": 0.3
+  },
+  {
+   "player": "Chris Bell",
+   "player_id": "00-0041525",
+   "team": "MIA",
+   "opponent": "BUF",
+   "game": "BUF@MIA",
+   "pos": "WR",
+   "p_any": 0.1474,
+   "p_two": 0.0157,
+   "p_first": 0.0277,
+   "i5pg": 0.07,
+   "rzpg": 0.14,
+   "td_rate": 0.071
   },
   {
    "player": "Elijah Higgins",
@@ -3005,7 +3019,7 @@
    "pos": "RB",
    "p_any": 0.1409,
    "p_two": 0.0236,
-   "p_first": 0.0222,
+   "p_first": 0.0225,
    "i5pg": 0.0,
    "rzpg": 0.5,
    "td_rate": 0.0
@@ -3109,6 +3123,20 @@
    "td_rate": 0.0
   },
   {
+   "player": "Dallas Goedert",
+   "player_id": "00-0034351",
+   "team": "PHI",
+   "opponent": "SF",
+   "game": "PHI@SF",
+   "pos": "TE",
+   "p_any": 0.1344,
+   "p_two": 0.0159,
+   "p_first": 0.0268,
+   "i5pg": 0.0,
+   "rzpg": 0.4,
+   "td_rate": 0.2
+  },
+  {
    "player": "Josh Palmer",
    "player_id": "00-0036988",
    "team": "BUF",
@@ -3117,7 +3145,7 @@
    "pos": "WR",
    "p_any": 0.1312,
    "p_two": 0.0201,
-   "p_first": 0.0246,
+   "p_first": 0.0244,
    "i5pg": 0.2,
    "rzpg": 0.2,
    "td_rate": 0.4
@@ -3131,7 +3159,7 @@
    "pos": "WR",
    "p_any": 0.131,
    "p_two": 0.0179,
-   "p_first": 0.0279,
+   "p_first": 0.0278,
    "i5pg": 0.0,
    "rzpg": 0.36,
    "td_rate": 0.182
@@ -3235,6 +3263,20 @@
    "td_rate": 0.25
   },
   {
+   "player": "Chimere Dike",
+   "player_id": "00-0040705",
+   "team": "TEN",
+   "opponent": "PIT",
+   "game": "PIT@TEN",
+   "pos": "WR",
+   "p_any": 0.1272,
+   "p_two": 0.0243,
+   "p_first": 0.027,
+   "i5pg": 0.18,
+   "rzpg": 0.27,
+   "td_rate": 0.091
+  },
+  {
    "player": "Kaytron Allen",
    "player_id": "00-0041096",
    "team": "MIA",
@@ -3243,24 +3285,10 @@
    "pos": "RB",
    "p_any": 0.1258,
    "p_two": 0.0379,
-   "p_first": 0.0235,
+   "p_first": 0.0233,
    "i5pg": 0.08,
    "rzpg": 0.58,
    "td_rate": 0.083
-  },
-  {
-   "player": "Dallas Goedert",
-   "player_id": "00-0034351",
-   "team": "PHI",
-   "opponent": "SF",
-   "game": "PHI@SF",
-   "pos": "TE",
-   "p_any": 0.1255,
-   "p_two": 0.0159,
-   "p_first": 0.0249,
-   "i5pg": 0.0,
-   "rzpg": 0.3,
-   "td_rate": 0.2
   },
   {
    "player": "Jaylen Wright",
@@ -3271,7 +3299,7 @@
    "pos": "RB",
    "p_any": 0.1249,
    "p_two": 0.0379,
-   "p_first": 0.0234,
+   "p_first": 0.0232,
    "i5pg": 0.0,
    "rzpg": 0.54,
    "td_rate": 0.077
@@ -3369,7 +3397,7 @@
    "pos": "TE",
    "p_any": 0.1227,
    "p_two": 0.0131,
-   "p_first": 0.0191,
+   "p_first": 0.0194,
    "i5pg": 0.0,
    "rzpg": 0.14,
    "td_rate": 0.143
@@ -3439,7 +3467,7 @@
    "pos": "WR",
    "p_any": 0.1182,
    "p_two": 0.0141,
-   "p_first": 0.0234,
+   "p_first": 0.0233,
    "i5pg": 0.0,
    "rzpg": 0.4,
    "td_rate": 0.2
@@ -3537,24 +3565,10 @@
    "pos": "TE",
    "p_any": 0.1148,
    "p_two": 0.0192,
-   "p_first": 0.0227,
+   "p_first": 0.0226,
    "i5pg": 0.33,
    "rzpg": 0.67,
    "td_rate": 0.0
-  },
-  {
-   "player": "Chimere Dike",
-   "player_id": "00-0040705",
-   "team": "TEN",
-   "opponent": "PIT",
-   "game": "PIT@TEN",
-   "pos": "WR",
-   "p_any": 0.1123,
-   "p_two": 0.0165,
-   "p_first": 0.0237,
-   "i5pg": 0.09,
-   "rzpg": 0.18,
-   "td_rate": 0.091
   },
   {
    "player": "Will Shipley",
@@ -3565,7 +3579,7 @@
    "pos": "RB",
    "p_any": 0.112,
    "p_two": 0.022,
-   "p_first": 0.0221,
+   "p_first": 0.022,
    "i5pg": 0.2,
    "rzpg": 1.3,
    "td_rate": 0.1
@@ -3635,10 +3649,24 @@
    "pos": "WR",
    "p_any": 0.1083,
    "p_two": 0.0148,
-   "p_first": 0.0201,
+   "p_first": 0.0199,
    "i5pg": 0.0,
    "rzpg": 0.17,
    "td_rate": 0.167
+  },
+  {
+   "player": "Darnell Mooney",
+   "player_id": "00-0036309",
+   "team": "NYG",
+   "opponent": "DAL",
+   "game": "NYG@DAL",
+   "pos": "WR",
+   "p_any": 0.1077,
+   "p_two": 0.0163,
+   "p_first": 0.017,
+   "i5pg": 0.0,
+   "rzpg": 0.08,
+   "td_rate": 0.0
   },
   {
    "player": "Efton Chism III",
@@ -3677,24 +3705,10 @@
    "pos": "WR",
    "p_any": 0.1052,
    "p_two": 0.0136,
-   "p_first": 0.0195,
+   "p_first": 0.0193,
    "i5pg": 0.11,
    "rzpg": 0.33,
    "td_rate": 0.111
-  },
-  {
-   "player": "Darnell Mooney",
-   "player_id": "00-0036309",
-   "team": "NYG",
-   "opponent": "DAL",
-   "game": "NYG@DAL",
-   "pos": "WR",
-   "p_any": 0.1037,
-   "p_two": 0.0163,
-   "p_first": 0.0164,
-   "i5pg": 0.0,
-   "rzpg": 0.08,
-   "td_rate": 0.0
   },
   {
    "player": "Jack Endries",
@@ -3725,20 +3739,6 @@
    "td_rate": 0.083
   },
   {
-   "player": "Chris Bell",
-   "player_id": "00-0041525",
-   "team": "MIA",
-   "opponent": "BUF",
-   "game": "BUF@MIA",
-   "pos": "WR",
-   "p_any": 0.1028,
-   "p_two": 0.0157,
-   "p_first": 0.019,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.071
-  },
-  {
    "player": "Josh Cuevas",
    "player_id": "00-0040887",
    "team": "BAL",
@@ -3761,7 +3761,7 @@
    "pos": "TE",
    "p_any": 0.1011,
    "p_two": 0.0101,
-   "p_first": 0.0156,
+   "p_first": 0.0158,
    "i5pg": 0.0,
    "rzpg": 0.2,
    "td_rate": 0.0
@@ -3901,7 +3901,7 @@
    "pos": "TE",
    "p_any": 0.0953,
    "p_two": 0.0103,
-   "p_first": 0.0146,
+   "p_first": 0.0148,
    "i5pg": 0.0,
    "rzpg": 0.25,
    "td_rate": 0.0
@@ -3985,7 +3985,7 @@
    "pos": "TE",
    "p_any": 0.0939,
    "p_two": 0.0127,
-   "p_first": 0.0173,
+   "p_first": 0.0171,
    "i5pg": 0.12,
    "rzpg": 0.12,
    "td_rate": 0.0
@@ -3999,7 +3999,7 @@
    "pos": "WR",
    "p_any": 0.0938,
    "p_two": 0.0127,
-   "p_first": 0.0144,
+   "p_first": 0.0146,
    "i5pg": 0.0,
    "rzpg": 0.08,
    "td_rate": 0.077
@@ -4195,7 +4195,7 @@
    "pos": "RB",
    "p_any": 0.0869,
    "p_two": 0.0129,
-   "p_first": 0.0181,
+   "p_first": 0.018,
    "i5pg": 0.0,
    "rzpg": 0.6,
    "td_rate": 0.0
@@ -4265,7 +4265,7 @@
    "pos": "RB",
    "p_any": 0.085,
    "p_two": 0.0151,
-   "p_first": 0.0177,
+   "p_first": 0.0176,
    "i5pg": 0.0,
    "rzpg": 0.29,
    "td_rate": 0.0
@@ -4335,7 +4335,7 @@
    "pos": "TE",
    "p_any": 0.0829,
    "p_two": 0.0129,
-   "p_first": 0.0172,
+   "p_first": 0.0171,
    "i5pg": 0.07,
    "rzpg": 0.33,
    "td_rate": 0.067
@@ -4363,7 +4363,7 @@
    "pos": "TE",
    "p_any": 0.0813,
    "p_two": 0.0101,
-   "p_first": 0.0124,
+   "p_first": 0.0126,
    "i5pg": 0.0,
    "rzpg": 0.14,
    "td_rate": 0.0
@@ -4419,7 +4419,7 @@
    "pos": "TE",
    "p_any": 0.0799,
    "p_two": 0.0101,
-   "p_first": 0.0155,
+   "p_first": 0.0154,
    "i5pg": 0.08,
    "rzpg": 0.25,
    "td_rate": 0.083
@@ -4517,7 +4517,7 @@
    "pos": "TE",
    "p_any": 0.0759,
    "p_two": 0.0101,
-   "p_first": 0.0138,
+   "p_first": 0.0137,
    "i5pg": 0.09,
    "rzpg": 0.18,
    "td_rate": 0.0
@@ -4559,7 +4559,7 @@
    "pos": "WR",
    "p_any": 0.0703,
    "p_two": 0.0103,
-   "p_first": 0.0136,
+   "p_first": 0.0135,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
@@ -4601,7 +4601,7 @@
    "pos": "TE",
    "p_any": 0.069,
    "p_two": 0.0101,
-   "p_first": 0.0105,
+   "p_first": 0.0106,
    "i5pg": 0.0,
    "rzpg": 0.08,
    "td_rate": 0.0
@@ -4685,7 +4685,7 @@
    "pos": "RB",
    "p_any": 0.0655,
    "p_two": 0.0149,
-   "p_first": 0.0135,
+   "p_first": 0.0134,
    "i5pg": 0.0,
    "rzpg": 0.5,
    "td_rate": 0.0
@@ -4713,7 +4713,7 @@
    "pos": "WR",
    "p_any": 0.0636,
    "p_two": 0.0101,
-   "p_first": 0.0115,
+   "p_first": 0.0114,
    "i5pg": 0.0,
    "rzpg": 0.2,
    "td_rate": 0.0
@@ -4783,7 +4783,7 @@
    "pos": "WR",
    "p_any": 0.0626,
    "p_two": 0.0101,
-   "p_first": 0.0094,
+   "p_first": 0.0096,
    "i5pg": 0.1,
    "rzpg": 0.1,
    "td_rate": 0.1
@@ -4797,7 +4797,7 @@
    "pos": "RB",
    "p_any": 0.0612,
    "p_two": 0.0249,
-   "p_first": 0.0092,
+   "p_first": 0.0094,
    "i5pg": 0.5,
    "rzpg": 1.3,
    "td_rate": 0.1
@@ -4853,7 +4853,7 @@
    "pos": "TE",
    "p_any": 0.0604,
    "p_two": 0.0127,
-   "p_first": 0.0109,
+   "p_first": 0.0108,
    "i5pg": 0.0,
    "rzpg": 0.09,
    "td_rate": 0.091
@@ -4979,7 +4979,7 @@
    "pos": "RB",
    "p_any": 0.0571,
    "p_two": 0.0149,
-   "p_first": 0.0117,
+   "p_first": 0.0116,
    "i5pg": 0.0,
    "rzpg": 0.33,
    "td_rate": 0.0
@@ -5035,7 +5035,7 @@
    "pos": "RB",
    "p_any": 0.0557,
    "p_two": 0.0101,
-   "p_first": 0.0084,
+   "p_first": 0.0085,
    "i5pg": 0.0,
    "rzpg": 0.07,
    "td_rate": 0.0
@@ -5049,7 +5049,7 @@
    "pos": "RB",
    "p_any": 0.0553,
    "p_two": 0.0127,
-   "p_first": 0.01,
+   "p_first": 0.0099,
    "i5pg": 0.07,
    "rzpg": 0.14,
    "td_rate": 0.0
@@ -5091,7 +5091,7 @@
    "pos": "WR",
    "p_any": 0.054,
    "p_two": 0.0127,
-   "p_first": 0.0081,
+   "p_first": 0.0082,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
@@ -5119,7 +5119,7 @@
    "pos": "WR",
    "p_any": 0.0527,
    "p_two": 0.0107,
-   "p_first": 0.0101,
+   "p_first": 0.01,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
@@ -5343,21 +5343,21 @@
    "pos": "WR",
    "p_any": 0.0446,
    "p_two": 0.0101,
-   "p_first": 0.0067,
+   "p_first": 0.0068,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
   },
   {
-   "player": "Camden Brown",
-   "player_id": "00-0040930",
-   "team": "DAL",
-   "opponent": "NYG",
-   "game": "NYG@DAL",
+   "player": "KhaDarel Hodge",
+   "player_id": "00-0034854",
+   "team": "SF",
+   "opponent": "PHI",
+   "game": "PHI@SF",
    "pos": "WR",
    "p_any": 0.0442,
    "p_two": 0.0101,
-   "p_first": 0.0068,
+   "p_first": 0.0084,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
@@ -5377,15 +5377,15 @@
    "td_rate": 0.0
   },
   {
-   "player": "KhaDarel Hodge",
-   "player_id": "00-0034854",
-   "team": "SF",
-   "opponent": "PHI",
-   "game": "PHI@SF",
+   "player": "Camden Brown",
+   "player_id": "00-0040930",
+   "team": "DAL",
+   "opponent": "NYG",
+   "game": "NYG@DAL",
    "pos": "WR",
    "p_any": 0.0442,
    "p_two": 0.0101,
-   "p_first": 0.0084,
+   "p_first": 0.0068,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
@@ -5441,7 +5441,7 @@
    "pos": "RB",
    "p_any": 0.0412,
    "p_two": 0.0101,
-   "p_first": 0.0074,
+   "p_first": 0.0073,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
@@ -5517,20 +5517,6 @@
    "td_rate": 0.0
   },
   {
-   "player": "Chris Manhertz",
-   "player_id": "00-0031484",
-   "team": "NYG",
-   "opponent": "DAL",
-   "game": "NYG@DAL",
-   "pos": "TE",
-   "p_any": 0.0369,
-   "p_two": 0.0141,
-   "p_first": 0.0056,
-   "i5pg": 0.2,
-   "rzpg": 0.2,
-   "td_rate": 0.0
-  },
-  {
    "player": "Max Bredeson",
    "player_id": "00-0041081",
    "team": "MIN",
@@ -5587,6 +5573,20 @@
    "td_rate": 0.0
   },
   {
+   "player": "Chris Manhertz",
+   "player_id": "00-0031484",
+   "team": "NYG",
+   "opponent": "DAL",
+   "game": "NYG@DAL",
+   "pos": "TE",
+   "p_any": 0.0337,
+   "p_two": 0.0141,
+   "p_first": 0.0051,
+   "i5pg": 0.17,
+   "rzpg": 0.17,
+   "td_rate": 0.0
+  },
+  {
    "player": "Scott Matlock",
    "player_id": "00-0038614",
    "team": "LAC",
@@ -5609,7 +5609,7 @@
    "pos": "WR",
    "p_any": 0.0318,
    "p_two": 0.0101,
-   "p_first": 0.0047,
+   "p_first": 0.0048,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
@@ -5833,7 +5833,7 @@
    "pos": "RB",
    "p_any": 0.0206,
    "p_two": 0.0101,
-   "p_first": 0.003,
+   "p_first": 0.0031,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0
@@ -5923,20 +5923,6 @@
    "td_rate": 0.091
   },
   {
-   "player": "Cameron Latu",
-   "player_id": "00-0038564",
-   "team": "NE",
-   "opponent": "DEN",
-   "game": "DEN@NE",
-   "pos": "TE",
-   "p_any": 0.0163,
-   "p_two": 0.0101,
-   "p_first": 0.0033,
-   "i5pg": 0.0,
-   "rzpg": 0.0,
-   "td_rate": 0.0
-  },
-  {
    "player": "Ko Kieft",
    "player_id": "00-0037311",
    "team": "TB",
@@ -5946,6 +5932,20 @@
    "p_any": 0.0163,
    "p_two": 0.0101,
    "p_first": 0.0025,
+   "i5pg": 0.0,
+   "rzpg": 0.0,
+   "td_rate": 0.0
+  },
+  {
+   "player": "Cameron Latu",
+   "player_id": "00-0038564",
+   "team": "NE",
+   "opponent": "DEN",
+   "game": "DEN@NE",
+   "pos": "TE",
+   "p_any": 0.0163,
+   "p_two": 0.0101,
+   "p_first": 0.0033,
    "i5pg": 0.0,
    "rzpg": 0.0,
    "td_rate": 0.0

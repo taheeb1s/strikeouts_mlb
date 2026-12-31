@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T16:19:36+00:00",
+ "generated_at": "2026-12-31T16:54:33+00:00",
  "season": 2026,
  "markets": {
   "receiving_yards": {
-   "graded": 2263,
-   "mae": 20.131,
-   "bias": -0.652,
+   "graded": 2264,
+   "mae": 20.149,
+   "bias": -0.679,
    "weeks": [
     5,
     6,
@@ -20,27 +20,267 @@
     15,
     16
    ],
-   "naive": 20.423,
-   "gap": 0.292,
+   "naive": 20.442,
+   "gap": 0.293,
    "se": 3.4,
    "recent": [
     {
      "week": 16,
-     "player": "Cam Skattebo",
-     "proj": 15.7,
-     "actual": 7.0
+     "player": "Jordyn Tyson",
+     "proj": 35.6,
+     "actual": 86.0
     },
     {
      "week": 16,
-     "player": "Reggie Virgil",
-     "proj": 43.1,
+     "player": "Jack Endries",
+     "proj": 14.7,
+     "actual": 12.0
+    },
+    {
+     "week": 16,
+     "player": "Max Hurleman",
+     "proj": 23.2,
+     "actual": 8.0
+    },
+    {
+     "week": 16,
+     "player": "CJ Daniels",
+     "proj": 15.9,
+     "actual": 3.0
+    },
+    {
+     "week": 16,
+     "player": "Xavier Restrepo",
+     "proj": 25.8,
+     "actual": 30.0
+    },
+    {
+     "week": 16,
+     "player": "Harrison Wallace III",
+     "proj": 51.5,
+     "actual": 42.0
+    },
+    {
+     "week": 16,
+     "player": "Ted Hurst III",
+     "proj": 31.1,
+     "actual": 51.0
+    },
+    {
+     "week": 16,
+     "player": "Zachariah Branch",
+     "proj": 17.3,
+     "actual": 39.0
+    },
+    {
+     "week": 16,
+     "player": "Brock Bowers",
+     "proj": 77.4,
+     "actual": 99.0
+    },
+    {
+     "week": 16,
+     "player": "Tyler Goodson",
+     "proj": 8.7,
+     "actual": 5.0
+    },
+    {
+     "week": 16,
+     "player": "Tylan Wallace",
+     "proj": 10.4,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Ty Johnson",
+     "proj": 25.3,
+     "actual": 15.0
+    },
+    {
+     "week": 16,
+     "player": "Sam Roush",
+     "proj": 14.7,
+     "actual": 15.0
+    },
+    {
+     "week": 16,
+     "player": "Germie Bernard",
+     "proj": 35.1,
+     "actual": 53.0
+    },
+    {
+     "week": 16,
+     "player": "Deion Burks",
+     "proj": 9.8,
+     "actual": 10.0
+    },
+    {
+     "week": 16,
+     "player": "Zavion Thomas",
+     "proj": 13.2,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Oscar Delp",
+     "proj": 6.9,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Efton Chism III",
+     "proj": 20.4,
+     "actual": 3.0
+    },
+    {
+     "week": 16,
+     "player": "Ollie Gordon II",
+     "proj": 12.7,
+     "actual": 6.0
+    },
+    {
+     "week": 16,
+     "player": "Ben Sinnott",
+     "proj": 13.8,
+     "actual": 30.0
+    },
+    {
+     "week": 16,
+     "player": "Anthony Gould",
+     "proj": 18.0,
+     "actual": 53.0
+    },
+    {
+     "week": 16,
+     "player": "John Metchie III",
+     "proj": 22.5,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Luther Burden III",
+     "proj": 59.9,
+     "actual": 22.0
+    },
+    {
+     "week": 16,
+     "player": "RJ Harvey",
+     "proj": 39.1,
+     "actual": 49.0
+    },
+    {
+     "week": 16,
+     "player": "Charlie Woerner",
+     "proj": 7.5,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Calvin Ridley",
+     "proj": 18.4,
+     "actual": 101.0
+    },
+    {
+     "week": 16,
+     "player": "Ian Thomas",
+     "proj": 14.8,
+     "actual": 65.0
+    },
+    {
+     "week": 16,
+     "player": "Alvin Kamara",
+     "proj": 16.5,
+     "actual": 24.0
+    },
+    {
+     "week": 16,
+     "player": "KC Concepcion",
+     "proj": 49.2,
      "actual": 25.0
     },
     {
      "week": 16,
-     "player": "Matthew Golden",
-     "proj": 78.2,
-     "actual": 65.0
+     "player": "Kevin Coleman Jr.",
+     "proj": 18.2,
+     "actual": 9.0
+    },
+    {
+     "week": 16,
+     "player": "Chris Bell",
+     "proj": 21.7,
+     "actual": 32.0
+    },
+    {
+     "week": 16,
+     "player": "Caleb Douglas",
+     "proj": 49.3,
+     "actual": 180.0
+    },
+    {
+     "week": 16,
+     "player": "Omar Cooper Jr.",
+     "proj": 49.0,
+     "actual": 62.0
+    },
+    {
+     "week": 16,
+     "player": "Nate Boerkircher",
+     "proj": 15.5,
+     "actual": 14.0
+    },
+    {
+     "week": 16,
+     "player": "Jonah Coleman",
+     "proj": 23.4,
+     "actual": 22.0
+    },
+    {
+     "week": 16,
+     "player": "Josh Cameron",
+     "proj": 26.5,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Bauer Sharp",
+     "proj": 9.3,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Kaelon Black",
+     "proj": 5.1,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Oronde Gadsden II",
+     "proj": 17.3,
+     "actual": 38.0
+    },
+    {
+     "week": 16,
+     "player": "Elic Ayomanor",
+     "proj": 32.9,
+     "actual": 42.0
+    },
+    {
+     "week": 16,
+     "player": "Malachi Fields",
+     "proj": 37.5,
+     "actual": 9.0
+    },
+    {
+     "week": 16,
+     "player": "Antonio Williams",
+     "proj": 41.8,
+     "actual": 103.0
+    },
+    {
+     "week": 16,
+     "player": "Denzel Boston",
+     "proj": 42.1,
+     "actual": 79.0
     },
     {
      "week": 16,
@@ -92,255 +332,9 @@
     },
     {
      "week": 16,
-     "player": "Josh Cameron",
-     "proj": 26.5,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Bauer Sharp",
-     "proj": 9.3,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Eli Stowers",
-     "proj": 19.2,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Tylan Wallace",
-     "proj": 10.4,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Tyler Goodson",
-     "proj": 8.7,
-     "actual": 5.0
-    },
-    {
-     "week": 16,
-     "player": "Brock Bowers",
-     "proj": 77.4,
-     "actual": 99.0
-    },
-    {
-     "week": 16,
-     "player": "Tai Felton",
-     "proj": 17.2,
-     "actual": 2.0
-    },
-    {
-     "week": 16,
-     "player": "Jordan Watkins",
-     "proj": 30.9,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Josh Cuevas",
-     "proj": 18.4,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Austin Ekeler",
-     "proj": 12.6,
-     "actual": 16.0
-    },
-    {
-     "week": 16,
-     "player": "Max Hurleman",
-     "proj": 23.2,
-     "actual": 8.0
-    },
-    {
-     "week": 16,
-     "player": "Ben Yurosek",
-     "proj": 14.0,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Elijah Moore",
-     "proj": 17.1,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Savion Williams",
-     "proj": 27.2,
-     "actual": 105.0
-    },
-    {
-     "week": 16,
-     "player": "KeAndre Lambert-Smith",
-     "proj": 19.2,
-     "actual": 5.0
-    },
-    {
-     "week": 16,
-     "player": "Josh Jacobs",
-     "proj": 21.2,
-     "actual": 7.0
-    },
-    {
-     "week": 16,
-     "player": "Khalil Herbert",
-     "proj": 13.7,
-     "actual": 12.0
-    },
-    {
-     "week": 16,
-     "player": "Xavier Restrepo",
-     "proj": 25.8,
-     "actual": 30.0
-    },
-    {
-     "week": 16,
-     "player": "Jack Endries",
-     "proj": 14.7,
-     "actual": 12.0
-    },
-    {
-     "week": 16,
-     "player": "Jordyn Tyson",
-     "proj": 35.6,
-     "actual": 86.0
-    },
-    {
-     "week": 16,
-     "player": "Harrison Wallace III",
-     "proj": 51.5,
-     "actual": 42.0
-    },
-    {
-     "week": 16,
-     "player": "CJ Daniels",
-     "proj": 15.9,
-     "actual": 3.0
-    },
-    {
-     "week": 16,
-     "player": "Omarion Hampton",
-     "proj": 10.1,
-     "actual": 15.0
-    },
-    {
-     "week": 16,
-     "player": "Kyle Williams",
-     "proj": 15.4,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Pat Bryant",
-     "proj": 49.7,
-     "actual": 131.0
-    },
-    {
-     "week": 16,
-     "player": "Dylan Sampson",
-     "proj": 27.8,
-     "actual": 18.0
-    },
-    {
-     "week": 16,
-     "player": "Elic Ayomanor",
-     "proj": 32.9,
-     "actual": 42.0
-    },
-    {
-     "week": 16,
-     "player": "Oronde Gadsden II",
-     "proj": 17.3,
-     "actual": 38.0
-    },
-    {
-     "week": 16,
-     "player": "Kyle Monangai",
-     "proj": 11.6,
-     "actual": 9.0
-    },
-    {
-     "week": 16,
-     "player": "Tez Johnson",
-     "proj": 22.2,
-     "actual": -4.0
-    },
-    {
-     "week": 16,
      "player": "Dohnte Meyers",
      "proj": 20.2,
      "actual": 2.0
-    },
-    {
-     "week": 16,
-     "player": "Josh Williams",
-     "proj": 19.4,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Raheim Sanders",
-     "proj": 11.6,
-     "actual": 1.0
-    },
-    {
-     "week": 16,
-     "player": "Myles Price",
-     "proj": 12.4,
-     "actual": 23.0
-    },
-    {
-     "week": 16,
-     "player": "Woody Marks",
-     "proj": 16.2,
-     "actual": 11.0
-    },
-    {
-     "week": 16,
-     "player": "Gunnar Helm",
-     "proj": 26.6,
-     "actual": 7.0
-    },
-    {
-     "week": 16,
-     "player": "Konata Mumpfield",
-     "proj": 32.3,
-     "actual": 73.0
-    },
-    {
-     "week": 16,
-     "player": "Harold Fannin Jr.",
-     "proj": 55.4,
-     "actual": 59.0
-    },
-    {
-     "week": 16,
-     "player": "Bhayshul Tuten",
-     "proj": 18.7,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "RJ Harvey",
-     "proj": 39.1,
-     "actual": 49.0
-    },
-    {
-     "week": 16,
-     "player": "Luther Burden III",
-     "proj": 59.9,
-     "actual": 22.0
-    },
-    {
-     "week": 16,
-     "player": "Mason Taylor",
-     "proj": 30.2,
-     "actual": 15.0
     },
     {
      "week": 16,
@@ -350,129 +344,9 @@
     },
     {
      "week": 16,
-     "player": "Roman Wilson",
-     "proj": 30.5,
-     "actual": 18.0
-    },
-    {
-     "week": 16,
-     "player": "Jonathan Mingo",
-     "proj": 10.8,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Zay Flowers",
-     "proj": 75.2,
-     "actual": 59.0
-    },
-    {
-     "week": 16,
-     "player": "Sam LaPorta",
-     "proj": 40.8,
-     "actual": 25.0
-    },
-    {
-     "week": 16,
-     "player": "Rashee Rice",
-     "proj": 45.7,
-     "actual": 56.0
-    },
-    {
-     "week": 16,
-     "player": "Jahmyr Gibbs",
-     "proj": 41.6,
-     "actual": 10.0
-    },
-    {
-     "week": 16,
-     "player": "Malik Nabers",
-     "proj": 68.8,
-     "actual": 34.0
-    },
-    {
-     "week": 16,
-     "player": "Sione Vaki",
-     "proj": 9.0,
-     "actual": 17.0
-    },
-    {
-     "week": 16,
-     "player": "Xavier Worthy",
-     "proj": 27.6,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Tyrone Tracy Jr.",
-     "proj": 9.2,
-     "actual": 14.0
-    },
-    {
-     "week": 16,
-     "player": "Ryan Flournoy",
-     "proj": 40.1,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Devaughn Vele",
-     "proj": 38.0,
-     "actual": 16.0
-    },
-    {
-     "week": 16,
-     "player": "Isaiah Williams",
-     "proj": 15.6,
-     "actual": 22.0
-    },
-    {
-     "week": 16,
-     "player": "Jalen Coker",
-     "proj": 52.7,
-     "actual": 38.0
-    },
-    {
-     "week": 16,
-     "player": "Brevyn Spann-Ford",
-     "proj": 16.8,
-     "actual": 93.0
-    },
-    {
-     "week": 16,
-     "player": "Blake Corum",
-     "proj": 13.2,
-     "actual": 9.0
-    },
-    {
-     "week": 16,
-     "player": "Emeka Egbuka",
-     "proj": 40.1,
-     "actual": 89.0
-    },
-    {
-     "week": 16,
-     "player": "AJ Barner",
-     "proj": 24.5,
-     "actual": 12.0
-    },
-    {
-     "week": 16,
-     "player": "Braelon Allen",
-     "proj": 13.1,
-     "actual": 25.0
-    },
-    {
-     "week": 16,
-     "player": "Marvin Harrison Jr.",
-     "proj": 31.3,
-     "actual": 66.0
-    },
-    {
-     "week": 16,
-     "player": "Troy Franklin",
-     "proj": 15.9,
-     "actual": 37.0
+     "player": "Mason Taylor",
+     "proj": 30.2,
+     "actual": 15.0
     },
     {
      "week": 16,
@@ -482,15 +356,75 @@
     },
     {
      "week": 16,
-     "player": "Adonai Mitchell",
-     "proj": 44.4,
+     "player": "Troy Franklin",
+     "proj": 15.9,
+     "actual": 37.0
+    },
+    {
+     "week": 16,
+     "player": "Bhayshul Tuten",
+     "proj": 18.7,
      "actual": 0.0
     },
     {
      "week": 16,
-     "player": "Brian Thomas Jr.",
+     "player": "Cam Skattebo",
      "proj": 15.7,
-     "actual": 25.0
+     "actual": 7.0
+    },
+    {
+     "week": 16,
+     "player": "Matthew Golden",
+     "proj": 78.2,
+     "actual": 65.0
+    },
+    {
+     "week": 16,
+     "player": "Omarion Hampton",
+     "proj": 10.1,
+     "actual": 15.0
+    },
+    {
+     "week": 16,
+     "player": "Harold Fannin Jr.",
+     "proj": 55.4,
+     "actual": 59.0
+    },
+    {
+     "week": 16,
+     "player": "Konata Mumpfield",
+     "proj": 32.3,
+     "actual": 73.0
+    },
+    {
+     "week": 16,
+     "player": "Gunnar Helm",
+     "proj": 26.6,
+     "actual": 7.0
+    },
+    {
+     "week": 16,
+     "player": "Woody Marks",
+     "proj": 16.2,
+     "actual": 11.0
+    },
+    {
+     "week": 16,
+     "player": "Myles Price",
+     "proj": 12.4,
+     "actual": 23.0
+    },
+    {
+     "week": 16,
+     "player": "Raheim Sanders",
+     "proj": 11.6,
+     "actual": 1.0
+    },
+    {
+     "week": 16,
+     "player": "Josh Williams",
+     "proj": 19.4,
+     "actual": 0.0
     },
     {
      "week": 16,
@@ -500,9 +434,75 @@
     },
     {
      "week": 16,
-     "player": "Keon Coleman",
-     "proj": 28.2,
-     "actual": 12.0
+     "player": "Tez Johnson",
+     "proj": 22.2,
+     "actual": -4.0
+    },
+    {
+     "week": 16,
+     "player": "Kyle Monangai",
+     "proj": 11.6,
+     "actual": 9.0
+    },
+    {
+     "week": 16,
+     "player": "Jahmyr Gibbs",
+     "proj": 41.6,
+     "actual": 10.0
+    },
+    {
+     "week": 16,
+     "player": "Rashee Rice",
+     "proj": 45.7,
+     "actual": 56.0
+    },
+    {
+     "week": 16,
+     "player": "Dylan Sampson",
+     "proj": 27.8,
+     "actual": 18.0
+    },
+    {
+     "week": 16,
+     "player": "Pat Bryant",
+     "proj": 49.7,
+     "actual": 131.0
+    },
+    {
+     "week": 16,
+     "player": "Kyle Williams",
+     "proj": 15.4,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Emeka Egbuka",
+     "proj": 40.1,
+     "actual": 89.0
+    },
+    {
+     "week": 16,
+     "player": "Tyler Warren",
+     "proj": 38.2,
+     "actual": 83.0
+    },
+    {
+     "week": 16,
+     "player": "Colston Loveland",
+     "proj": 35.5,
+     "actual": 22.0
+    },
+    {
+     "week": 16,
+     "player": "Tetairoa McMillan",
+     "proj": 76.8,
+     "actual": 117.0
+    },
+    {
+     "week": 16,
+     "player": "Ashton Jeanty",
+     "proj": 47.1,
+     "actual": 56.0
     }
    ]
   },
@@ -530,129 +530,15 @@
    "recent": [
     {
      "week": 16,
-     "player": "Chris Rodriguez Jr.",
-     "proj": 24.9,
-     "actual": 3.0
-    },
-    {
-     "week": 16,
-     "player": "Braelon Allen",
-     "proj": 61.4,
-     "actual": 105.0
-    },
-    {
-     "week": 16,
-     "player": "Blake Corum",
-     "proj": 71.4,
-     "actual": 56.0
-    },
-    {
-     "week": 16,
-     "player": "Bo Nix",
-     "proj": 11.3,
+     "player": "Matthew Stafford",
+     "proj": 4.4,
      "actual": 0.0
     },
     {
      "week": 16,
-     "player": "Tyrone Tracy Jr.",
-     "proj": 13.6,
-     "actual": 34.0
-    },
-    {
-     "week": 16,
-     "player": "Woody Marks",
-     "proj": 37.1,
-     "actual": 68.0
-    },
-    {
-     "week": 16,
-     "player": "Omarion Hampton",
-     "proj": 55.0,
-     "actual": 73.0
-    },
-    {
-     "week": 16,
-     "player": "Cam Ward",
-     "proj": 16.9,
-     "actual": 15.0
-    },
-    {
-     "week": 16,
-     "player": "Cam Skattebo",
-     "proj": 63.0,
-     "actual": 16.0
-    },
-    {
-     "week": 16,
-     "player": "Jaylen Wright",
-     "proj": 11.4,
-     "actual": 13.0
-    },
-    {
-     "week": 16,
-     "player": "Chris Brooks",
-     "proj": 12.7,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Emari Demercado",
-     "proj": 14.2,
-     "actual": 54.0
-    },
-    {
-     "week": 16,
-     "player": "Emanuel Wilson",
-     "proj": 56.7,
-     "actual": 113.0
-    },
-    {
-     "week": 16,
-     "player": "Ashton Jeanty",
-     "proj": 41.4,
-     "actual": 101.0
-    },
-    {
-     "week": 16,
-     "player": "Dylan Sampson",
-     "proj": 21.6,
-     "actual": 28.0
-    },
-    {
-     "week": 16,
-     "player": "Tahj Brooks",
-     "proj": 4.6,
-     "actual": 19.0
-    },
-    {
-     "week": 16,
-     "player": "Kyle Monangai",
-     "proj": 54.4,
-     "actual": 54.0
-    },
-    {
-     "week": 16,
-     "player": "Bryce Young",
-     "proj": 5.0,
-     "actual": 24.0
-    },
-    {
-     "week": 16,
-     "player": "C.J. Stroud",
-     "proj": 13.8,
-     "actual": 15.0
-    },
-    {
-     "week": 16,
-     "player": "Jonathon Brooks",
-     "proj": 21.6,
-     "actual": 25.0
-    },
-    {
-     "week": 16,
-     "player": "Sione Vaki",
-     "proj": 19.7,
-     "actual": 10.0
+     "player": "Kirk Cousins",
+     "proj": 4.8,
+     "actual": 1.0
     },
     {
      "week": 16,
@@ -680,33 +566,105 @@
     },
     {
      "week": 16,
+     "player": "Kaytron Allen",
+     "proj": 12.2,
+     "actual": 25.0
+    },
+    {
+     "week": 16,
+     "player": "Seth McGowan",
+     "proj": 26.3,
+     "actual": 21.0
+    },
+    {
+     "week": 16,
+     "player": "Jonah Coleman",
+     "proj": 47.4,
+     "actual": 30.0
+    },
+    {
+     "week": 16,
+     "player": "KC Concepcion",
+     "proj": 4.0,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Jameis Winston",
+     "proj": 7.4,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Alvin Kamara",
+     "proj": 13.8,
+     "actual": 9.0
+    },
+    {
+     "week": 16,
+     "player": "Tyler Badie",
+     "proj": 7.3,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Bam Knight",
+     "proj": 29.2,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Jordan James",
+     "proj": 6.2,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Ollie Gordon II",
+     "proj": 59.6,
+     "actual": 62.0
+    },
+    {
+     "week": 16,
+     "player": "Ty Johnson",
+     "proj": 3.6,
+     "actual": -2.0
+    },
+    {
+     "week": 16,
+     "player": "Tyler Goodson",
+     "proj": 25.3,
+     "actual": 21.0
+    },
+    {
+     "week": 16,
+     "player": "Ashton Jeanty",
+     "proj": 41.4,
+     "actual": 101.0
+    },
+    {
+     "week": 16,
+     "player": "Dylan Sampson",
+     "proj": 21.6,
+     "actual": 28.0
+    },
+    {
+     "week": 16,
+     "player": "Tahj Brooks",
+     "proj": 4.6,
+     "actual": 19.0
+    },
+    {
+     "week": 16,
+     "player": "Kyle Monangai",
+     "proj": 54.4,
+     "actual": 54.0
+    },
+    {
+     "week": 16,
      "player": "Jacory Croskey-Merritt",
      "proj": 48.6,
      "actual": 128.0
-    },
-    {
-     "week": 16,
-     "player": "Ray Davis",
-     "proj": 6.4,
-     "actual": 3.0
-    },
-    {
-     "week": 16,
-     "player": "Jayden Daniels",
-     "proj": 34.0,
-     "actual": 7.0
-    },
-    {
-     "week": 16,
-     "player": "Caleb Williams",
-     "proj": 20.4,
-     "actual": 6.0
-    },
-    {
-     "week": 16,
-     "player": "Corey Kiner",
-     "proj": 24.0,
-     "actual": 24.0
     },
     {
      "week": 16,
@@ -716,183 +674,63 @@
     },
     {
      "week": 16,
+     "player": "Corey Kiner",
+     "proj": 24.0,
+     "actual": 24.0
+    },
+    {
+     "week": 16,
      "player": "Lan Larison",
      "proj": 5.0,
      "actual": 22.0
     },
     {
      "week": 16,
-     "player": "Sam Darnold",
-     "proj": 8.1,
-     "actual": 3.0
+     "player": "Woody Marks",
+     "proj": 37.1,
+     "actual": 68.0
     },
     {
      "week": 16,
-     "player": "Trevor Lawrence",
-     "proj": 12.8,
-     "actual": 20.0
+     "player": "Omarion Hampton",
+     "proj": 55.0,
+     "actual": 73.0
     },
     {
      "week": 16,
-     "player": "Rhamondre Stevenson",
-     "proj": 49.0,
-     "actual": 25.0
+     "player": "Cam Ward",
+     "proj": 16.9,
+     "actual": 15.0
     },
     {
      "week": 16,
-     "player": "Chuba Hubbard",
-     "proj": 90.3,
-     "actual": 124.0
+     "player": "Cam Skattebo",
+     "proj": 63.0,
+     "actual": 16.0
     },
     {
      "week": 16,
-     "player": "Joe Burrow",
-     "proj": 10.8,
-     "actual": 8.0
-    },
-    {
-     "week": 16,
-     "player": "Dak Prescott",
-     "proj": 14.4,
-     "actual": 4.0
-    },
-    {
-     "week": 16,
-     "player": "Derrick Henry",
-     "proj": 64.0,
-     "actual": 24.0
-    },
-    {
-     "week": 16,
-     "player": "Ameer Abdullah",
-     "proj": 15.0,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Geno Smith",
-     "proj": 7.4,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Jonathan Taylor",
-     "proj": 68.8,
-     "actual": 62.0
-    },
-    {
-     "week": 16,
-     "player": "Justice Hill",
-     "proj": 29.2,
-     "actual": 102.0
-    },
-    {
-     "week": 16,
-     "player": "Devin Singletary",
-     "proj": 17.5,
-     "actual": 10.0
-    },
-    {
-     "week": 16,
-     "player": "Tony Pollard",
-     "proj": 75.7,
-     "actual": 51.0
-    },
-    {
-     "week": 16,
-     "player": "Rachaad White",
-     "proj": 23.0,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Tyler Allgeier",
-     "proj": 46.2,
-     "actual": 71.0
-    },
-    {
-     "week": 16,
-     "player": "Jordan Mason",
-     "proj": 43.0,
-     "actual": 52.0
-    },
-    {
-     "week": 16,
-     "player": "Ronnie Rivers",
-     "proj": 15.2,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Jordan Love",
-     "proj": 6.4,
-     "actual": 4.0
-    },
-    {
-     "week": 16,
-     "player": "AJ Dillon",
-     "proj": 11.5,
-     "actual": 44.0
-    },
-    {
-     "week": 16,
-     "player": "D'Andre Swift",
-     "proj": 55.1,
-     "actual": 63.0
-    },
-    {
-     "week": 16,
-     "player": "Justin Herbert",
-     "proj": 24.9,
-     "actual": 14.0
-    },
-    {
-     "week": 16,
-     "player": "Malik Willis",
-     "proj": 25.9,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Kenneth Walker III",
-     "proj": 92.1,
-     "actual": 65.0
-    },
-    {
-     "week": 16,
-     "player": "Keaton Mitchell",
-     "proj": 15.2,
-     "actual": 7.0
-    },
-    {
-     "week": 16,
-     "player": "Tank Bigsby",
-     "proj": 18.9,
-     "actual": 69.0
-    },
-    {
-     "week": 16,
-     "player": "Travis Etienne",
-     "proj": 46.4,
+     "player": "Bhayshul Tuten",
+     "proj": 62.1,
      "actual": 55.0
     },
     {
      "week": 16,
-     "player": "Javonte Williams",
-     "proj": 65.0,
-     "actual": 42.0
+     "player": "RJ Harvey",
+     "proj": 15.4,
+     "actual": 33.0
     },
     {
      "week": 16,
-     "player": "Jaylen Warren",
-     "proj": 61.6,
-     "actual": 23.0
+     "player": "Luther Burden III",
+     "proj": 3.4,
+     "actual": 0.0
     },
     {
      "week": 16,
-     "player": "James Cook",
-     "proj": 96.1,
-     "actual": 56.0
+     "player": "Quinshon Judkins",
+     "proj": 45.5,
+     "actual": 36.0
     },
     {
      "week": 16,
@@ -920,6 +758,102 @@
     },
     {
      "week": 16,
+     "player": "Bryce Young",
+     "proj": 5.0,
+     "actual": 24.0
+    },
+    {
+     "week": 16,
+     "player": "C.J. Stroud",
+     "proj": 13.8,
+     "actual": 15.0
+    },
+    {
+     "week": 16,
+     "player": "Jonathon Brooks",
+     "proj": 21.6,
+     "actual": 25.0
+    },
+    {
+     "week": 16,
+     "player": "Sione Vaki",
+     "proj": 19.7,
+     "actual": 10.0
+    },
+    {
+     "week": 16,
+     "player": "Tyrone Tracy Jr.",
+     "proj": 13.6,
+     "actual": 34.0
+    },
+    {
+     "week": 16,
+     "player": "Bo Nix",
+     "proj": 11.3,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Blake Corum",
+     "proj": 71.4,
+     "actual": 56.0
+    },
+    {
+     "week": 16,
+     "player": "Braelon Allen",
+     "proj": 61.4,
+     "actual": 105.0
+    },
+    {
+     "week": 16,
+     "player": "Jaylen Wright",
+     "proj": 11.4,
+     "actual": 13.0
+    },
+    {
+     "week": 16,
+     "player": "Ray Davis",
+     "proj": 6.4,
+     "actual": 3.0
+    },
+    {
+     "week": 16,
+     "player": "Jayden Daniels",
+     "proj": 34.0,
+     "actual": 7.0
+    },
+    {
+     "week": 16,
+     "player": "Caleb Williams",
+     "proj": 20.4,
+     "actual": 6.0
+    },
+    {
+     "week": 16,
+     "player": "Rachaad White",
+     "proj": 23.0,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Tyler Allgeier",
+     "proj": 46.2,
+     "actual": 71.0
+    },
+    {
+     "week": 16,
+     "player": "Jordan Mason",
+     "proj": 43.0,
+     "actual": 52.0
+    },
+    {
+     "week": 16,
+     "player": "Ronnie Rivers",
+     "proj": 15.2,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
      "player": "Brian Robinson",
      "proj": 33.0,
      "actual": 29.0
@@ -944,51 +878,51 @@
     },
     {
      "week": 16,
-     "player": "Christian McCaffrey",
-     "proj": 55.7,
-     "actual": 20.0
-    },
-    {
-     "week": 16,
-     "player": "Aaron Jones",
-     "proj": 48.5,
-     "actual": 71.0
-    },
-    {
-     "week": 16,
-     "player": "Matthew Stafford",
-     "proj": 4.4,
+     "player": "Malik Willis",
+     "proj": 25.9,
      "actual": 0.0
     },
     {
      "week": 16,
-     "player": "Kirk Cousins",
-     "proj": 4.8,
-     "actual": 1.0
+     "player": "Kenneth Walker III",
+     "proj": 92.1,
+     "actual": 65.0
     },
     {
      "week": 16,
-     "player": "Josh Allen",
-     "proj": 33.3,
-     "actual": 25.0
+     "player": "Keaton Mitchell",
+     "proj": 15.2,
+     "actual": 7.0
     },
     {
      "week": 16,
-     "player": "J.K. Dobbins",
-     "proj": 34.4,
-     "actual": 79.0
+     "player": "Tank Bigsby",
+     "proj": 18.9,
+     "actual": 69.0
     },
     {
      "week": 16,
-     "player": "Jacoby Brissett",
-     "proj": 9.4,
-     "actual": 13.0
+     "player": "Chris Rodriguez Jr.",
+     "proj": 24.9,
+     "actual": 3.0
     },
     {
      "week": 16,
-     "player": "Jared Goff",
-     "proj": 6.8,
+     "player": "Chris Brooks",
+     "proj": 12.7,
      "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Emari Demercado",
+     "proj": 14.2,
+     "actual": 54.0
+    },
+    {
+     "week": 16,
+     "player": "Emanuel Wilson",
+     "proj": 56.7,
+     "actual": 113.0
     },
     {
      "week": 16,
@@ -1004,9 +938,75 @@
     },
     {
      "week": 16,
-     "player": "Patrick Mahomes",
-     "proj": 12.2,
-     "actual": 0.0
+     "player": "J.K. Dobbins",
+     "proj": 34.4,
+     "actual": 79.0
+    },
+    {
+     "week": 16,
+     "player": "Jonathan Taylor",
+     "proj": 68.8,
+     "actual": 62.0
+    },
+    {
+     "week": 16,
+     "player": "Jordan Love",
+     "proj": 6.4,
+     "actual": 4.0
+    },
+    {
+     "week": 16,
+     "player": "AJ Dillon",
+     "proj": 11.5,
+     "actual": 44.0
+    },
+    {
+     "week": 16,
+     "player": "D'Andre Swift",
+     "proj": 55.1,
+     "actual": 63.0
+    },
+    {
+     "week": 16,
+     "player": "Justin Herbert",
+     "proj": 24.9,
+     "actual": 14.0
+    },
+    {
+     "week": 16,
+     "player": "Joe Burrow",
+     "proj": 10.8,
+     "actual": 8.0
+    },
+    {
+     "week": 16,
+     "player": "Chuba Hubbard",
+     "proj": 90.3,
+     "actual": 124.0
+    },
+    {
+     "week": 16,
+     "player": "Rhamondre Stevenson",
+     "proj": 49.0,
+     "actual": 25.0
+    },
+    {
+     "week": 16,
+     "player": "Trevor Lawrence",
+     "proj": 12.8,
+     "actual": 20.0
+    },
+    {
+     "week": 16,
+     "player": "Travis Etienne",
+     "proj": 46.4,
+     "actual": 55.0
+    },
+    {
+     "week": 16,
+     "player": "Javonte Williams",
+     "proj": 65.0,
+     "actual": 42.0
     }
    ]
   },
@@ -1034,129 +1034,15 @@
    "recent": [
     {
      "week": 16,
-     "player": "Chris Rodriguez Jr.",
-     "proj": 6.5,
+     "player": "Matthew Stafford",
+     "proj": 1.8,
      "actual": 1.0
     },
     {
      "week": 16,
-     "player": "Braelon Allen",
-     "proj": 13.7,
-     "actual": 20.0
-    },
-    {
-     "week": 16,
-     "player": "Blake Corum",
-     "proj": 13.3,
-     "actual": 13.0
-    },
-    {
-     "week": 16,
-     "player": "Bo Nix",
-     "proj": 3.9,
+     "player": "Kirk Cousins",
+     "proj": 2.7,
      "actual": 1.0
-    },
-    {
-     "week": 16,
-     "player": "Tyrone Tracy Jr.",
-     "proj": 3.9,
-     "actual": 10.0
-    },
-    {
-     "week": 16,
-     "player": "Woody Marks",
-     "proj": 10.6,
-     "actual": 17.0
-    },
-    {
-     "week": 16,
-     "player": "Omarion Hampton",
-     "proj": 14.2,
-     "actual": 23.0
-    },
-    {
-     "week": 16,
-     "player": "Cam Ward",
-     "proj": 3.8,
-     "actual": 3.0
-    },
-    {
-     "week": 16,
-     "player": "Cam Skattebo",
-     "proj": 15.1,
-     "actual": 5.0
-    },
-    {
-     "week": 16,
-     "player": "Jaylen Wright",
-     "proj": 4.6,
-     "actual": 1.0
-    },
-    {
-     "week": 16,
-     "player": "Chris Brooks",
-     "proj": 2.9,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Emari Demercado",
-     "proj": 3.8,
-     "actual": 14.0
-    },
-    {
-     "week": 16,
-     "player": "Emanuel Wilson",
-     "proj": 13.9,
-     "actual": 24.0
-    },
-    {
-     "week": 16,
-     "player": "Ashton Jeanty",
-     "proj": 12.4,
-     "actual": 19.0
-    },
-    {
-     "week": 16,
-     "player": "Dylan Sampson",
-     "proj": 4.9,
-     "actual": 8.0
-    },
-    {
-     "week": 16,
-     "player": "Tahj Brooks",
-     "proj": 1.2,
-     "actual": 4.0
-    },
-    {
-     "week": 16,
-     "player": "Kyle Monangai",
-     "proj": 12.6,
-     "actual": 13.0
-    },
-    {
-     "week": 16,
-     "player": "Bryce Young",
-     "proj": 1.4,
-     "actual": 5.0
-    },
-    {
-     "week": 16,
-     "player": "C.J. Stroud",
-     "proj": 2.9,
-     "actual": 5.0
-    },
-    {
-     "week": 16,
-     "player": "Jonathon Brooks",
-     "proj": 5.5,
-     "actual": 6.0
-    },
-    {
-     "week": 16,
-     "player": "Sione Vaki",
-     "proj": 4.5,
-     "actual": 3.0
     },
     {
      "week": 16,
@@ -1184,33 +1070,105 @@
     },
     {
      "week": 16,
-     "player": "Jacory Croskey-Merritt",
-     "proj": 13.0,
-     "actual": 23.0
+     "player": "Kaytron Allen",
+     "proj": 3.4,
+     "actual": 7.0
     },
     {
      "week": 16,
-     "player": "Ray Davis",
-     "proj": 1.8,
-     "actual": 1.0
-    },
-    {
-     "week": 16,
-     "player": "Jayden Daniels",
-     "proj": 5.6,
-     "actual": 4.0
-    },
-    {
-     "week": 16,
-     "player": "Caleb Williams",
-     "proj": 4.6,
+     "player": "Seth McGowan",
+     "proj": 5.1,
      "actual": 5.0
     },
     {
      "week": 16,
-     "player": "Corey Kiner",
+     "player": "Jonah Coleman",
+     "proj": 12.3,
+     "actual": 10.0
+    },
+    {
+     "week": 16,
+     "player": "KC Concepcion",
+     "proj": 0.9,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Jameis Winston",
+     "proj": 2.3,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Alvin Kamara",
+     "proj": 4.2,
+     "actual": 2.0
+    },
+    {
+     "week": 16,
+     "player": "Tyler Badie",
+     "proj": 1.7,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Bam Knight",
      "proj": 5.8,
-     "actual": 9.0
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Jordan James",
+     "proj": 1.4,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Ollie Gordon II",
+     "proj": 14.1,
+     "actual": 16.0
+    },
+    {
+     "week": 16,
+     "player": "Ty Johnson",
+     "proj": 1.0,
+     "actual": 1.0
+    },
+    {
+     "week": 16,
+     "player": "Tyler Goodson",
+     "proj": 6.4,
+     "actual": 7.0
+    },
+    {
+     "week": 16,
+     "player": "Ashton Jeanty",
+     "proj": 12.4,
+     "actual": 19.0
+    },
+    {
+     "week": 16,
+     "player": "Dylan Sampson",
+     "proj": 4.9,
+     "actual": 8.0
+    },
+    {
+     "week": 16,
+     "player": "Tahj Brooks",
+     "proj": 1.2,
+     "actual": 4.0
+    },
+    {
+     "week": 16,
+     "player": "Kyle Monangai",
+     "proj": 12.6,
+     "actual": 13.0
+    },
+    {
+     "week": 16,
+     "player": "Jacory Croskey-Merritt",
+     "proj": 13.0,
+     "actual": 23.0
     },
     {
      "week": 16,
@@ -1220,183 +1178,63 @@
     },
     {
      "week": 16,
+     "player": "Corey Kiner",
+     "proj": 5.8,
+     "actual": 9.0
+    },
+    {
+     "week": 16,
      "player": "Lan Larison",
      "proj": 1.2,
      "actual": 2.0
     },
     {
      "week": 16,
-     "player": "Sam Darnold",
-     "proj": 1.4,
-     "actual": 2.0
-    },
-    {
-     "week": 16,
-     "player": "Trevor Lawrence",
-     "proj": 3.2,
-     "actual": 4.0
-    },
-    {
-     "week": 16,
-     "player": "Rhamondre Stevenson",
-     "proj": 12.4,
-     "actual": 6.0
-    },
-    {
-     "week": 16,
-     "player": "Chuba Hubbard",
-     "proj": 19.0,
-     "actual": 27.0
-    },
-    {
-     "week": 16,
-     "player": "Joe Burrow",
-     "proj": 3.0,
-     "actual": 1.0
-    },
-    {
-     "week": 16,
-     "player": "Dak Prescott",
-     "proj": 3.3,
-     "actual": 1.0
-    },
-    {
-     "week": 16,
-     "player": "Derrick Henry",
-     "proj": 16.9,
+     "player": "Woody Marks",
+     "proj": 10.6,
      "actual": 17.0
     },
     {
      "week": 16,
-     "player": "Ameer Abdullah",
-     "proj": 3.6,
-     "actual": 0.0
+     "player": "Omarion Hampton",
+     "proj": 14.2,
+     "actual": 23.0
     },
     {
      "week": 16,
-     "player": "Geno Smith",
-     "proj": 2.3,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Jonathan Taylor",
-     "proj": 17.4,
-     "actual": 13.0
-    },
-    {
-     "week": 16,
-     "player": "Justice Hill",
-     "proj": 4.3,
-     "actual": 16.0
-    },
-    {
-     "week": 16,
-     "player": "Devin Singletary",
-     "proj": 5.4,
-     "actual": 2.0
-    },
-    {
-     "week": 16,
-     "player": "Tony Pollard",
-     "proj": 18.2,
-     "actual": 19.0
-    },
-    {
-     "week": 16,
-     "player": "Rachaad White",
-     "proj": 5.6,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Tyler Allgeier",
-     "proj": 11.5,
-     "actual": 10.0
-    },
-    {
-     "week": 16,
-     "player": "Jordan Mason",
-     "proj": 11.3,
-     "actual": 10.0
-    },
-    {
-     "week": 16,
-     "player": "Ronnie Rivers",
-     "proj": 3.3,
-     "actual": 0.0
-    },
-    {
-     "week": 16,
-     "player": "Jordan Love",
-     "proj": 1.6,
-     "actual": 1.0
-    },
-    {
-     "week": 16,
-     "player": "AJ Dillon",
-     "proj": 3.4,
-     "actual": 14.0
-    },
-    {
-     "week": 16,
-     "player": "D'Andre Swift",
-     "proj": 14.8,
-     "actual": 19.0
-    },
-    {
-     "week": 16,
-     "player": "Justin Herbert",
-     "proj": 4.9,
+     "player": "Cam Ward",
+     "proj": 3.8,
      "actual": 3.0
     },
     {
      "week": 16,
-     "player": "Malik Willis",
-     "proj": 4.7,
+     "player": "Cam Skattebo",
+     "proj": 15.1,
+     "actual": 5.0
+    },
+    {
+     "week": 16,
+     "player": "Bhayshul Tuten",
+     "proj": 16.0,
+     "actual": 15.0
+    },
+    {
+     "week": 16,
+     "player": "RJ Harvey",
+     "proj": 4.0,
+     "actual": 8.0
+    },
+    {
+     "week": 16,
+     "player": "Luther Burden III",
+     "proj": 0.8,
      "actual": 0.0
     },
     {
      "week": 16,
-     "player": "Kenneth Walker III",
-     "proj": 19.5,
-     "actual": 20.0
-    },
-    {
-     "week": 16,
-     "player": "Keaton Mitchell",
-     "proj": 4.1,
-     "actual": 4.0
-    },
-    {
-     "week": 16,
-     "player": "Tank Bigsby",
-     "proj": 5.5,
-     "actual": 12.0
-    },
-    {
-     "week": 16,
-     "player": "Travis Etienne",
-     "proj": 11.4,
-     "actual": 14.0
-    },
-    {
-     "week": 16,
-     "player": "Javonte Williams",
-     "proj": 17.1,
-     "actual": 11.0
-    },
-    {
-     "week": 16,
-     "player": "Jaylen Warren",
-     "proj": 13.8,
-     "actual": 13.0
-    },
-    {
-     "week": 16,
-     "player": "James Cook",
-     "proj": 20.1,
-     "actual": 16.0
+     "player": "Quinshon Judkins",
+     "proj": 13.2,
+     "actual": 9.0
     },
     {
      "week": 16,
@@ -1424,6 +1262,102 @@
     },
     {
      "week": 16,
+     "player": "Bryce Young",
+     "proj": 1.4,
+     "actual": 5.0
+    },
+    {
+     "week": 16,
+     "player": "C.J. Stroud",
+     "proj": 2.9,
+     "actual": 5.0
+    },
+    {
+     "week": 16,
+     "player": "Jonathon Brooks",
+     "proj": 5.5,
+     "actual": 6.0
+    },
+    {
+     "week": 16,
+     "player": "Sione Vaki",
+     "proj": 4.5,
+     "actual": 3.0
+    },
+    {
+     "week": 16,
+     "player": "Tyrone Tracy Jr.",
+     "proj": 3.9,
+     "actual": 10.0
+    },
+    {
+     "week": 16,
+     "player": "Bo Nix",
+     "proj": 3.9,
+     "actual": 1.0
+    },
+    {
+     "week": 16,
+     "player": "Blake Corum",
+     "proj": 13.3,
+     "actual": 13.0
+    },
+    {
+     "week": 16,
+     "player": "Braelon Allen",
+     "proj": 13.7,
+     "actual": 20.0
+    },
+    {
+     "week": 16,
+     "player": "Jaylen Wright",
+     "proj": 4.6,
+     "actual": 1.0
+    },
+    {
+     "week": 16,
+     "player": "Ray Davis",
+     "proj": 1.8,
+     "actual": 1.0
+    },
+    {
+     "week": 16,
+     "player": "Jayden Daniels",
+     "proj": 5.6,
+     "actual": 4.0
+    },
+    {
+     "week": 16,
+     "player": "Caleb Williams",
+     "proj": 4.6,
+     "actual": 5.0
+    },
+    {
+     "week": 16,
+     "player": "Rachaad White",
+     "proj": 5.6,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Tyler Allgeier",
+     "proj": 11.5,
+     "actual": 10.0
+    },
+    {
+     "week": 16,
+     "player": "Jordan Mason",
+     "proj": 11.3,
+     "actual": 10.0
+    },
+    {
+     "week": 16,
+     "player": "Ronnie Rivers",
+     "proj": 3.3,
+     "actual": 0.0
+    },
+    {
+     "week": 16,
      "player": "Brian Robinson",
      "proj": 8.7,
      "actual": 8.0
@@ -1448,51 +1382,51 @@
     },
     {
      "week": 16,
-     "player": "Christian McCaffrey",
-     "proj": 12.9,
-     "actual": 10.0
+     "player": "Malik Willis",
+     "proj": 4.7,
+     "actual": 0.0
     },
     {
      "week": 16,
-     "player": "Aaron Jones",
-     "proj": 12.0,
-     "actual": 13.0
+     "player": "Kenneth Walker III",
+     "proj": 19.5,
+     "actual": 20.0
     },
     {
      "week": 16,
-     "player": "Matthew Stafford",
-     "proj": 1.8,
-     "actual": 1.0
-    },
-    {
-     "week": 16,
-     "player": "Kirk Cousins",
-     "proj": 2.7,
-     "actual": 1.0
-    },
-    {
-     "week": 16,
-     "player": "Josh Allen",
-     "proj": 6.9,
+     "player": "Keaton Mitchell",
+     "proj": 4.1,
      "actual": 4.0
     },
     {
      "week": 16,
-     "player": "J.K. Dobbins",
-     "proj": 9.9,
-     "actual": 13.0
+     "player": "Tank Bigsby",
+     "proj": 5.5,
+     "actual": 12.0
     },
     {
      "week": 16,
-     "player": "Jacoby Brissett",
-     "proj": 3.4,
-     "actual": 4.0
+     "player": "Chris Rodriguez Jr.",
+     "proj": 6.5,
+     "actual": 1.0
     },
     {
      "week": 16,
-     "player": "Jared Goff",
+     "player": "Chris Brooks",
      "proj": 2.9,
      "actual": 0.0
+    },
+    {
+     "week": 16,
+     "player": "Emari Demercado",
+     "proj": 3.8,
+     "actual": 14.0
+    },
+    {
+     "week": 16,
+     "player": "Emanuel Wilson",
+     "proj": 13.9,
+     "actual": 24.0
     },
     {
      "week": 16,
@@ -1508,9 +1442,75 @@
     },
     {
      "week": 16,
-     "player": "Patrick Mahomes",
-     "proj": 2.9,
-     "actual": 5.0
+     "player": "J.K. Dobbins",
+     "proj": 9.9,
+     "actual": 13.0
+    },
+    {
+     "week": 16,
+     "player": "Jonathan Taylor",
+     "proj": 17.4,
+     "actual": 13.0
+    },
+    {
+     "week": 16,
+     "player": "Jordan Love",
+     "proj": 1.6,
+     "actual": 1.0
+    },
+    {
+     "week": 16,
+     "player": "AJ Dillon",
+     "proj": 3.4,
+     "actual": 14.0
+    },
+    {
+     "week": 16,
+     "player": "D'Andre Swift",
+     "proj": 14.8,
+     "actual": 19.0
+    },
+    {
+     "week": 16,
+     "player": "Justin Herbert",
+     "proj": 4.9,
+     "actual": 3.0
+    },
+    {
+     "week": 16,
+     "player": "Joe Burrow",
+     "proj": 3.0,
+     "actual": 1.0
+    },
+    {
+     "week": 16,
+     "player": "Chuba Hubbard",
+     "proj": 19.0,
+     "actual": 27.0
+    },
+    {
+     "week": 16,
+     "player": "Rhamondre Stevenson",
+     "proj": 12.4,
+     "actual": 6.0
+    },
+    {
+     "week": 16,
+     "player": "Trevor Lawrence",
+     "proj": 3.2,
+     "actual": 4.0
+    },
+    {
+     "week": 16,
+     "player": "Travis Etienne",
+     "proj": 11.4,
+     "actual": 14.0
+    },
+    {
+     "week": 16,
+     "player": "Javonte Williams",
+     "proj": 17.1,
+     "actual": 11.0
     }
    ]
   }
