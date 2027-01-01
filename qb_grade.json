@@ -1,5 +1,5 @@
 {
- "graded": 278,
+ "graded": 280,
  "weeks": [
   5,
   6,
@@ -12,21 +12,46 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
  "markets": {
   "completions": {
-   "mae": 4.473,
-   "bias": -0.279,
-   "actual_mean": 20.65
+   "mae": 4.496,
+   "bias": -0.332,
+   "actual_mean": 20.72
   },
   "passing_yards": {
-   "mae": 58.01,
-   "bias": -1.386,
-   "actual_mean": 232.24
+   "mae": 58.398,
+   "bias": -2.179,
+   "actual_mean": 233.21
   }
  },
  "recent": [
+  {
+   "week": 17,
+   "player": "Joe Burrow",
+   "completions": [
+    23.3,
+    36.0
+   ],
+   "passing_yards": [
+    297.4,
+    410.0
+   ]
+  },
+  {
+   "week": 17,
+   "player": "Jacoby Brissett",
+   "completions": [
+    20.3,
+    23.0
+   ],
+   "passing_yards": [
+    215.9,
+    328.0
+   ]
+  },
   {
    "week": 16,
    "player": "Bryce Young",
@@ -2402,31 +2427,7 @@
     223.0,
     188.0
    ]
-  },
-  {
-   "week": 8,
-   "player": "Kyler Murray",
-   "completions": [
-    20.6,
-    17.0
-   ],
-   "passing_yards": [
-    237.8,
-    210.0
-   ]
-  },
-  {
-   "week": 8,
-   "player": "Daniel Jones",
-   "completions": [
-    20.5,
-    19.0
-   ],
-   "passing_yards": [
-    200.6,
-    144.0
-   ]
   }
  ],
- "generated_at": "2026-12-31T16:54:35+00:00"
+ "generated_at": "2027-01-01T17:50:17+00:00"
 }
